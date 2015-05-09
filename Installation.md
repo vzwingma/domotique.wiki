@@ -1,5 +1,10 @@
-### Installation des composants logiciels
+### Composants logiciels
 
-##### Talend ESB
+#### Talend ESB
 
-Télécharger l'archive TalendESB depuis le site de Talend
+##### Installation
+1. Télécharger l'archive TalendESB depuis le site de Talend
+2. Dézipper l'archive
+
+##### Démarrage
+1. Dans TESB_SE-V6.0.0\container\bin, lancer la commande trun.{sh ou bat}
