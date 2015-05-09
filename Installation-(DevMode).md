@@ -18,19 +18,20 @@ Cette page présente l'installation des composants logiciels de Домаtique
 
 ##### Installation
 
-1. Copier le fichier de configuration domatique-interface-box.cfg dans TESB_SE-V6.0.0\container\etc
-2. Modifier les valeurs de la manière suivante : 
+Copier le fichier de configuration domatique-interface-box.cfg dans TESB_SE-V6.0.0\container\etc
+
+Modifier les valeurs de la manière suivante : 
 
 `# Connexion à l'API v3 de la freebox`
 `interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
-`interface-box.api.3.app.token=Fj7sTpT/iLpNiB6kA9owGJ143ryRKz5U6ETWlEY9ofoTF0pB0OYv7QrRwwM1ufI/`
-`interface-box.api.3.app.id=domotique.box`
+`interface-box.api.3.app.token=[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox`
+`interface-box.api.3.app.id=Identifiant application associé au token`
 `interface-box.api.3.id=2`
-
 `# Période de supervision des connexions reseau (en seconde)`
 `interface-box-spv-connexions=60`
 
-3. Depuis la console Talend : 
+Depuis la console Talend : 
+
 - `bundle:install -s mvn:com.terrier.domotique/interface-box/0.0.1-SNAPSHOT`
 
 ***
