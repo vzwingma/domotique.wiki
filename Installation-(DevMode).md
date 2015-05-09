@@ -15,6 +15,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
 ##### Prérequis : 
 
 - Installer la feature camel:http4 (`feature:install camel-http4`)
+- Installer la feature camel:gson (`feature:install camel-gson`)
 
 ##### Installation
 
