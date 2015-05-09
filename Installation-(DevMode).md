@@ -13,6 +13,11 @@ Cette page présente l'installation des composants logiciels de Домаtique
 ##### Installation
 1. Télécharger l'archive TalendESB depuis le site de Talend
 2. Dézipper l'archive
+3. Editer le fichier TESB_SE-V6.0.0\container\etc\org.ops4j.pax.url.mvn.cfg et compléter les clés 
+- org.ops4j.pax.url.mvn.settings
+- org.ops4j.pax.url.mvn.localRepository
+pour lier le serveur au repository Maven
+
 
 ##### Démarrage
 1. Dans TESB_SE-V6.0.0\container\bin, lancer la commande trun.{sh ou bat}
