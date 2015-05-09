@@ -13,9 +13,8 @@ Cette page présente l'installation des composants logiciels de Домаtique
 #### Interface FREEBOX
 
 ##### Installation
-_Prérequis : _
-
-Installer la feature camel:http4 (`feature:install camel-http4`)
+Prérequis : 
+- Installer la feature camel:http4 (`feature:install camel-http4`)
 
 Depuis la console Talend : 
 - `bundle:install -s mvn:com.terrier.domotique/interface-box/0.0.1-SNAPSHOT`
@@ -25,8 +24,8 @@ Depuis la console Talend :
 #### Interface FREEBOX TV
 
 ##### Installation
-_ Prérequis : _
-Installer la feature camel:http4 (`feature:install camel-http4`)
+Prérequis : 
+- Installer la feature camel:http4 (`feature:install camel-http4`)
 
 Depuis la console Talend : 
 - `bundle:install -s mvn:com.terrier.domotique/interface-tv/0.0.1-SNAPSHOT`
