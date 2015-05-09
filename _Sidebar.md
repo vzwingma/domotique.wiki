@@ -4,5 +4,5 @@ Commandes REST
 
 [Interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 
-Interface Freebox TV
+[Interface Freebox TV](https://github.com/vzwingma/domotique/wiki/_Module-Freebox-TV)
 
