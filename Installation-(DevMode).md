@@ -26,7 +26,7 @@ Depuis la console Talend :
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 - Installer la feature camel:gson (`feature:install camel-gson`)
 - Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
-- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) (`bundle:install -s mvn:com.terrier.domotique/interface-box/0.0.1-SNAPSHOT`)
+- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
 
 ##### Installation
 - Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
