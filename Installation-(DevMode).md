@@ -1,10 +1,10 @@
 ### Composants logiciels
 
 Cette page présente l'installation des composants logiciels de Домаtique
-* Le serveur [Talend ESB](https://github.com/vzwingma/domotique/wiki/Installation#talend-esb)
+* Le serveur [Talend ESB](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#talend-esb)
 * Les modules logiciels OSGi :
   * Interface de commande REST
-  * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation#talend-esb)
+  * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
   * Interface de commande avec la télévision Freebox
 
 
