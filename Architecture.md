@@ -5,7 +5,7 @@
 L'application est basée sur Talend ESB 6.0 : 
 - Conteneur de bundles OSGi : KARAF
 - Framework de routage  : Camel
-- [Messaging OSGi](_Architecture : Module Messaging) : [OSGi EventAdmin](http://felix.apache.org/documentation/subprojects/apache-felix-event-admin.html)
+- [Messaging OSGi](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Messaging) : [OSGi EventAdmin](http://felix.apache.org/documentation/subprojects/apache-felix-event-admin.html)
   
 ##### Modules applicatifs : 
 - [Architecture Module Freebox](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox)
