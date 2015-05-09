@@ -22,19 +22,25 @@ Cette page présente l'installation des composants logiciels de Домаtique
 
 - Modifier les valeurs de la manière suivante : 
 
-`# Connexion à l'API v3 de la freebox`
+> Connexion à l'API v3 de la freebox
 
-`interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
+> `interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
 
-`interface-box.api.3.app.token=`[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox
+> `interface-box.api.3.app.token=`[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox
 
-`interface-box.api.3.app.id=`Identifiant application associé au token
+> `interface-box.api.3.app.id=`Identifiant application associé au token
 
-`interface-box.api.3.id=2`
+> `interface-box.api.3.id=2`
 
-`# Période de supervision des connexions réseau (en seconde)`
+> Période de supervision des connexions réseau (en seconde)
 
-`interface-box-spv-connexions=60`
+> `interface-box-spv-connexions=60`
+
+> Compteur avant changement d'état
+
+> `interface-box.compteur.chgt.etat=3`
+
+
 
 Depuis la console Talend : 
 
@@ -47,6 +53,24 @@ Depuis la console Talend :
 ##### Installation
 Prérequis : 
 - Installer la feature camel:http4 (`feature:install camel-http4`)
+
+- Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
+
+- Modifier les valeurs de la manière suivante : 
+
+> Commande d'interface avec la Télécommande
+
+> ` interface-tv.code.freebox=`Code de la télécommande
+
+> ` interface-tv.url.freebox=http4://hd1.freebox.fr/pub/remote_control`
+
+> Tempos
+
+> `interface-tv.tempo.demarrage=10000`
+
+> `interface-tv.tempo.touche=500`
+
+
 
 Depuis la console Talend : 
 - `bundle:install -s mvn:com.terrier.domotique/interface-tv/0.0.1-SNAPSHOT`
