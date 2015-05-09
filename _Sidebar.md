@@ -1,5 +1,5 @@
-Modules
+## Modules
 
 Commandes REST
-Interface Freebox
+[Interface freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 Interface Freebox TV
