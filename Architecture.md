@@ -7,5 +7,5 @@ L'application est basée sur Talend ESB 6.0.
 - Routage Camel
   
 ##### Modules applicatifs : 
-- [Module Freebox](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox)
-- [Module Freebox TV](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox-TV)
+- [Architecture Module Freebox](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox)
+- [Architecture Module Freebox TV](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox-TV)
