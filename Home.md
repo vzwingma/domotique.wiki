@@ -9,7 +9,7 @@ Cette application est une application domotique composée de plusieurs modules :
 2. Module de commandes REST
 3. Module de commandes plannifiées
 4. [Module d'interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
-5. Module d'interface Freebox TV
+5. [Module d'interface Freebox TV](https://github.com/vzwingma/domotique/wiki/_Module-Freebox-TV)
 6. Module d'interface radio
 
 ##### Applications smartphone
