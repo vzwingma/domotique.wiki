@@ -23,11 +23,17 @@ Cette page présente l'installation des composants logiciels de Домаtique
 - Modifier les valeurs de la manière suivante : 
 
 `# Connexion à l'API v3 de la freebox`
+
 `interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
+
 `interface-box.api.3.app.token=`[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox
+
 `interface-box.api.3.app.id=`Identifiant application associé au token
+
 `interface-box.api.3.id=2`
+
 `# Période de supervision des connexions réseau (en seconde)`
+
 `interface-box-spv-connexions=60`
 
 Depuis la console Talend : 
