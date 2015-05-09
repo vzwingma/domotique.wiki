@@ -8,7 +8,7 @@ Cette application est une application domotique composée de plusieurs modules :
 1. Module IHM
 2. Module de commandes REST
 3. Module de commandes plannifiées
-4. Module d'interface Freebox
+4. [Module d'interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 5. Module d'interface Freebox TV
 6. Module d'interface radio
 
