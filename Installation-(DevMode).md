@@ -7,7 +7,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
   * Interface de commande REST
   * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
   * Interface de commande avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
-
+  * [Traces](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs)
 
 ***
 
@@ -82,6 +82,15 @@ Depuis la console Talend :
 
 Depuis la console Talend : 
 - `bundle:install -s mvn:com.terrier.domotique/interface-tv/0.0.1-SNAPSHOT`
+
+***
+
+#### Traces
+
+##### Installation
+Depuis la console Talend : 
+
+- `bundle:install -s mvn:com.terrier.domotique/tracabilite/0.0.1-SNAPSHOT`
 
 ***
 
