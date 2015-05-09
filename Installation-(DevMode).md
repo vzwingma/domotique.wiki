@@ -87,6 +87,9 @@ Depuis la console Talend :
 
 #### Traces
 
+##### Pré-requis
+- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
+
 ##### Installation
 Depuis la console Talend : 
 
