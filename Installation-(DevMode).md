@@ -18,7 +18,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
 
 ##### Installation
 
-- Copier le fichier de configuration domatique-interface-box.cfg dans TESB_SE-V6.0.0\container\etc
+- Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
 
 - Modifier les valeurs de la manière suivante : 
 
