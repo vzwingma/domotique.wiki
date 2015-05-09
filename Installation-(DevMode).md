@@ -4,7 +4,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
 * Le serveur [Talend ESB](https://github.com/vzwingma/domotique/wiki/Installation#talend-esb)
 * Les modules logiciels OSGi :
   * Interface de commande REST
-  * Interface de commande avec la freebox
+  * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation#talend-esb)
   * Interface de commande avec la télévision Freebox
 
 
@@ -13,11 +13,21 @@ Cette page présente l'installation des composants logiciels de Домаtique
 #### Interface FREEBOX
 
 ##### Installation
-_Prérequis : _
+_ Prérequis : _
 Installer la feature camel:http4 (feature:install camel-http4)
 
 Depuis la console Talend : 
+- bundle:install -s mvn:com.terrier.domotique/interface-box/0.0.1-SNAPSHOT
 
+***
+
+#### Interface FREEBOX TV
+
+##### Installation
+_ Prérequis : _
+Installer la feature camel:http4 (feature:install camel-http4)
+
+Depuis la console Talend : 
 - bundle:install -s mvn:com.terrier.domotique/interface-tv/0.0.1-SNAPSHOT
 
 ***
