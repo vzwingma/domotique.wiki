@@ -50,9 +50,10 @@ Depuis la console Talend :
 
 #### Interface FREEBOX TV
 
-##### Installation
-Prérequis : 
+##### Prérequis : 
 - Installer la feature camel:http4 (`feature:install camel-http4`)
+
+##### Installation
 
 - Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
 
