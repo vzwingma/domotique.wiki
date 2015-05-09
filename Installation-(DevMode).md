@@ -56,11 +56,13 @@ Depuis la console Talend :
 #### Talend ESB
 
 ##### Installation
-1. Télécharger l'archive TalendESB depuis le site de Talend
-2. Dézipper l'archive
+- Télécharger l'archive TalendESB depuis le site de Talend
+- Dézipper l'archive
 
 ##### Configuration
-3. Editer le fichier TESB_SE-V6.0.0\container\etc\org.ops4j.pax.url.mvn.cfg et compléter les clés 
+- Copier les fichiers du répertoire des sources \domotique\src\main\resources\karaf\etc dans TESB_SE-V6.0.0\container\etc\
+
+- Editer le fichier TESB_SE-V6.0.0\container\etc\org.ops4j.pax.url.mvn.cfg et compléter les clés 
 - `org.ops4j.pax.url.mvn.settings`
 - `org.ops4j.pax.url.mvn.localRepository`
 pour lier le serveur au repository Maven
