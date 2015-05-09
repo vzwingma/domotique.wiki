@@ -1,1 +1,17 @@
-Bienvenue sur l'application Домаtique
+# Bienvenue sur l'application Домаtique
+
+***
+
+
+Cette application est une application domotique composée de plusieurs modules : 
+### Serveur central
+1. Module IHM
+2. Module de commandes REST
+3. Module de commandes plannifiées
+4. Module d'interface Freebox
+5. Module d'interface Freebox TV
+6. Module d'interface radio
+
+### Applications smartphone
+1. Application de commande Android
+2. Application de commande IOS
