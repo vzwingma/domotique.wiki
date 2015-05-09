@@ -8,6 +8,12 @@ Ce module est basé sur la spec OSGi EventAdmin et permet d'échanger des messag
 
 - com/terrier/domotique/interfaces/box/NetworkEvent/CONNECTED
 
+Les topics ci dessus contiennent les propriétés suivantes dans un bundle event object:
+
+- NetworkEventEnum.smartphoneEvent.id = Id de l'evenement
+
+- NetworkEventEnum.smartphoneEvent.presents = Booléen de présence de smartphones
+
 ***
 
 ### Topics systèmes 
