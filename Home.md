@@ -1,1 +1,1 @@
-Welcome to the domotique wiki!
+Bienvenue sur l'application Домаtique
