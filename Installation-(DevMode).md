@@ -3,10 +3,20 @@
 Cette page présente l'installation des composants logiciels de Домаtique
 * Le serveur [Talend ESB](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#talend-esb)
 * Les modules logiciels OSGi :
+  * Module Communs
   * Interface de commande REST
   * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
   * Interface de commande avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
 
+
+***
+
+#### Communs
+
+##### Installation
+Depuis la console Talend : 
+
+- `bundle:install -s mvn:com.terrier.domotique/communs/0.0.1-SNAPSHOT`
 
 ***
 
