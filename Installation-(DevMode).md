@@ -12,35 +12,33 @@ Cette page présente l'installation des composants logiciels de Домаtique
 
 #### Interface FREEBOX
 
-##### Prérequis : 
-
+##### Prérequis
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 - Installer la feature camel:gson (`feature:install camel-gson`)
 - Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
+- Installer le bundle commun (`bundle:install -s mvn:com.terrier.domotique/interface-box/0.0.1-SNAPSHOT`)
 
 ##### Installation
-
 - Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
-
 - Modifier les valeurs de la manière suivante : 
 
-> Connexion à l'API v3 de la freebox
+     > Connexion à l'API v3 de la freebox
 
-> `interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
+     > `interface-box.api.3.url=http4://mafreebox.freebox.fr/api/v3/`
 
-> `interface-box.api.3.app.token=`[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox
+     > `interface-box.api.3.app.token=`[Token applicatif](http://dev.freebox.fr/sdk/os/login/) généré depuis la freebox
 
-> `interface-box.api.3.app.id=`Identifiant application associé au token
+     > `interface-box.api.3.app.id=`Identifiant application associé au token
 
-> `interface-box.api.3.id=2`
+     > `interface-box.api.3.id=2`
 
-> Période de supervision des connexions réseau (en seconde)
+     > Période de supervision des connexions réseau (en seconde)
 
-> `interface-box-spv-connexions=60`
+     > `interface-box-spv-connexions=60`
 
-> Compteur avant changement d'état
+     > Compteur avant changement d'état
 
-> `interface-box.compteur.chgt.etat=3`
+     > `interface-box.compteur.chgt.etat=3`
 
 
 
@@ -52,15 +50,12 @@ Depuis la console Talend :
 
 #### Interface FREEBOX TV
 
-##### Prérequis : 
+##### Prérequis
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 
 ##### Installation
-
 - Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
-
 - Modifier les valeurs de la manière suivante : 
-
 > Commande d'interface avec la Télécommande
 
 > ` interface-tv.code.freebox=`Code de la télécommande
