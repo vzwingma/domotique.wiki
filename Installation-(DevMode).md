@@ -16,6 +16,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
 
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 - Installer la feature camel:gson (`feature:install camel-gson`)
+- Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
 
 ##### Installation
 
