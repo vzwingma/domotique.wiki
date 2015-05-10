@@ -85,7 +85,7 @@ Depuis la console Talend :
 
 ***
 
-#### Traces
+#### Gestion des événements et traçabilité
 
 ##### Pré-requis
 - Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
@@ -93,7 +93,7 @@ Depuis la console Talend :
 ##### Installation
 Depuis la console Talend : 
 
-- `bundle:install -s mvn:com.terrier.domotique/tracabilite/0.0.1-SNAPSHOT`
+- `bundle:install -s mvn:com.terrier.domotique/events/0.0.1-SNAPSHOT`
 
 ***
 
