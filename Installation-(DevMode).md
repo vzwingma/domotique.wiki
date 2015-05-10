@@ -5,9 +5,9 @@ Cette page présente l'installation des composants logiciels de Домаtique
 * Les modules logiciels OSGi :
   * [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs)
   * Gestion des [événements et traçabilité](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9)
-  * Interface de commande REST
-  * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
-  * Interface de commande avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
+  * Interface de [Commandes et Interface REST](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-commandes-et-interface-rest)
+  * Interface avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
+  * Interface avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
 
 
 ***
