@@ -7,7 +7,7 @@ Ce module gère les événements générés par l'application et gère les statu
 Ce module écoute les messages des topics [EventAdmin](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Messaging) et les enregistre dans les logs
 
 ### Architecture
-[lien](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Traces)
+[lien](https://github.com/vzwingma/domotique/wiki/_Architecture-%3A-Module-Evénements)
 
 ### Installation
 [lien](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#traces)
