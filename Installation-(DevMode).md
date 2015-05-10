@@ -4,10 +4,11 @@ Cette page présente l'installation des composants logiciels de Домаtique
 * Le serveur [Talend ESB](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#talend-esb)
 * Les modules logiciels OSGi :
   * [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs)
+  * Gestion des [événements et traçabilité](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9)
   * Interface de commande REST
   * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
   * Interface de commande avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
-  * Gestion des [événements et traçabilité](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9)
+
 
 ***
 
@@ -26,7 +27,7 @@ Depuis la console Talend :
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 - Installer la feature camel:gson (`feature:install camel-gson`)
 - Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
-- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
+- Installer le bundle [Events](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
 
 ##### Installation
 - Copier le fichier de configuration `domatique-interface-box.cfg` dans TESB_SE-V6.0.0\container\etc
