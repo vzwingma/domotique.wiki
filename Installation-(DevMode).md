@@ -41,6 +41,13 @@ Depuis la console Talend :
 - Installer la feature camel:jetty (`feature:install camel-jetty9`)
 
 ##### Installation
+- Copier le fichier de configuration `domatique-commandes.cfg` dans TESB_SE-V6.0.0\container\etc
+- Modifier les valeurs de la manière suivante : 
+
+     > `commandes.rest.host=localhost`
+
+     > `commandes.rest.port=9090`
+
 Depuis la console Talend : 
 
 - `bundle:install -s mvn:com.terrier.domotique/commandes/0.0.1-SNAPSHOT`
