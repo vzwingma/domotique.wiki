@@ -21,12 +21,24 @@ Depuis la console Talend :
 
 ***
 
+#### Gestion des événements et traçabilité
+
+##### Pré-requis
+- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
+- Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
+
+##### Installation
+Depuis la console Talend : 
+
+- `bundle:install -s mvn:com.terrier.domotique/events/0.0.1-SNAPSHOT`
+
+***
+
 #### Interface FREEBOX
 
 ##### Prérequis
 - Installer la feature camel:http4 (`feature:install camel-http4`)
 - Installer la feature camel:gson (`feature:install camel-gson`)
-- Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
 - Installer le bundle [Events](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9) 
 
 ##### Installation
@@ -86,18 +98,9 @@ Depuis la console Talend :
 - `bundle:install -s mvn:com.terrier.domotique/interface-tv/0.0.1-SNAPSHOT`
 
 ***
-
-#### Gestion des événements et traçabilité
-
-##### Pré-requis
-- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
-- Installer la feature camel:eventadmin (`feature:install camel-eventadmin`)
-
-##### Installation
-Depuis la console Talend : 
-
-- `bundle:install -s mvn:com.terrier.domotique/events/0.0.1-SNAPSHOT`
-
+***
+### Socle logiciel
+***
 ***
 
 #### Talend ESB
