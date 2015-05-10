@@ -89,6 +89,7 @@ Depuis la console Talend :
 
 ##### Pré-requis
 - Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
+- Installer la feature camel:eventadmin (feature:install camel-eventadmin)
 
 ##### Installation
 Depuis la console Talend : 
