@@ -1,4 +1,4 @@
-Ce module réalise l'interface avec la Freebox v6 (API v3).
+Ce module gère les événements générés par l'application et gère les status des composants domotiques et des modules OSGi
 
 ### Fonctions
 
