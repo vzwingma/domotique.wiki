@@ -8,9 +8,13 @@ Il est composé de routes CAMEL :
 
 - ##### ITr-NetworkEvents (eventadmin)
 
-     Ecoute le topic `com/terrier/domotique/interfaces/box/NetworkEvent/CONNECTED` et loggue l'événement
+     - Ecoute le topic `com/terrier/domotique/interfaces/box/NetworkEvent/CONNECTED` 
+     - Loggue l'événement
+     - Enregistre le statut de présence
 
 - ##### ITr-BundleEvent (eventadmin)
 
-     Ecoute les topics `org/osgi/framework/BundleEvent/` et loggue l'événement
+     - Ecoute les topics `org/osgi/framework/BundleEvent/*`
+     - Loggue l'événement
+     - Enregistre les statuts des bundles
 
