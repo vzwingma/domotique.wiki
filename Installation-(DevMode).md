@@ -38,7 +38,7 @@ Depuis la console Talend :
 
 ##### Pré-requis
 - Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
-- Installer la feature camel:jetty (`feature:install camel-jetty`)
+- Installer la feature camel:jetty (`feature:install camel-jetty9`)
 
 ##### Installation
 Depuis la console Talend : 
