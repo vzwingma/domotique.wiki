@@ -34,6 +34,19 @@ Depuis la console Talend :
 
 ***
 
+#### Gestion des commandes et Interface REST
+
+##### Pré-requis
+- Installer le bundle [Communs](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#communs) 
+- Installer la feature camel:jetty (`feature:install camel-jetty`)
+
+##### Installation
+Depuis la console Talend : 
+
+- `bundle:install -s mvn:com.terrier.domotique/commandes/0.0.1-SNAPSHOT`
+
+***
+
 #### Interface FREEBOX
 
 ##### Prérequis
