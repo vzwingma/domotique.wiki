@@ -7,7 +7,7 @@ Cette page présente l'installation des composants logiciels de Домаtique
   * Interface de commande REST
   * Interface de commande avec la [Freebox](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox)
   * Interface de commande avec la télévision [Freebox TV](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#interface-freebox-tv)
-  * [Gestion des événements et traçabilité](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#traces)
+  * [Gestion des événements et traçabilité](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9)
 
 ***
 
