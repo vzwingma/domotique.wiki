@@ -6,7 +6,7 @@
 Cette application est une application domotique composée de plusieurs modules : 
 ##### Serveur central
 1. Module IHM
-2. [Module de commandes REST](https://github.com/vzwingma/domotique/wiki/_Module-Commandes)
+2. [Module de commandes (et interface REST)](https://github.com/vzwingma/domotique/wiki/_Module-Commandes)
 3. Module de commandes plannifiées
 4. [Module d'interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 5. [Module d'interface Freebox TV](https://github.com/vzwingma/domotique/wiki/_Module-Freebox-TV)
