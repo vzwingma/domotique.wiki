@@ -10,6 +10,8 @@ Le module expose une interface REST permettant de réaliser les commandes domoti
 Sinon il y a un code HTTP d'erreur et un message correspondant.
 - 404 : Si la commande est introuvable ou si le module est arrêté
 
+La liste des services REST est défini dans la page [Architecture](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Commandes)
+
 ##### Recettes
 
 Ce module gère également les "recettes" qui sont un ensemble d'actions qui peuvent être déclenchées simultanément.
