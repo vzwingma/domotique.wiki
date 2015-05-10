@@ -10,4 +10,4 @@ Ce module écoute les messages des topics [EventAdmin](https://github.com/vzwing
 [lien](https://github.com/vzwingma/domotique/wiki/_Architecture-%3A-Module-Evénements)
 
 ### Installation
-[lien](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#traces)
+[lien](https://github.com/vzwingma/domotique/wiki/Installation-(DevMode)#gestion-des-%C3%A9v%C3%A9nements-et-tra%C3%A7abilit%C3%A9)
