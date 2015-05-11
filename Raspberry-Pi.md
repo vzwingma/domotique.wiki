@@ -13,4 +13,4 @@ Cette page présente les commandes pour le Raspberry Pi
 ##### Configuration
 
 Lancer la commande :  `sudo raspi-config`
-
+![Configuration Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-config.png)
