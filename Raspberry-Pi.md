@@ -21,7 +21,7 @@ Sélectionner les catégories suivantes :
 
 - 2) Changement du mot de passe de l'utilisateur pi
 
-**Modifier le mot de passe de l'utilisateur pi**
+       **Modifier le mot de passe de l'utilisateur pi**
 
 - 4) Internalisation Options
      - locale :  fr_FR.UTF-8 UTF-8  
