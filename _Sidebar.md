@@ -7,3 +7,5 @@
 [Interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 
 [Interface Freebox TV](https://github.com/vzwingma/domotique/wiki/_Module-Freebox-TV)
+
+[Interface Radio](https://github.com/vzwingma/domotique/wiki/_Module-Radio)
