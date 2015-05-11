@@ -1,0 +1,39 @@
+Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va permettre d'écouter le récepteur radio et également envoyer des commandes radio.
+
+
+### GPIO
+
+#### Map des GPIO du Raspberry 2
+
+![GPIO](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/GPIO_Pi2.png)
+
+
+L'interface est réalisée via la librairie [WiringPI](http://wiringpi.com/)  (thanks to Gordon Henderson)
+
+#### Installation
+
+L'installation est reprise de la procédure décrite sur [wiringpi.com](http://wiringpi.com/download-and-install/)
+
+- `sudo apt-get install git-core`
+- `mkdir -p ~/appli/`
+- `cd ~/appli/`
+- `git clone git://git.drogon.net/wiringPi`
+- `cd wiringPi`
+- `git pull origin`
+- `./build`
+
+Test de l'installation
+- `gpio -v`
+
+> gpio version: 2.26
+> Copyright (c) 2012-2015 Gordon Henderson
+> This is free software with ABSOLUTELY NO WARRANTY.
+> For details type: gpio -warranty
+
+> Raspberry Pi Details:
+>   Type: Model 2, Revision: 1.1, Memory: 1024MB, Maker: Sony
+
+Test de lecture
+- `gpio readall`
+
+doit présenter la liste des IO du Raspberry
