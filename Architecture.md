@@ -1,6 +1,7 @@
 ## Architecture physique
 
-L'application est basée sur un Raspberry Pi 2 et les modules radio Emetteur/Recepteur 433MHz
+L'application est basée sur un [Raspberry Pi 2](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi) et les modules radio [Emetteur/Recepteur 433MHz](http://www.seeedstudio.com/wiki/index.php?title=433Mhz_RF_link_kit)
+
 
 ## Architecture logicielle
 
