@@ -1,5 +1,8 @@
 Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va permettre d'écouter le récepteur radio et également envoyer des commandes radio.
 
+- [GPIO Raspberry Pi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#gpio)
+- [Recepteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
+
 
 ### GPIO
 
