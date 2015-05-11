@@ -1,3 +1,7 @@
+## Architecture physique
+
+L'application est basée sur un Raspberry Pi 2 et les modules radio Emetteur/Recepteur 433MHz
+
 ## Architecture logicielle
 
 ### Système central 
@@ -12,3 +16,4 @@ L'application est basée sur Talend ESB 6.0 :
 - [Architecture Module Freebox](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox)
 - [Architecture Module Freebox TV](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox-TV)
 - [Architecture Module Evénements et traçabilité](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Ev%C3%A9nements)
+- [Architecture Module radio](https://github.com/vzwingma/domotique/wiki/_Architecture-%3A-Module-Radio-In)
