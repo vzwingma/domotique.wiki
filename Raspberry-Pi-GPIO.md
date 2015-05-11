@@ -40,3 +40,10 @@ Test de lecture
 - `gpio readall`
 
 doit présenter la liste des IO du Raspberry
+
+
+### Recepteur Radio Pi
+
+Le branchement est le suivant : 
+
+![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
