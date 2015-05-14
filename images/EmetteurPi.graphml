@@ -570,12 +570,12 @@ GND</y:NodeLabel>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="330.86736000000207"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="50.6875" x="-44.378341999999904" y="-4.5115078750022235">#13
-GPIO 27<y:LabelModel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="50.6875" x="-56.46723543999872" y="-33.75686595500275">#11
+GPIO 17<y:LabelModel>
               <y:SmartNodeLabelModel distance="4.0"/>
             </y:LabelModel>
             <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="-3.672431999999984" nodeRatioY="1.531610666666296" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.5" nodeRatioX="-0.5" nodeRatioY="-0.5" offsetX="-5.779735439998717" offsetY="-0.3545222050027519" upX="0.0" upY="-1.0"/>
             </y:ModelParameter>
           </y:NodeLabel>
           <y:Shape type="ellipse"/>
@@ -785,8 +785,8 @@ GPIO 27<y:LabelModel>
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
-            <y:Point x="64.79473920000045" y="284.3211008000011"/>
-            <y:Point x="142.19275520000045" y="325.60878080000106"/>
+            <y:Point x="76.26353920000044" y="284.3211008000011"/>
+            <y:Point x="173.32235520000043" y="317.08910080000106"/>
           </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="none"/>
@@ -797,20 +797,21 @@ GPIO 27<y:LabelModel>
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
-            <y:Point x="249.9994752000005" y="197.02714880000113"/>
-            <y:Point x="299.5632192000006" y="261.38350080000123"/>
+            <y:Point x="153.9892352000005" y="208.49594880000112"/>
+            <y:Point x="271.0550592000006" y="210.59310080000125"/>
+            <y:Point x="290.9638643200013" y="279.24273663999946"/>
           </y:Path>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="none"/>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e2" source="n2" target="n33">
+    <edge id="e2" source="n2" target="n31">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
-            <y:Point x="184.15996800000005" y="346.54272000000003"/>
-            <y:Point x="83.11205120000051" y="357.1453184000004"/>
+            <y:Point x="156.63484800000003" y="349.81952000000007"/>
+            <y:Point x="65.1604300800005" y="353.6221030400004"/>
           </y:Path>
           <y:LineStyle color="#0000FF" type="line" width="1.0"/>
           <y:Arrows source="none" target="none"/>

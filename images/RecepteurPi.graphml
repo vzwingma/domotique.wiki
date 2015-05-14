@@ -139,10 +139,10 @@
     <node id="n7">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="171.6394239999999" width="155.95199999999997" x="-52.1696000000001" y="190.16928000000067"/>
+          <y:Geometry height="171.6394239999999" width="137.27423999999996" x="-52.1696000000001" y="190.16928000000067"/>
           <y:Fill color="#008000" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="sandwich" modelPosition="n" textColor="#000000" visible="true" width="83.365234375" x="36.293382812499985" y="-22.701171875">Raspberry Pi 2</y:NodeLabel>
+          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="sandwich" modelPosition="n" textColor="#000000" visible="true" width="83.365234375" x="26.95450281249998" y="-22.701171875">Raspberry Pi 2</y:NodeLabel>
           <y:Shape type="roundrectangle"/>
         </y:ShapeNode>
       </data>
@@ -588,12 +588,12 @@ GND</y:NodeLabel>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="310.3294400000013"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="custom" textColor="#000000" visible="true" width="35.125" x="-35.783064271999876" y="-2.6655039380013363">#11
-GPIO 17<y:LabelModel>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="custom" textColor="#000000" visible="true" width="35.125" x="-35.783064271999876" y="15.652504381999279">#13
+GPIO 27<y:LabelModel>
               <y:SmartNodeLabelModel distance="4.0"/>
             </y:LabelModel>
             <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.0" nodeRatioX="-0.5" nodeRatioY="1.022546218666444" offsetX="-0.6580642719998764" offsetY="0.0" upX="0.0" upY="-1.0"/>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="-0.5" nodeRatioX="-0.5" nodeRatioY="0.5" offsetX="-0.6580642719998764" offsetY="9.652504381999279" upX="0.0" upY="-1.0"/>
             </y:ModelParameter>
           </y:NodeLabel>
           <y:Shape type="ellipse"/>
@@ -646,14 +646,14 @@ GPIO 17<y:LabelModel>
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
             <y:Point x="159.29765120000047" y="219.57153280000114"/>
-            <y:Point x="223.4573952000005" y="252.20846080000115"/>
+            <y:Point x="214.9377152000005" y="262.6942208000012"/>
           </y:Path>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="none"/>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e2" source="n2" target="n34">
+    <edge id="e2" source="n2" target="n32">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
