@@ -2,7 +2,7 @@ Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va per
 
 - [GPIO Raspberry Pi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#gpio)
 - [Recepteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
-
+- [Emetteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
 
 ### GPIO
 
@@ -48,20 +48,23 @@ Choisir un pin GPIOx dont le mode est IN. (le niveau par défaut sera 0)
 
 ### Recepteur Radio Pi
 
+##### Schéma électrique
 Le branchement est le suivant : 
 
 ![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
 
+##### Commandes
 Le récepteur est branché sur le GPIO 27 (pin physique #13, wiringPi #2)
 
 ### Emetteur Radio Pi
-
+##### Schéma électrique
 Le branchement est le suivant : 
 
 ![Emetteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/EmetteurPi.png)
 
 L'émetteur est branché sur le GPIO 17 (pin physique #11, wiringPi #0)
 
+##### Commandes
 Pour commander le GPIO, il doit être en mode OUT; pour cela lancer la commande 
 
      gpio mode #WiringPI in ou out : 
@@ -80,3 +83,8 @@ ce qui donne
      gpio write 0 0
 
 Cela doit allumer puis éteindre la led.
+
+##### Commandes par script
+Pour cela récupérer le script radioEmission.cpp puis le compiler avec la commande suivante : 
+
+     g++ radioEmission.cpp -o radioEmission -lwiringPi
