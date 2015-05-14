@@ -135,7 +135,7 @@
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="34.566399999999916" y="206.0435200000007"/>
           <y:Fill color="#FF0000" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="sides" modelPosition="e" textColor="#000000" visible="true" width="46.3515625" x="17.103999999999985" y="-9.785171875000003">#2
+          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="sides" modelPosition="e" textColor="#000000" visible="true" width="32.234375" x="17.103999999999985" y="-4.884781250000003">#2
 DC +5V</y:NodeLabel>
           <y:Shape type="ellipse"/>
         </y:ShapeNode>
@@ -309,7 +309,7 @@ DC +5V</y:NodeLabel>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="251.0353600000021"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="sides" modelPosition="e" textColor="#000000" visible="true" width="30.666015625" x="10.0" y="-13.701171874999972">#4
+          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="sides" modelPosition="e" textColor="#000000" visible="true" width="21.77734375" x="10.0" y="-8.800781249999972">#4
 GND</y:NodeLabel>
           <y:Shape type="ellipse"/>
         </y:ShapeNode>
@@ -570,7 +570,7 @@ GND</y:NodeLabel>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="330.86736000000207"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="50.6875" x="-56.46723543999872" y="-33.75686595500275">#11
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="custom" textColor="#000000" visible="true" width="35.125" x="-40.90473543999872" y="-23.956084705002752">#11
 GPIO 17<y:LabelModel>
               <y:SmartNodeLabelModel distance="4.0"/>
             </y:LabelModel>
