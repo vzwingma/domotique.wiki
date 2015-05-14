@@ -42,11 +42,14 @@ Test de l'installation
 Test de lecture
 - `gpio readall`
 
-doit présenter la liste des IO du Raspberry
+La commande ci dessus doit présenter la liste des IO du Raspberry
 
+Choisir un pin GPIOx dont le mode est IN. (le niveau par défaut sera 0)
 
 ### Recepteur Radio Pi
 
 Le branchement est le suivant : 
 
 ![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
+
+Le récepteur est branché sur le GPIO 27 (pin physique #11, wiringPi #2)
