@@ -11,4 +11,3 @@ Ce module reçoit les commandes  et les transmets sous forme de trames radio
 
 [Recepteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
 
-### Installation
