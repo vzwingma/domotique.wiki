@@ -3,10 +3,10 @@
 ***
 
 
-Cette application est une application domotique composée de plusieurs modules : 
+Cette installation domotique composée de plusieurs modules : 
 ##### Serveur central
-1. [IHM Domoticz](https://github.com/vzwingma/domotique/wiki/Domoticz)
-2. [Module de commandes vocale YANA-Server](https://github.com/vzwingma/domotique/wiki/Domoticz#application-yana-commande-vocale)
+1. [Application de gestion](https://github.com/vzwingma/domotique/wiki/Domoticz) basée sur Domoticz
+2. [Module de commandes vocale](https://github.com/vzwingma/domotique/wiki/Domoticz#application-yana-commande-vocale) basée sur YANA-Server
 3. [Module d'interface radio](https://github.com/vzwingma/domotique/wiki/_Module-Radio)
 4. [Scripts de commandes LUA dans Domoticz](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
 
