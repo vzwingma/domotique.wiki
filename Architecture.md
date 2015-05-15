@@ -20,6 +20,4 @@ Les commandes vocales des applications smartphones YANA sont envoyées à YANA-S
 - [YANA](https://github.com/vzwingma/domotique/wiki/Domoticz#application-yana-commande-vocale) pour la réception des commandes vocales issues des applications smartphones, et transmission des ordres vers Domoticz
 - [Module radio](https://github.com/vzwingma/domotique/wiki/_Module-Radio) pour l'envoi de commandes radio vers les équipements (prises Chacon)
 
-Les événements et les scénarios de Domoticz sont complétés par les scripts LUA suivants : 
-- [Freebox](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox)
-- [Freebox TV](https://github.com/vzwingma/domotique/wiki/_Architecture-:-Module-Freebox-TV)
+Les événements et les scénarios de Domoticz sont complétés par des [scripts LUA](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-LUA)
