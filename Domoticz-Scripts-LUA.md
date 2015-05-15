@@ -23,3 +23,8 @@ Télécharger le script [ici](https://github.com/vzwingma/domotique/blob/master/
 Le script est plus précis, il utilise l'API v3 exposé par la Freebox Serveur Revolution qui maintiens la liste des périphériques connectés.
 
 Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état des interrupteurs correspondants au smartphone dans Domoticz.
+
+## Commande Freebox Player
+Télécharger le script [ici](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_device_freebox_tv.lua)
+
+Ce script permet de démarrer la TV, à sélectionner le bouquet CanalSat puis à lancer la chaine ``
