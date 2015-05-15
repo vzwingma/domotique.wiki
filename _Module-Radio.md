@@ -7,6 +7,7 @@ Ce module gère les commandes radio envoyées du Raspberry Pi vers le module rad
 Ce module reçoit les commandes  et les transmets sous forme de trames radio
 
 ### Architecture
-[lien](https://github.com/vzwingma/domotique/wiki/_Architecture-%3A-Module-Radio-In)
+[Emetteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
 
-### Installation
+[Recepteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
+
