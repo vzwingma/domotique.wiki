@@ -48,9 +48,16 @@ Enfin éditer le fichier de configuration pour :
 
 ##### Scripts LUA
 
-La page des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
+###### Conception 
+La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
 
-Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+###### Installation
+
+- Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+
+- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
+
+     `IP_Smartphone_V : IP du smartphone à pinguer`
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
