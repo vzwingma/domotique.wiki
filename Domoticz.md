@@ -1,1 +1,55 @@
-de
+L'IHM de gestion domotique est basée sur l'application [Domoticz](http://www.domoticz.com/)
+
+### Installation
+
+Domoticz est installé sur le Raspberry PI via le package [tar.gz](http://domoticz.sourceforge.net/beta/domoticz_linux_armv7l.tgz). Il est également possible d'utiliser une image sur carte SD spécifique avec Domoticz préinstallé.
+
+La procédure est décrite [ici](http://www.domoticz.com/wiki/Installing_and_running_Domoticz_on_a_Raspberry_PI)
+
+     sudo apt-get update
+     sudo apt-get upgrade
+     sudo reboot
+
+puis au redémarrage 
+
+     sudo rpi-update
+     sudo reboot
+
+puis au redémarrage 
+
+     sudo apt-get install cmake make gcc g++ libboost-dev libboost-thread-dev libboost-system-dev libboost-python-dev libssl-dev subversion curl libcurl4-openssl-dev libusb-dev
+
+     mkdir domoticz
+     cd domoticz
+     wget http://domoticz.sourceforge.net/beta/domoticz_linux_armv7l.tgz
+     tar xvfz domoticz_linux_armv7l.tgz
+     rm domoticz_linux_armv7l.tgz
+
+Préparer domoticz pour démarrer avec le Pi
+
+     sudo cp domoticz.sh /etc/init.d
+     sudo chmod +x /etc/init.d/domoticz.sh
+     sudo update-rc.d domoticz.sh defaults
+
+Enfin éditer le fichier de configuration pour : 
+- modifier le chemin vers Domoticz (variable DAEMON)
+- modifier le port exposé par l'application (8080 dans la variable DAEMON_ARGS)
+
+     sudo vi /etc/init.d/domoticz.sh
+
+
+> USERNAME=pi
+
+> DAEMON=/home/$USERNAME/domoticz/$NAME
+
+> DAEMON_ARGS="-daemon -www 8080"
+
+### Exploitation
+
+##### Démarrage 
+
+     sudo service domoticz.sh start
+
+##### Arrêt de Domoticz
+
+     sudo service domoticz.sh stop
