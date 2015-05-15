@@ -12,4 +12,4 @@ Cette installation domotique composée de plusieurs modules :
 
 ##### Applications smartphone
 1. Application de commande vocale [Android](https://play.google.com/store/apps/details?id=fr.nover.yana&hl=fr)
-2. Application de commande [IOS](https://appsto.re/fr/xC-s5.i)
+2. Application de commande vocale [IOS](https://appsto.re/fr/xC-s5.i)
