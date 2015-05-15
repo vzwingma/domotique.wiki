@@ -1,4 +1,4 @@
-## Modules
+## Scripts LUA pour Domoticz
 
 [Interface Freebox](https://github.com/vzwingma/domotique/wiki/_Module-Freebox)
 
