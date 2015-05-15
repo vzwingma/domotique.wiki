@@ -4,7 +4,7 @@ La documentation en [PDF](http://www.domoticz.com/DomoticzManual.pdf)
 
 ### Installation
 
-##### Application Domoticz
+#### Application Domoticz
 
 Domoticz est installé sur le Raspberry PI via le package [tar.gz](http://domoticz.sourceforge.net/beta/domoticz_linux_armv7l.tgz). Il est également possible d'utiliser une image sur carte SD spécifique avec Domoticz préinstallé.
 
@@ -49,12 +49,12 @@ Enfin éditer le fichier de configuration pour :
 > DAEMON_ARGS="-daemon -www 8080"
 
 
-##### Configuration Domoticz
+#### Configuration Domoticz
 
 Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
 
 
-##### Scripts LUA
+#### Scripts LUA
 
 ###### Conception 
 La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
@@ -69,6 +69,29 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
      `IP_Smartphone_S : type=chaine : IP du smartphone S à pinguer`
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
+
+#### Application [YANA](http://easydomoticz.com/domoticz-et-yana/) (Commande vocale) 
+
+     mkdir ~/appli/yana
+     cd ~/appli/yana
+     sudo apt-get install php5-curl
+     sudo wget https://raw.githubusercontent.com/ldleman/yana-server/master/install.sh
+     sudo chmod +x install.sh
+     sudo ./install.sh
+
+Normalement, l'installation se passe correctement et le message suivant s'affiche : 
+
+     Vous avez installé / mis à jour YANA (You Are Not Alone)
+     Rendez vous sur: http://192.168.1.67/yana-server
+     Pour finir l'installation! :D
+
+Lancer l'IHM de [yana-server](http://192.168.1.67/yana-server) et remplir les champs
+
+Dans Configuration, rechercher le plugin Domoticz; installer-le, activer-le.
+
+Dans Préférence/ Onglet Domoticz, renseigner les paramètres de serveurs vers Domoticz
+
+
 
 ### Exploitation
 
