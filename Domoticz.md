@@ -63,7 +63,8 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 - Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
 
-     `IP_Smartphone_V : IP du smartphone à pinguer`
+     `IP_Smartphone_V : type=chaine : IP du smartphone V à pinguer`
+     `IP_Smartphone_S : type=chaine : IP du smartphone S à pinguer`
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
