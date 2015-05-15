@@ -48,6 +48,8 @@ Enfin éditer le fichier de configuration pour :
 
 ##### Scripts LUA
 
+La page des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
+
 Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
