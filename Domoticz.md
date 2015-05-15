@@ -91,15 +91,3 @@ Lancer l'IHM de [yana-server](http://192.168.1.67/yana-server) et remplir les ch
 Dans Configuration, rechercher le plugin Domoticz; installer-le, activer-le.
 
 Dans Préférence/ Onglet Domoticz, renseigner les paramètres de serveurs vers Domoticz
-
-
-
-### Exploitation
-
-##### Démarrage 
-
-     sudo service domoticz.sh start
-
-##### Arrêt de Domoticz
-
-     sudo service domoticz.sh stop
