@@ -1,5 +1,7 @@
 L'IHM de gestion domotique est basée sur l'application [Domoticz](http://www.domoticz.com/)
 
+La documentation en [PDF](http://www.domoticz.com/DomoticzManual.pdf)
+
 ### Installation
 
 ##### Application Domoticz
