@@ -1,10 +1,10 @@
+# Domoticz
+
 L'IHM de gestion domotique est basée sur l'application [Domoticz](http://www.domoticz.com/)
 
 La documentation en [PDF](http://www.domoticz.com/DomoticzManual.pdf)
 
-### Installation
-
-#### Application Domoticz
+## Installation
 
 Domoticz est installé sur le Raspberry PI via le package [tar.gz](http://domoticz.sourceforge.net/beta/domoticz_linux_armv7l.tgz). Il est également possible d'utiliser une image sur carte SD spécifique avec Domoticz préinstallé.
 
@@ -49,17 +49,16 @@ Enfin éditer le fichier de configuration pour :
 > DAEMON_ARGS="-daemon -www 8080"
 
 
-#### Configuration Domoticz
+## Configuration Domoticz
 
 Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
 
+## Scripts LUA
 
-#### Scripts LUA
-
-###### Conception 
+#### Conception 
 La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
 
-###### Installation
+#### Installation des scripts
 
 - Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
 - Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
@@ -71,7 +70,7 @@ Les variables sont les suivantes :
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
-#### Application [YANA](http://easydomoticz.com/domoticz-et-yana/) (Commande vocale) 
+# Application [YANA](http://easydomoticz.com/domoticz-et-yana/) (Commande vocale) 
 
      mkdir ~/appli/yana
      cd ~/appli/yana
