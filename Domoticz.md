@@ -46,6 +46,12 @@ Enfin éditer le fichier de configuration pour :
 
 > DAEMON_ARGS="-daemon -www 8080"
 
+
+##### Configuration Domoticz
+
+Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
+
+
 ##### Scripts LUA
 
 ###### Conception 
