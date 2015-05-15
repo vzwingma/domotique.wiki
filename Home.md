@@ -1,7 +1,5 @@
 # Gestion domotique du terrier
 
-***
-
 Cette installation domotique composée de plusieurs modules : 
 ## Serveur central
 1. [Application de gestion](https://github.com/vzwingma/domotique/wiki/Domoticz) basée sur Domoticz
