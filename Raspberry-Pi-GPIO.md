@@ -4,9 +4,9 @@ Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va per
 - [Recepteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
 - [Emetteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
 
-### GPIO
+# GPIO
 
-#### Map des GPIO du Raspberry 2
+## Map des GPIO du Raspberry 2
 
 L'image suivante présente les pins du Pi. Le sens des broches est lorsque les pins sont en haut à droite de la carte
 ![GPIO](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/GPIO_Pi2.png)
@@ -16,20 +16,21 @@ Une carte interractive est disponible [ici](http://pi.gadgetoid.com/pinout)
 
 L'interface est réalisée via la librairie [WiringPI](http://wiringpi.com/)  (thanks to Gordon Henderson)
 
-#### Installation
+## Installation
 
 L'installation est reprise de la procédure décrite sur [wiringpi.com](http://wiringpi.com/download-and-install/)
 
-- `sudo apt-get install git-core`
-- `mkdir -p ~/appli/`
-- `cd ~/appli/`
-- `git clone git://git.drogon.net/wiringPi`
-- `cd wiringPi`
-- `git pull origin`
-- `./build`
+     sudo apt-get install git-core
+     mkdir -p ~/appli/
+     cd ~/appli/
+     git clone git://git.drogon.net/wiringPi
+     cd wiringPi
+     git pull origin
+     ./build
 
 Test de l'installation
-- `gpio -v`
+
+     gpio -v
 
 > gpio version: 2.26
 > Copyright (c) 2012-2015 Gordon Henderson
@@ -39,32 +40,48 @@ Test de l'installation
 > Raspberry Pi Details:
 >   Type: Model 2, Revision: 1.1, Memory: 1024MB, Maker: Sony
 
-Test de lecture
-- `gpio readall`
+## Information sur tous les GPIO ##
+
+     gpio readall
 
 La commande ci dessus doit présenter la liste des IO du Raspberry
 
 Choisir un pin GPIOx dont le mode est IN. (le niveau par défaut sera 0)
 
-### Recepteur Radio Pi
+# Recepteur Radio Pi
 
-##### Schéma électrique
+## Schéma électrique
 Le branchement est le suivant : 
 
 ![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
 
-##### Commandes
+## Commandes
 Le récepteur est branché sur le GPIO 27 (pin physique #13, wiringPi #2)
 
-### Emetteur Radio Pi
-##### Schéma électrique
+Pour commander le GPIO, il doit être en mode IN; pour cela lancer la commande 
+
+     gpio mode #WiringPI #in/out : 
+
+ce qui donne
+
+     gpio mode 2 in
+
+Pour tester, utiliser la commande
+
+     gpio read #WiringPI
+
+ce qui donne l'état 0 ou 1 du GPIO
+
+
+# Emetteur Radio Pi
+## Schéma électrique
 Le branchement est le suivant : 
 
 ![Emetteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/EmetteurPi.png)
 
 L'émetteur est branché sur le GPIO 17 (pin physique #11, wiringPi #0)
 
-##### Commandes
+## Commandes d'émission
 Pour commander le GPIO, il doit être en mode OUT; pour cela lancer la commande 
 
      gpio mode #WiringPI in ou out : 
@@ -83,8 +100,3 @@ ce qui donne
      gpio write 0 0
 
 Cela doit allumer puis éteindre la led.
-
-##### Commandes par script
-Pour cela récupérer le script radioEmission.cpp puis le compiler avec la commande suivante : 
-
-     g++ radioEmission.cpp -o radioEmission -lwiringPi
