@@ -2,6 +2,8 @@ L'IHM de gestion domotique est basée sur l'application [Domoticz](http://www.do
 
 ### Installation
 
+##### Application Domoticz
+
 Domoticz est installé sur le Raspberry PI via le package [tar.gz](http://domoticz.sourceforge.net/beta/domoticz_linux_armv7l.tgz). Il est également possible d'utiliser une image sur carte SD spécifique avec Domoticz préinstallé.
 
 La procédure est décrite [ici](http://www.domoticz.com/wiki/Installing_and_running_Domoticz_on_a_Raspberry_PI)
@@ -43,6 +45,12 @@ Enfin éditer le fichier de configuration pour :
 > DAEMON=/home/$USERNAME/domoticz/$NAME
 
 > DAEMON_ARGS="-daemon -www 8080"
+
+##### Scripts LUA
+
+Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+
+Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
 ### Exploitation
 
