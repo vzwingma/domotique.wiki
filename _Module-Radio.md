@@ -1,13 +1,28 @@
-Ce module gère les commandes radio envoyées du Raspberry Pi vers le module radio
+# Fonctions
+Ce module gère les commandes envoyées du Raspberry Pi vers le module radio via le GPIO
 
-### Fonctions
+**Envoi de commandes radio**
 
-##### Envoi de commandes radio
+Ce module reçoit les commandes de la part de l'IHM Domoticz et les transmets sous forme de trames radio, via la librairie WiringPi et le module C radioEmission
 
-Ce module reçoit les commandes  et les transmets sous forme de trames radio
+## Installation
 
-### Architecture
-[Emetteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
+[Installation de l'émetteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
 
-[Recepteur Radio sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
+## Compilation
 
+Charger le script [radioEmission.cpp](https://github.com/vzwingma/domotique/blob/master/commandes-radio/radioEmission/radioEmission.cpp) puis le compiler sur le Raspberry Pi avec la commande suivante : 
+
+     g++ radioEmission.cpp -o radioEmission -lwiringPi
+
+## Exécution
+
+     sudo ./radioEmission $pin $telecommande $nobouton $onoff
+
+
+où 
+
+     - pin est le pin OUT du GPIO connecté à l'émetteur
+     - télécommande est le code de télécommande : 16679162
+     - noBouton le n° de bouton de la télécommande
+     - ON/OFF allumer ou éteindre la prise
