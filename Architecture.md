@@ -2,7 +2,9 @@
 
 L'application est basée sur un [Raspberry Pi 2](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi) et les modules radio [Emetteur/Recepteur 433MHz](http://add_links)
 
-Les modules radio sont connectées à des [GPIO](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO) du Raspberry Pi
+Les modules radio sont connectées à des [GPIO](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO) du Raspberry Pi pour recevoir les commandes radio.
+
+Dans la maison, les prises électriques Chacon sont à l'écoute en 433 MHz.
 
 # Architecture logicielle
 
