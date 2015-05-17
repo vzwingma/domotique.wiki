@@ -29,7 +29,7 @@ Cette commande permet de démarrer le Freebox Player, choisir CanalSat et affich
 
 La commande est découpée en deux scripts : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
-- [script bash](script_commandes_tv_start_itele.sh)
+- [script bash](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
 
 Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON. Il récupère les UserVariables suivantes : 
 
