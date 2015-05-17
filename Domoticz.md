@@ -53,7 +53,7 @@ Enfin éditer le fichier de configuration pour :
 
 Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
 
-## Scripts LUA
+## Scripts LUA et Bash
 
 #### Conception 
 La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
