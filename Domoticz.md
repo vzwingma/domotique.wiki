@@ -76,9 +76,7 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 Les variables sont les suivantes : 
 
-     IP_Smartphone_V : type=chaine : IP du smartphone V à pinguer
-     IP_Smartphone_S : type=chaine : IP du smartphone S à pinguer
-     changement_status_smartphones : type=int : 0
+![Configuration UserVars](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/conf_vars.png)
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
