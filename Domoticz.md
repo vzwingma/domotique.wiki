@@ -60,7 +60,18 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 #### Installation des scripts
 
+     mkdir -p ~/appli/domoticz/scripts/bash
+     chmod 777 ~/appli/domoticz/scripts/bash
+     mkdir -p ~/appli/domoticz/scripts/logs
+     chmod 777 ~/appli/domoticz/scripts/logs
+
 - Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+- Copier les [scripts SH](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/bash) dans ~ domoticz/scripts/bash
+- Les rendre executable par root
+
+     cd ~/appli/domoticz/scripts/bash
+     chmod 777 *.sh
+
 - Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
 
 Les variables sont les suivantes : 
