@@ -60,6 +60,17 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 #### Installation des scripts
 
+**Pré-requis : Installation de JQ**
+
+     curl -O http://stedolan.github.io/jq/download/source/jq-1.4.tar.gz
+     tar xfvz jq-1.4.tar.gz
+     cd jq-1.4
+     ./configure
+     make
+     sudo make install
+
+##### Scripts 
+ 
      mkdir -p ~/appli/domoticz/scripts/bash
      chmod 777 ~/appli/domoticz/scripts/bash
      mkdir -p ~/appli/domoticz/scripts/logs
