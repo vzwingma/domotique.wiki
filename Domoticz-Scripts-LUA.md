@@ -17,8 +17,8 @@ Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones
 Cette commande permet de démarrer le Freebox Player, choisir CanalSat et afficher la chaine.
 
 La commande est découpée en deux scripts : 
-- [script LUA](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
-- [script bash](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
+- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
+- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
 
 Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON. Il récupère les UserVariables suivantes : 
 
