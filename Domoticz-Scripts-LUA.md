@@ -28,8 +28,7 @@ Il récupère les UserVariables suivantes :
      freebox_appid : L'id de l'application utilisé lors de l'enregistrement de l'application sur l'API Freebox
      freebox_id_Smartphone_V : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
      freebox_id_Smartphone_S : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
-     interrupteur_id_Smartphone_V : id de l'interrupteur Domoticz correspondant au smartphone.
-     interrupteur_id_Smartphone_S : id de l'interrupteur Domoticz correspondant au smartphone.
+     interrupteur_id_alarme : id de l'interrupteur Domoticz correspondant à l'alarme.
      domoticz_basic_auth : login:motdepasse encodé en base64; pour faire les appels à l'API JSON de Domoticz
      script_sh_dir : Chemin vers le script sh
 
@@ -37,7 +36,12 @@ puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des 
 
 ### Script Bash
 
-Le script bash lance les commandes http de l'API de la Freebox Player via la commande `curl` 
+Le script est découpé en plusieurs étapes : 
+- lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
+    - S'authentifie auprès de la FreeBox
+    - Liste les périphériques réseau connectés à la Freebox
+- lance les commandes http de l'API de Domoticz via la commande `curl` et 
+    - Met à jour l'état de l'interrupteur `alarme` suivant le statut des 2 smartphones.
 
 #### Authentification FreeBox
 pour réaliser l'[authentification](http://dev.freebox.fr/sdk/os/login/)
@@ -58,6 +62,44 @@ Une fois l'état courant du smartphone, il reste à le comparer à l'état dans 
 #### Etat des interrupteurs dans Domoticz 
 
 Pour cela : le script appelle l'API JSON de Domoticz via le service [json.htm?type=devices&rid=`id interrupteur`](json.htm?type=devices&rid=`id interrupteur`)
+
+     La liste des interrupteurs dans Domoticz est accessible via l'API [/json.htm?type=devices]
+     {
+         "CustomImage" : 13,
+         "Data" : "On",
+         "Favorite" : 0,
+         "HardwareID" : 3,
+         "HardwareName" : "VirtualForScript",
+         "HaveDimmer" : true,
+         "HaveGroupCmd" : true,
+         "HaveTimeout" : false,
+         "ID" : "0014067",
+         "Image" : "Alarm",
+         "IsSubDevice" : false,
+         "LastUpdate" : "2015-06-01 14:40:48",
+         "Level" : 0,
+         "LevelInt" : 0,
+         "MaxDimLevel" : 15,
+         "Name" : "Alarme",
+         "Notifications" : "false",
+         "PlanID" : "0",
+         "Protected" : false,
+         "ShowNotifications" : true,
+         "SignalLevel" : 7,
+         "Status" : "On",
+         "StrParam1" : "",
+         "StrParam2" : "",
+         "SubType" : "AC",
+         "SwitchType" : "On/Off",
+         "SwitchTypeVal" : 0,
+         "Timers" : "false",
+         "Type" : "Lighting 2",
+         "TypeImg" : "lightbulb",
+         "Unit" : 1,
+         "Used" : 1,
+         "UsedByCamera" : false,
+         "idx" : "24"
+     },
 
 Si l'état dans Freebox est différent de celui de Domoticz, le script appelle l'API JSON de Domoticz via le service [json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`](json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`) afin de mettre à jour le statut de l'interrupteur représentant l'état du smartphone.
 
