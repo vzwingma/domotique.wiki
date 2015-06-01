@@ -53,6 +53,45 @@ Enfin éditer le fichier de configuration pour :
 
 Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
 
+### Script SSL 
+
+     aptitude install -y libapache2-mod-proxy-html libxml2-dev
+
+     a2enmod proxy
+     a2enmod proxy_http
+     a2enmod ssl
+     a2enmod proxy_ajp
+     a2enmod rewrite
+     a2enmod deflate
+     a2enmod headers
+     a2enmod proxy_balancer
+     a2enmod proxy_connect
+     a2enmod proxy_html
+
+     sudo vi /etc/apache2/sites-enabled/000-default.conf
+
+     Listen 8443
+     
+     NameVirtualHost *:8443
+     <VirtualHost *:8443>
+     
+     #    SSLEngine On
+
+         # Set the path to SSL certificate
+         # Usage: SSLCertificateFile /path/to/cert.pem
+     #    SSLCertificateFile /etc/apache2/ssl/domotique2.raspberry.pi.pem
+     
+         # Servers to proxy the connection, or;
+         # List of application servers:
+         # Usage:
+         # ProxyPass / http://[IP Addr.]:[port]/
+         # ProxyPassReverse / http://[IP Addr.]:[port]/
+         # Example:
+         ProxyPass / http://0.0.0.0:8080/
+         ProxyPassReverse / http://0.0.0.0:8080/
+     </VirtualHost>
+
+
 ## Scripts LUA et Bash
 
 #### Conception 
