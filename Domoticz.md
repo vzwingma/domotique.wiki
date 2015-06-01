@@ -68,7 +68,11 @@ Télécharger la configuration de la database, puis dans Domoticz (Configuration
      a2enmod proxy_connect
      a2enmod proxy_html
 
+Editer le fichier de configuration : 
+
      sudo vi /etc/apache2/sites-enabled/000-default.conf
+
+comme ceci : 
 
      Listen 8443
      
