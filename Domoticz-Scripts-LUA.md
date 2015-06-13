@@ -6,30 +6,112 @@ La documentation se trouve [ici](http://www.domoticz.com/wiki/Smart_Lua_Scripts)
 
 # Scripts 
 
-## Présence de smartphone (Obsolète)
-Télécharger le script [ici](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_time_ping_smartphone.lua)
-
-Celui ci pingue une adresse IP et change l'état d'un interrupteur dans Domoticz. Il ne fonctionne pas correctement car les iPhone ne répondent pas au ping si l'écran est éteint (le wifi est désactivé)
-
-Il se base sur la variable `IP_Smartphone_V` dans les usersVariables de Domoticz pour connaitre l'adresse IP à pinguer. Le résultat du ping (s'il change) est renvoyé dans Domoticz via l'interrupteur `Smartphone V`
-
-Afin qu'un event ne soit pas déclenché toutes les minutes parce que l'interrupteur est passé à Off par exemple, la variable `changement_status_smartphones` passe à 1 lorsqu'il y a un réel changement.
-
-La règle de notification en cas de passage à Off, réalise son traitement puis change la variable `changement_status_smartphones`, afin d'attendre le nouveau changement d'état.
-
 ## Présence de smartphones (Via Freebox)
-Télécharger le script [ici](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_time_ping_smartphones_freebox.lua)
+Ce script vérifie l'état des smartphones et mets à jour les interrupteurs correspondants dans Domoticz. Cela est utilisé pour déclencher l'alarme lorsqu'il n'y a personne à la maison et coupe les interrupteurs.
 
-Le script est plus précis, il utilise l'API v3 exposé par la Freebox Serveur Revolution qui maintiens la liste des périphériques connectés.
+Le script est plus précis que le ping de smartphone, il utilise l'API v3 exposé par la Freebox Serveur Revolution qui maintiens la liste des périphériques connectés.
+L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2 problèmes : 
+- Les smartphones étaient en DHCP, ils pouvaient donc changer d'adresses IP à tout moment. Cela aurait pu être corrigé en affectant des IP statiques.
+- L'iPhone désactive le Wifi et ne répond plus au ping lorsque l'écran est éteint.
 
-Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état des interrupteurs correspondants au smartphone dans Domoticz.
+Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état des interrupteurs correspondants au smartphone dans Domoticz, si ceux ci ont changés.
+La commande est découpée en deux scripts : 
+- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
+- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_freebox_network_status.sh)
+
+### Script LUA
+Le script LUA est déclenché périodiquement. 
+
+Il récupère les UserVariables suivantes : 
+
+     freebox_apptoken : Le token applicatif qui a été généré lors de l'enregistrement de l'application sur l'[API de la Freebox](http://dev.freebox.fr/sdk/os/login/)
+     freebox_appid : L'id de l'application utilisé lors de l'enregistrement de l'application sur l'API Freebox
+     freebox_id_Smartphone_V : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
+     freebox_id_Smartphone_S : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
+     interrupteur_id_alarme : id de l'interrupteur Domoticz correspondant à l'alarme.
+     domoticz_basic_auth : login:motdepasse encodé en base64; pour faire les appels à l'API JSON de Domoticz
+     script_sh_dir : Chemin vers le script sh
+
+puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des temporisations du script shell.
+
+### Script Bash
+
+Le script est découpé en plusieurs étapes : 
+- lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
+    - S'authentifie auprès de la FreeBox
+    - Liste les périphériques réseau connectés à la Freebox
+- lance les commandes http de l'API de Domoticz via la commande `curl` et 
+    - Met à jour l'état de l'interrupteur `alarme` suivant le statut des 2 smartphones.
+
+#### Authentification FreeBox
+pour réaliser l'[authentification](http://dev.freebox.fr/sdk/os/login/)
+
+- L'appel du service [/login](/login) permet de récupérer la valeur du challenge
+- celui ci est ensuite chiffré en HMAC SHA1, avec le `freebox_apptoken`  pour définir le mot de passe de session
+- le mot de passe est utilisé lors de l'appel en POST du service `login/session/`
+- la réponse est le token de session.
+- Le token de sessoin à utiliser pour tous les appels de service, en l'insérant dans l'entête HTTP `X-Fbx-App-Auth`
+
+#### Liste des périphériques connectés à la FreeBox
+- Le token de session à utiliser pour tous les appels de service, en l'insérant dans l'entête HTTP `X-Fbx-App-Auth`
+- La liste des périphériques est reçue du service [/lan/browser/pub/](/lan/browser/pub/).
+Le script recueille l'état du périphérique (`active` & `reachable`) correspondant à l'id passé en paramètre du script.
+
+Une fois l'état courant du smartphone, il reste à le comparer à l'état dans Domoticz.
+
+#### Etat des interrupteurs dans Domoticz 
+
+Pour cela : le script appelle l'API JSON de Domoticz via le service [json.htm?type=devices&rid=`id interrupteur`](json.htm?type=devices&rid=`id interrupteur`)
+
+     La liste des interrupteurs dans Domoticz est accessible via l'API [/json.htm?type=devices]
+     {
+         "CustomImage" : 13,
+         "Data" : "On",
+         "Favorite" : 0,
+         "HardwareID" : 3,
+         "HardwareName" : "VirtualForScript",
+         "HaveDimmer" : true,
+         "HaveGroupCmd" : true,
+         "HaveTimeout" : false,
+         "ID" : "0014067",
+         "Image" : "Alarm",
+         "IsSubDevice" : false,
+         "LastUpdate" : "2015-06-01 14:40:48",
+         "Level" : 0,
+         "LevelInt" : 0,
+         "MaxDimLevel" : 15,
+         "Name" : "Alarme",
+         "Notifications" : "false",
+         "PlanID" : "0",
+         "Protected" : false,
+         "ShowNotifications" : true,
+         "SignalLevel" : 7,
+         "Status" : "On",
+         "StrParam1" : "",
+         "StrParam2" : "",
+         "SubType" : "AC",
+         "SwitchType" : "On/Off",
+         "SwitchTypeVal" : 0,
+         "Timers" : "false",
+         "Type" : "Lighting 2",
+         "TypeImg" : "lightbulb",
+         "Unit" : 1,
+         "Used" : 1,
+         "UsedByCamera" : false,
+         "idx" : "24"
+     },
+
+Si l'état dans Freebox est différent de celui de Domoticz, le script appelle l'API JSON de Domoticz via le service [json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`](json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`) afin de mettre à jour le statut de l'interrupteur représentant l'état du smartphone.
+
+
 
 ## Commande Freebox Player
-Cette commande permet de démarrer le Freebox Player, choisir CanalSat et afficher la chaine.
+
+Cette commande permet de démarrer le Freebox Player, choisir CanalSat et afficher la chaîne paramétrée. Ce script est utilisée comme réveil et démarrer la télévision le matin.
 
 La commande est découpée en deux scripts : 
-- [script LUA](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
-- [script bash](https://github.com/vzwingma/domotique/blob/master/commandes-radio/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
+- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
+- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
 
 Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON. Il récupère les UserVariables suivantes : 
 

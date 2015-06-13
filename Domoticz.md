@@ -53,13 +53,70 @@ Enfin éditer le fichier de configuration pour :
 
 Télécharger la configuration de la database, puis dans Domoticz (Configuration / Paramètres / Sauvegarde/restauration) et importer la database
 
-## Scripts LUA
+### Script SSL 
+
+     aptitude install -y libapache2-mod-proxy-html libxml2-dev
+
+     a2enmod proxy
+     a2enmod proxy_http
+     a2enmod ssl
+     a2enmod proxy_ajp
+     a2enmod rewrite
+     a2enmod deflate
+     a2enmod headers
+     a2enmod proxy_balancer
+     a2enmod proxy_connect
+     a2enmod proxy_html
+
+Editer le fichier de configuration : 
+
+     sudo vi /etc/apache2/sites-enabled/000-default.conf
+
+comme ceci : 
+
+     Listen 8443
+     
+     NameVirtualHost *:8443
+     <VirtualHost *:8443>
+     
+     #    SSLEngine On
+
+         # Set the path to SSL certificate
+         # Usage: SSLCertificateFile /path/to/cert.pem
+     #    SSLCertificateFile /etc/apache2/ssl/domotique2.raspberry.pi.pem
+     
+         # Servers to proxy the connection, or;
+         # List of application servers:
+         # Usage:
+         # ProxyPass / http://[IP Addr.]:[port]/
+         # ProxyPassReverse / http://[IP Addr.]:[port]/
+         # Example:
+         ProxyPass / http://0.0.0.0:8080/
+         ProxyPassReverse / http://0.0.0.0:8080/
+     </VirtualHost>
+
+
+## Scripts LUA et Bash
 
 #### Conception 
 La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
 
 #### Installation des scripts
 
+**Pré-requis : Installation de JQ**
+
+     curl -O http://stedolan.github.io/jq/download/source/jq-1.4.tar.gz
+     tar xfvz jq-1.4.tar.gz
+     cd jq-1.4
+     ./configure
+     make
+     sudo make install
+
+Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/jq-1.4.tar.gz)
+
+
+##### Scripts 
+ 
      mkdir -p ~/appli/domoticz/scripts/bash
      chmod 777 ~/appli/domoticz/scripts/bash
      mkdir -p ~/appli/domoticz/scripts/logs

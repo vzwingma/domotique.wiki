@@ -47,3 +47,9 @@ Sous l'utilisateur pi :
 - Récupérer les packages mis à jour : `sudo apt-get update`
 - Mettre à jour les packages : `sudo apt-get upgrade`
 - Redémarrer : `sudo shutdown -r now`
+
+#### Mise à l'heure
+Sous l'utilisateur pi : 
+- Récupérer les packages mis à jour : `sudo apt-get update`
+- Installer ntpdate : `sudo apt-get install ntpdate`
+- Démarrer le démon ntp : `sudo service restart ntp`
