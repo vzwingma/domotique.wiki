@@ -46,6 +46,9 @@ Test de l'installation
 
 La commande ci dessus doit présenter la liste des IO du Raspberry
 
+![GPIO WiringPi](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/gpio_wiring_pi.png)
+
+
 Choisir un pin GPIOx dont le mode est IN. (le niveau par défaut sera 0)
 
 # Recepteur Radio Pi
