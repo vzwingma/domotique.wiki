@@ -84,7 +84,7 @@ Le branchement est le suivant :
 
 L'émetteur est branché sur le GPIO 17 (pin physique #11, wiringPi #0)
 
-## Commandes d'émission
+## Commandes unitaire d'émission
 Pour commander le GPIO, il doit être en mode OUT; pour cela lancer la commande 
 
      gpio mode #WiringPI in ou out : 
@@ -103,3 +103,16 @@ ce qui donne
      gpio write 0 0
 
 Cela doit allumer puis éteindre la led.
+
+## Commandes d'émission vers les prises Chacon : radioEmission
+
+Le programme [radioEmission](https://github.com/vzwingma/domotique/tree/master/radioEmission) d'[Idleman](http://blog.idleman.fr/raspberry-pi-12-allumer-des-prises-distance/) utilise les commandes gpio décrites ci dessus pour envoyer les commandes "on/off" vers les prises Chacon.
+
+Les temporisations sont les suivantes : 
+     1 : 281μs haut puis 1346μs bas
+     0 : 281μs haut puis 281μs bas
+     1er verrou : 9900μs
+     2ème verrou : 2772μs
+
+Le script prend 3 paramètres :  
+     pin : le numéro de pin coté Raspberry Pi (Attention, il s'agit du n° [WiringPi}())
