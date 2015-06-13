@@ -46,6 +46,7 @@ Test de l'installation
 
 La commande ci dessus doit présenter la liste des IO du Raspberry
 
+### Pins WiringPi des GPIO ###
 ![GPIO WiringPi](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/gpio_wiring_pi.png)
 
 
