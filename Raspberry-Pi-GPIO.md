@@ -115,5 +115,11 @@ Les temporisations sont les suivantes :
      1er verrou : 9900μs
      2ème verrou : 2772μs
 
-Le script prend 3 paramètres :  
-     pin : le numéro de pin coté Raspberry Pi (Attention, il s'agit du n° [WiringPi}())
+Le script prend 4 paramètres :  
+
+     - pin : le numéro de pin WiringPi coté Raspberry Pi 
+     - code télécommande : code de la télécommande vers les prises Chacon
+     - n° du bouton de la télécommande (0 à 2)
+     - état : on ou off
+
+Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio))
