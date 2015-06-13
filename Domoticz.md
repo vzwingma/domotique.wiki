@@ -112,6 +112,9 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
      make
      sudo make install
 
+Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/jq-1.4.tar.gz)
+
+
 ##### Scripts 
  
      mkdir -p ~/appli/domoticz/scripts/bash
