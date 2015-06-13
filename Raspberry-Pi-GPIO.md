@@ -105,16 +105,26 @@ ce qui donne
 
 Cela doit allumer puis éteindre la led.
 
-## Commandes d'émission vers les prises Chacon : radioEmission
+## Commandes vers les prises Chacon DIO
 
 Le programme [radioEmission](https://github.com/vzwingma/domotique/tree/master/radioEmission) d'[Idleman](http://blog.idleman.fr/raspberry-pi-12-allumer-des-prises-distance/) utilise les commandes gpio décrites ci dessus pour envoyer les commandes "on/off" vers les prises Chacon.
 
-Les temporisations sont les suivantes : 
-     1 : 281μs haut puis 1346μs bas
-     0 : 281μs haut puis 281μs bas
-     1er verrou : 9900μs
-     2ème verrou : 2772μs
+### radioEmission.cpp
+Ce fichier est le script C++ de commande de radioEmission.
 
+Les temporisations sont les suivantes : 
+
+* 1 : 281μs haut puis 1346μs bas
+* 0 : 281μs haut puis 281μs bas
+* 1er verrou : 9900μs
+* 2ème verrou : 2772μs
+
+#### Compilation : 
+La commande de compilation est la suivante : 
+
+     g++ radioEmission.cpp -o radioEmission -lwiringPi
+
+### radioEmission
 Le script prend 4 paramètres :  
 
      - pin : le numéro de pin WiringPi coté Raspberry Pi 
