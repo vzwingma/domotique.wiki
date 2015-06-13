@@ -1,4 +1,7 @@
-Cette page présente les scripts LUA définis pour Domoticz
+Cette page présente les scripts LUA et Shell définis pour Domoticz
+
+* [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
+* [Commande de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
 
 # LUA
 
@@ -122,3 +125,20 @@ Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON.
 puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des temporisations du script shell.
 
 Le script bash lance les commandes http de l'API de la Freebox Player via la commande `curl`
+
+
+
+## Commande Interrupteurs Chacon DI/O
+
+Cette commande permet d'allumer ou éteindre les interrupteurs Chacon. Ce script est utilisé pour éteindre les appareils électriques la nuit et lorsque l'alarme est activée.
+Et pour les allumer le matin.
+
+La commande est découpée en deux scripts : 
+- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_telecommande_chacon.sh)
+
+Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre` avec les paramètres suivants :  
+
+     n° de bouton : 0 pour la lampe, 1 pour la cuisine et 2 pour le salon
+     etat de l'interrupteur : `on` ou `off`
+
+Le script bash lance le script `radioEmission` (cf. [](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi
