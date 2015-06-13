@@ -142,4 +142,4 @@ Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre
      n° de bouton : 0 pour la lampe, 1 pour la cuisine et 2 pour le salon
      etat de l'interrupteur : `on` ou `off`
 
-Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi
+Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
