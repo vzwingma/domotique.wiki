@@ -99,7 +99,7 @@ comme ceci :
 ## Scripts LUA et Bash
 
 #### Conception 
-La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
+La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA)
 
 #### Installation des scripts
 
@@ -122,8 +122,8 @@ Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma
      mkdir -p ~/appli/domoticz/scripts/logs
      chmod 777 ~/appli/domoticz/scripts/logs
 
-- Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
-- Copier les [scripts SH](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/bash) dans ~ domoticz/scripts/bash
+- Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+- Copier les [scripts SH](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/bash) dans ~ domoticz/scripts/bash
 - Les rendre executable par root
 
      cd ~/appli/domoticz/scripts/bash
