@@ -178,9 +178,7 @@ Si l'alarme est activée :
 
 Si l'alarme est désactivée : 
 - Un SMS est envoyé sur le portable de l'utilisateur paramétré
-
-S'il est moins de 22h30
-- Le scénario `Démarrer télévision` est activé
-
-Sinon : 
-- Le scénario `Bonne nuit` est activé
+- S'il est moins de 22h30
+    - Le scénario `Démarrer télévision` est activé
+- Sinon : 
+    - Le scénario `Bonne nuit` est activé
