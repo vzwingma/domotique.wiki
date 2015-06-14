@@ -1,9 +1,11 @@
 Cette page présente les scripts LUA et Shell définis pour Domoticz : 
 
 * [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
-* [Commande de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
+* [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
 * [Commandes des interrupteurs Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
 * [Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
+* [Réveil-matin](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
+
 
 La plupart des scripts sont découpés en deux parties : 
 - une partie en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser une partie de la logique
@@ -182,3 +184,16 @@ Si l'alarme est désactivée :
     - Le scénario `Démarrer télévision` est activé
 - Sinon : 
     - Le scénario `Bonne nuit` est activé
+
+## Réveil matin
+
+Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_reveil_matin.lua) est de type script_time et donc déclenché toutes les minutes.
+
+Il récupère les UserVariables suivantes : 
+
+     reveil_heure : Heure de réveil
+
+- Si l'heure paramétrée est l'heure courante, que l'on est en semaine et que l'alarme n'est pas activée : 
+     - Le scénario `Bon matin` est activé
+- Sinon : 
+    - Un log indique l'annulation du script
