@@ -2,7 +2,8 @@ Cette page présente les scripts LUA et Shell définis pour Domoticz :
 
 * [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
 * [Commande de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
-* [Commandes radio](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
+* [Commandes des interrupteurs Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
+* [Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
 
 La plupart des scripts sont découpés en deux parties : 
 - une partie en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser une partie de la logique
@@ -183,4 +184,3 @@ S'il est moins de 22h30
 
 Sinon : 
 - Le scénario `Bonne nuit` est activé
-
