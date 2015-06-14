@@ -38,16 +38,23 @@ Préparer domoticz pour démarrer avec le Pi
 Enfin éditer le fichier de configuration pour : 
 - modifier le chemin vers Domoticz (variable DAEMON)
 - modifier le port exposé par l'application (8080 dans la variable DAEMON_ARGS)
+- définir le chemin vers le fichier de log
 
-     sudo vi /etc/init.d/domoticz.sh
+Utiliser la commande suivante : 
 
+      sudo vi /etc/init.d/domoticz.sh
 
-> USERNAME=pi
+Ajouter la fonction suivante, juste après la ligne `### END INIT INFO`
 
-> DAEMON=/home/$USERNAME/domoticz/$NAME
+     timestamp() {
+       date +"%a"
+     }
 
-> DAEMON_ARGS="-daemon -www 8080"
+Modifier les variables suivantes : 
 
+     > USERNAME=pi
+     > DAEMON=/home/$USERNAME/domoticz/$NAME
+     > DAEMON_ARGS="-daemon -www 8080 -sslwww 443 -log /home/pi/appli/domoticz/logs/domoticz.$(timestamp)log
 
 ## Configuration Domoticz
 
