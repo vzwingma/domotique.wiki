@@ -127,7 +127,7 @@ La commande est découpée en deux scripts :
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
 - [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
 
-Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON. Il récupère les UserVariables suivantes : 
+Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Freebox Player` **passe à l'état** ON. Il récupère les UserVariables suivantes : 
 
      freebox_code : Code de la télécommande
      freebox_channel : Chaine télé à afficher
@@ -135,8 +135,10 @@ Le script LUA est déclenché lorsque l'interrupteur `Freebox Player` est à ON.
 
 puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des temporisations du script shell.
 
-Le script bash lance les commandes http de l'API de la Freebox Player via la commande `curl`
-
+Le script bash lance les commandes http de l'API de la Freebox Player via la commande `curl`. Comme la Freebox TV est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. La séquence est donc la suivante  : 
+    - `bas` x3 pour se positionner sur CanalSat
+    - `ok` pour valider
+    - Enfin appuyer sur 102 pour sélectionner la chaine.
 
 
 ## Commande Interrupteurs Chacon DI/O
