@@ -127,7 +127,9 @@ La commande est découpée en deux scripts :
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
 - [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
 
-Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Freebox Player` **passe à l'état** ON. Il récupère les UserVariables suivantes : 
+Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Freebox Player` **passe à l'état** ON. 
+
+Il récupère les UserVariables suivantes : 
 
      freebox_code : Code de la télécommande
      freebox_channel : Chaine télé à afficher
@@ -143,10 +145,9 @@ Le script bash lance les commandes http de l'API de la Freebox Player via la com
 
 ## Commande Interrupteurs Chacon DI/O
 
-Cette commande permet d'allumer ou éteindre les interrupteurs Chacon. Ce script est utilisé pour éteindre les appareils électriques la nuit et lorsque l'alarme est activée.
-Et pour les allumer le matin.
+Cette commande permet d'allumer ou éteindre les interrupteurs Chacon. Ce script est utilisé sur les actions `on` et `off` des interrupteurs déclarés dans Domoticz
 
-La commande est exécutée par le scripts : 
+La commande est exécutée par le script : 
 - [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_telecommande_chacon.sh)
 
 Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre` avec les paramètres suivants :  
@@ -155,3 +156,31 @@ Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre
      etat de l'interrupteur : `on` ou `off`
 
 Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
+
+
+## Alarme
+
+Ce script est attaché à l'interrupteur `Alarme` mis à jour avec le script [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox).
+
+Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_alarme.lua) est de type script_device et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Alarme` change d'état.
+
+Il récupère les UserVariables suivantes : 
+
+     free_sms_user : Utilisateur FreeMobile
+     free_sms_pass : Mot de passe FreeMobile
+     script_sh_dir : Chemin vers le script sh
+
+Si l'alarme est activée : 
+- Un SMS est envoyé sur le portable de l'utilisateur paramétré
+- L'interrupteur `Lampe Chambre` est désactivé
+- Le scénario `Arrêter télévision` est activé
+
+Si l'alarme est désactivée : 
+- Un SMS est envoyé sur le portable de l'utilisateur paramétré
+
+S'il est moins de 22h30
+- Le scénario `Démarrer télévision` est activé
+
+Sinon : 
+- Le scénario `Bonne nuit` est activé
+
