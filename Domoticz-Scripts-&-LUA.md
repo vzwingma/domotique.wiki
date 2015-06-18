@@ -24,14 +24,15 @@ La documentation se trouve [ici](http://www.domoticz.com/wiki/Smart_Lua_Scripts)
 # Scripts 
 
 ## Présence de smartphones (Via Freebox)
-Ce script vérifie l'état des smartphones et mets à jour les interrupteurs correspondants dans Domoticz. Cela est utilisé pour déclencher l'alarme lorsqu'il n'y a personne à la maison et coupe les interrupteurs.
+Ce script vérifie l'état des smartphones et mets à jour l'interrupteur `Alarme` dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs.
 
 Le script est plus précis que le ping de smartphone, il utilise l'API v3 exposé par la Freebox Serveur Revolution qui maintiens la liste des périphériques connectés.
 L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2 problèmes : 
 - Les smartphones étaient en DHCP, ils pouvaient donc changer d'adresses IP à tout moment. Cela aurait pu être corrigé en affectant des IP statiques.
 - L'iPhone désactive le Wifi et ne répond plus au ping lorsque l'écran est éteint.
 
-Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état des interrupteurs correspondants au smartphone dans Domoticz, si ceux ci ont changés.
+Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
+
 La commande est découpée en deux scripts : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
 - [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_freebox_network_status.sh)
@@ -57,8 +58,14 @@ Le script est découpé en plusieurs étapes :
 - lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
     - S'authentifie auprès de la FreeBox
     - Liste les périphériques réseau connectés à la Freebox
-- lance les commandes http de l'API de Domoticz via la commande `curl` et 
-    - Met à jour l'état de l'interrupteur `alarme` suivant le statut des 2 smartphones.
+
+- S'il n'y a aucun smartphone : 
+    - le script met à jour un compteur dans un fichier temporaire
+    - Si le compteur est supérieur à 5
+        - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `On`.
+- Sinon, le script supprime le compteur dans ce fichier temporaire
+     - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
+
 
 #### Authentification FreeBox
 pour réaliser l'[authentification](http://dev.freebox.fr/sdk/os/login/)
