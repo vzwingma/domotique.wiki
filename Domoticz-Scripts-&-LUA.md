@@ -133,9 +133,7 @@ Si l'état dans Freebox est différent de celui de Domoticz, le script appelle l
 
 Cette commande permet de démarrer le Freebox Player, choisir CanalSat et afficher la chaîne paramétrée. Ce script est utilisée comme réveil et démarrer la télévision le matin.
 
-La commande est découpée en deux scripts : 
-- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
-- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_tv_start_itele.sh)
+La commande est réalisée dans un [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
 
 Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Freebox Player` **passe à l'état** ON. 
 
@@ -145,12 +143,18 @@ Il récupère les UserVariables suivantes :
      freebox_channel : Chaine télé à afficher
      script_sh_dir : Chemin vers le script sh
 
-puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des temporisations du script shell.
+puis appelle une fonction dans une coroutine pour ne pas être interrompu par Domoticz car son temps d'exécution dépasse 10 secondes.
 
-Le script bash lance les commandes http de l'API de la Freebox Player via la commande `curl`. Comme la Freebox TV est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. La séquence est donc la suivante  : 
-    - `bas` x3 pour se positionner sur CanalSat
-    - `ok` pour valider
-    - Enfin appuyer sur 102 pour sélectionner la chaine.
+Le script les commandes http de l'API de la Freebox Player via la commande `curl`. Comme la Freebox TV est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. 
+
+La séquence est donc la suivante  : 
+
+- `bas` x3 pour se positionner sur CanalSat
+- `ok` pour valider
+- Enfin appuyer sur les chiffres pour sélectionner la chaine : 
+    - `1` (appui long)
+    - `0` (appui long)
+    - `2` (appui court)
 
 
 ## Commande Interrupteurs Chacon DI/O
