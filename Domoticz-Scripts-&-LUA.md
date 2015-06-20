@@ -7,19 +7,15 @@ Cette page présente les scripts LUA et Bash définis pour Domoticz :
 * [Réveil-matin](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#r%C3%A9veil-matin)
 
 
-La plupart des scripts sont découpés en deux parties : 
-- une partie en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser une partie de la logique
-- l'autre partie est écrite en BASH, pour toutes les fonctions ne pouvant pas être faites en LUA : 
-    -   Asynchronisme pour des scripts durant plus de 30 secondes (tempo)
-    -   Parsing JSON des réponses des API Freebox notamment.
+La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser les traitements et le parsing JSON
 
-
+Les actions liés aux actions d'un interrupteur sont écrites en bash notamment les commandes radio.
 
 # LUA
 
 La documentation se trouve [ici](http://www.domoticz.com/wiki/Smart_Lua_Scripts) et la liste des commandes spéciales [ici](http://www.domoticz.com/wiki/LUA_commands)
 
-##### Remarque : Domoticz interrompt un script qui dure trop longtemps (> 30 secondes); ainsi les scripts LUA appellent les scripts bash avec `nohup` pour rendre la main. Les logs sont externalisés
+##### Remarque : Domoticz interrompt un script qui dure trop longtemps (> 10 secondes); ainsi les scripts LUA appellent des coroutines pour continuer le traitement malgré l'alerte
 
 # Scripts 
 
