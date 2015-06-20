@@ -1,4 +1,4 @@
-Cette page présente les scripts LUA et Shell définis pour Domoticz : 
+Cette page présente les scripts LUA et Bash définis pour Domoticz : 
 
 * [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
 * [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
@@ -35,7 +35,7 @@ Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones
 
 La commande est découpée en deux scripts : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
-- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_commandes_freebox_network_status.sh)
+
 
 ### Script LUA
 Le script LUA est déclenché périodiquement. 
@@ -46,13 +46,6 @@ Il récupère les UserVariables suivantes :
      freebox_appid : L'id de l'application utilisé lors de l'enregistrement de l'application sur l'API Freebox
      freebox_id_Smartphone_V : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
      freebox_id_Smartphone_S : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
-     interrupteur_id_alarme : id de l'interrupteur Domoticz correspondant à l'alarme.
-     domoticz_basic_auth : login:motdepasse encodé en base64; pour faire les appels à l'API JSON de Domoticz
-     script_sh_dir : Chemin vers le script sh
-
-puis appel le script sh avec ces paramètres, préfixé de `nohup` à cause des temporisations du script shell.
-
-### Script Bash
 
 Le script est découpé en plusieurs étapes : 
 - lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
@@ -80,53 +73,12 @@ pour réaliser l'[authentification](http://dev.freebox.fr/sdk/os/login/)
 - Le token de session à utiliser pour tous les appels de service, en l'insérant dans l'entête HTTP `X-Fbx-App-Auth`
 - La liste des périphériques est reçue du service [/lan/browser/pub/](/lan/browser/pub/).
 Le script recueille l'état du périphérique (`active` & `reachable`) correspondant à l'id passé en paramètre du script.
+- Si au moins un des périphériques est actif, le statut est `true` sinon il est `false`
 
-Une fois l'état courant du smartphone, il reste à le comparer à l'état dans Domoticz.
+#### Mise à jour de l'interrupteur Alarme dans Domoticz
+Une fois l'état courant des smartphone, il reste à le comparer à l'état d'`Alarme` dans Domoticz; s'ils sont différents, le script met à jour l'interrupeur d'`Alarme`
 
-#### Etat des interrupteurs dans Domoticz 
-
-Pour cela : le script appelle l'API JSON de Domoticz via le service [json.htm?type=devices&rid=`id interrupteur`](json.htm?type=devices&rid=`id interrupteur`)
-
-     La liste des interrupteurs dans Domoticz est accessible via l'API [/json.htm?type=devices]
-     {
-         "CustomImage" : 13,
-         "Data" : "On",
-         "Favorite" : 0,
-         "HardwareID" : 3,
-         "HardwareName" : "VirtualForScript",
-         "HaveDimmer" : true,
-         "HaveGroupCmd" : true,
-         "HaveTimeout" : false,
-         "ID" : "0014067",
-         "Image" : "Alarm",
-         "IsSubDevice" : false,
-         "LastUpdate" : "2015-06-01 14:40:48",
-         "Level" : 0,
-         "LevelInt" : 0,
-         "MaxDimLevel" : 15,
-         "Name" : "Alarme",
-         "Notifications" : "false",
-         "PlanID" : "0",
-         "Protected" : false,
-         "ShowNotifications" : true,
-         "SignalLevel" : 7,
-         "Status" : "On",
-         "StrParam1" : "",
-         "StrParam2" : "",
-         "SubType" : "AC",
-         "SwitchType" : "On/Off",
-         "SwitchTypeVal" : 0,
-         "Timers" : "false",
-         "Type" : "Lighting 2",
-         "TypeImg" : "lightbulb",
-         "Unit" : 1,
-         "Used" : 1,
-         "UsedByCamera" : false,
-         "idx" : "24"
-     },
-
-Si l'état dans Freebox est différent de celui de Domoticz, le script appelle l'API JSON de Domoticz via le service [json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`](json.htm?type=command&param=switchlight&level=0&idx=`id interrupteur`&switchcmd=`statut interrupteur`) afin de mettre à jour le statut de l'interrupteur représentant l'état du smartphone.
-
+Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
 
 
 ## Commande Freebox Player
@@ -141,7 +93,6 @@ Il récupère les UserVariables suivantes :
 
      freebox_code : Code de la télécommande
      freebox_channel : Chaine télé à afficher
-     script_sh_dir : Chemin vers le script sh
 
 puis appelle une fonction dans une coroutine pour ne pas être interrompu par Domoticz car son temps d'exécution dépasse 10 secondes.
 
@@ -182,7 +133,6 @@ Il récupère les UserVariables suivantes :
 
      free_sms_user : Utilisateur FreeMobile
      free_sms_pass : Mot de passe FreeMobile
-     script_sh_dir : Chemin vers le script sh
 
 Si l'alarme est activée : 
 - Un SMS est envoyé sur le portable de l'utilisateur paramétré
