@@ -103,24 +103,12 @@ comme ceci :
      </VirtualHost>
 
 
-## Scripts LUA et Bash
+## Scripts LUA
 
 #### Conception 
 La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA)
 
 #### Installation des scripts
-
-**Pré-requis : Installation de JQ**
-
-     curl -O http://stedolan.github.io/jq/download/source/jq-1.4.tar.gz
-     tar xfvz jq-1.4.tar.gz
-     cd jq-1.4
-     ./configure
-     make
-     sudo make install
-
-Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/jq-1.4.tar.gz)
-
 
 ##### Scripts 
  
@@ -136,11 +124,7 @@ Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma
      cd ~/appli/domoticz/scripts/bash
      chmod 777 *.sh
 
-- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
-
-Les variables sont les suivantes : 
-
-![Configuration UserVars](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/conf_vars.png)
+- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables définies dans les pages de description des scripts 
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
