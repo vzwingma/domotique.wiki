@@ -154,3 +154,12 @@ Il récupère les UserVariables suivantes :
      - Le scénario `Bon matin` est activé
 - Sinon : 
     - Un log indique l'annulation du script
+
+## Remise à zéro des statuts
+
+Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_raz_status.lua) est de type script_time et donc déclenché toutes les minutes.
+
+Comme les interrupteurs n'ont pas de retour d'état, il est impossible (pour le moment) de connaitre exactement l'état des interrupteurs. Par exemple, les actions via la télécommande changent l'état sans que Domoticz en soit informé.
+Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont logiquement  : 
+     - La nuit, l'interrupteur Lampe de la chambre est forcément éteint : ce script force l'état à Off.
+     - La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
