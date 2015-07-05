@@ -164,5 +164,6 @@ Comme les interrupteurs n'ont pas de retour d'état, il est impossible (pour le 
 
 Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont logiquement  : 
 
-     - La nuit, l'interrupteur Lampe de la chambre est forcément éteint : ce script force l'état à Off.
-     - La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
+- La nuit, l'interrupteur `Lampe de la chambre` est forcément éteint : ce script force l'état à Off.
+- La nuit, l'interrupteur `Cuisine` est forcément éteint : ce script force l'état à Off.
+- La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
