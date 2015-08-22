@@ -1102,7 +1102,7 @@ GPIO 04<y:LabelModel>
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
-            <y:Point x="142.58597120000047" y="301.4915328000011"/>
+            <y:Point x="137.01541120000047" y="305.4236928000011"/>
             <y:Point x="212.31627520000052" y="321.0212608000012"/>
           </y:Path>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
