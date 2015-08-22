@@ -105,7 +105,19 @@ Au redémarrage, l'interface `wlan0` apparait
 
 #### Paramétrage du wifi
 
-Lancer le bureau avec `startlxde`
+Editer le fichier `etc/network/interfaces` de la manière suivante : 
 
-Sur le bureau, lancer l'outil `wpa_gui`, puis `Scan`. 
-Sélectionner 
+     auto lo
+
+     iface lo inet loopback
+     iface eth0 inet dhcp
+
+     auto wlan0
+     allow-hotplug wlan0
+     iface wlan0 inet dhcp
+     wpa-ssid "## SSID WIFI ##"
+     wpa-psk "##MOT DE PASSE WIFI##"
+     # wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
+     iface default inet dhcp
+
+Enregistrer et rebooter le Pi.
