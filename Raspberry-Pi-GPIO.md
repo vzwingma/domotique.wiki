@@ -137,4 +137,16 @@ Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github
 ## Recepteur de température et d'humidité (DHT11)
 
 ### recepteurDHT11.c
-Ce fichier est le script C de réception de la température et d'humidité.
+Ce fichier est le [script C}(https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de la température et d'humidité.
+
+#### Compilation : 
+La commande de compilation est la suivante : 
+
+     g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
+
+### radioEmission
+Le script prend 1 paramètre :  
+
+     - pin : le numéro de pin WiringPi coté Raspberry Pi 
+
+Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
