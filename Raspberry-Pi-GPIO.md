@@ -132,4 +132,9 @@ Le script prend 4 paramètres :
      - n° du bouton de la télécommande (0 à 2)
      - état : on ou off
 
-Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio))
+Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio)
+
+## Recepteur de température et d'humidité (DHT11)
+
+### recepteurDHT11.c
+Ce fichier est le script C de réception de la température et d'humidité.

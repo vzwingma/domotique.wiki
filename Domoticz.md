@@ -38,16 +38,23 @@ Préparer domoticz pour démarrer avec le Pi
 Enfin éditer le fichier de configuration pour : 
 - modifier le chemin vers Domoticz (variable DAEMON)
 - modifier le port exposé par l'application (8080 dans la variable DAEMON_ARGS)
+- définir le chemin vers le fichier de log
 
-     sudo vi /etc/init.d/domoticz.sh
+Utiliser la commande suivante : 
 
+      sudo vi /etc/init.d/domoticz.sh
 
-> USERNAME=pi
+Ajouter la fonction suivante, juste après la ligne `### END INIT INFO`
 
-> DAEMON=/home/$USERNAME/domoticz/$NAME
+     timestamp() {
+       date +"%a"
+     }
 
-> DAEMON_ARGS="-daemon -www 8080"
+Modifier les variables suivantes : 
 
+     > USERNAME=pi
+     > DAEMON=/home/$USERNAME/domoticz/$NAME
+     > DAEMON_ARGS="-daemon -www 8080 -sslwww 443 -log /home/pi/appli/domoticz/logs/domoticz.$(timestamp)log
 
 ## Configuration Domoticz
 
@@ -96,24 +103,12 @@ comme ceci :
      </VirtualHost>
 
 
-## Scripts LUA et Bash
+## Scripts LUA
 
 #### Conception 
-La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/_Domoticz-LUA)
+La page de description des scripts est [ici](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA)
 
 #### Installation des scripts
-
-**Pré-requis : Installation de JQ**
-
-     curl -O http://stedolan.github.io/jq/download/source/jq-1.4.tar.gz
-     tar xfvz jq-1.4.tar.gz
-     cd jq-1.4
-     ./configure
-     make
-     sudo make install
-
-Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/jq-1.4.tar.gz)
-
 
 ##### Scripts 
  
@@ -122,18 +117,14 @@ Remarque : L'archive est également sur le [dépôt](https://github.com/vzwingma
      mkdir -p ~/appli/domoticz/scripts/logs
      chmod 777 ~/appli/domoticz/scripts/logs
 
-- Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
-- Copier les [scripts SH](https://github.com/vzwingma/domotique/tree/master/commandes-radio/domoticz/scripts/bash) dans ~ domoticz/scripts/bash
+- Copier les [scripts LUA](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/lua) dans ~ domoticz/scripts/lua
+- Copier les [scripts SH](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/bash) dans ~ domoticz/scripts/bash
 - Les rendre executable par root
 
      cd ~/appli/domoticz/scripts/bash
      chmod 777 *.sh
 
-- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables suivantes : 
-
-Les variables sont les suivantes : 
-
-![Configuration UserVars](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/conf_vars.png)
+- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables définies dans les pages de description des scripts 
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 
