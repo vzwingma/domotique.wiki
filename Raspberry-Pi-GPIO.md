@@ -3,6 +3,7 @@ Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va per
 - [GPIO Raspberry Pi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#gpio)
 - [Recepteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
 - [Emetteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
+- [Recepteur de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-de-temp%C3%A9rature-et-dhumidit%C3%A9-dht11)
 
 # GPIO
 
@@ -109,8 +110,7 @@ Cela doit allumer puis éteindre la led.
 
 Le programme [radioEmission](https://github.com/vzwingma/domotique/tree/master/radioEmission) d'[Idleman](http://blog.idleman.fr/raspberry-pi-12-allumer-des-prises-distance/) utilise les commandes gpio décrites ci dessus pour envoyer les commandes "on/off" vers les prises Chacon.
 
-### radioEmission.cpp
-Ce fichier est le script C++ de commande de radioEmission.
+Le fichier [radioEmission.cpp](https://github.com/vzwingma/domotique/blob/master/radioEmission/radioEmission.cpp) est le script C++ de commande de radioEmission.
 
 Les temporisations sont les suivantes : 
 
@@ -119,7 +119,7 @@ Les temporisations sont les suivantes :
 * 1er verrou : 9900μs
 * 2ème verrou : 2772μs
 
-#### Compilation : 
+### Compilation : 
 La commande de compilation est la suivante : 
 
      g++ radioEmission.cpp -o radioEmission -lwiringPi
@@ -134,7 +134,19 @@ Le script prend 4 paramètres :
 
 Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio)
 
-## Recepteur de température et d'humidité (DHT11)
+# Recepteur de température et d'humidité (DHT11)
 
-### recepteurDHT11.c
-Ce fichier est le script C de réception de la température et d'humidité.
+## Script de réception
+Ce fichier `recepteurDHT11` est le [script C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de la température et d'humidité.
+
+### Compilation : 
+La commande de compilation est la suivante : 
+
+     g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
+
+## radioEmission
+Le script prend 1 paramètre :  
+
+     - pin : le numéro de pin WiringPi coté Raspberry Pi 
+
+Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
