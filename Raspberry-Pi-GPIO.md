@@ -110,8 +110,7 @@ Cela doit allumer puis éteindre la led.
 
 Le programme [radioEmission](https://github.com/vzwingma/domotique/tree/master/radioEmission) d'[Idleman](http://blog.idleman.fr/raspberry-pi-12-allumer-des-prises-distance/) utilise les commandes gpio décrites ci dessus pour envoyer les commandes "on/off" vers les prises Chacon.
 
-### radioEmission.cpp
-Ce fichier est le script C++ de commande de radioEmission.
+Le fichier [radioEmission.cpp](https://github.com/vzwingma/domotique/blob/master/radioEmission/radioEmission.cpp) est le script C++ de commande de radioEmission.
 
 Les temporisations sont les suivantes : 
 
@@ -120,7 +119,7 @@ Les temporisations sont les suivantes :
 * 1er verrou : 9900μs
 * 2ème verrou : 2772μs
 
-#### Compilation : 
+### Compilation : 
 La commande de compilation est la suivante : 
 
      g++ radioEmission.cpp -o radioEmission -lwiringPi
