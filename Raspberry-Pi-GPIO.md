@@ -135,6 +135,12 @@ Le script prend 4 paramètres :
 Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio)
 
 # Recepteur de température et d'humidité (DHT11)
+## Schéma électrique
+Le branchement est le suivant : 
+
+![Emetteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurDHT11.png)
+
+L'émetteur est branché sur le GPIO 04 (pin physique #07, wiringPi #07)
 
 ## Script de réception
 Ce fichier `recepteurDHT11` est le [script C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de la température et d'humidité.
