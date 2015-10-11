@@ -13,7 +13,7 @@ Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; ce
 
 Charger le script [reception.c](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) puis le compiler sur le Raspberry Pi avec la commande suivante : 
 
-     g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
+     g++ recepteur.c -o recepteurDHT11 -lwiringPi
 
 ### Exécution
 
