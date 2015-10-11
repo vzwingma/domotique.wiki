@@ -11,17 +11,15 @@ Ce module est déclenché toutes les secondes ?; celui-ci lit les données du ca
 
 ### Compilation
 
-Charger le script [recepteurPIR.c](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) puis le compiler sur le Raspberry Pi avec la commande suivante : 
-
-     g++ recepteurPIR.c -o recepteurPIR -lwiringPi
+Le module utilisé est l'utilitaire GPIO [WiringPi](http://wiringpi.com/)
 
 ### Exécution
 
-     sudo ./recepteurPIR $pin
+     sudo ./gpio read $pin
 
 où `pin` est le pin OUT WiringPi du GPIO connecté au récepteur
 
-Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
+Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio)
 
 #### Résultat
 
