@@ -3,7 +3,7 @@ Ce module gère les données depuis le récepteur PIR vers le Raspberry Pi
 
 ## Fonctions
 
-Ce module est déclenché toutes les secondes ?; celui-ci lit les données du capteur via la librairie WiringPi et le module C recepteurPIR
+Ce module est déclenché en boucle infinie par un script sh. Celui-ci lit les données du capteur via la librairie WiringPi et envoie les changements d'état vers Domoticz.
 
 ### Installation
 
