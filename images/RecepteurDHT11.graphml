@@ -235,24 +235,6 @@ DC +5V</y:NodeLabel>
     <node id="n13">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="178.27519999999993" width="48.131200000000035" x="-75.75200000000021" y="186.4803200000011"/>
-          <y:Fill color="#FFFFFF" transparent="false"/>
-          <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="22.065600000000018" y="87.13759999999996">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:Shape type="trapezoid"/>
-        </y:ShapeNode>
-      </data>
-    </node>
-    <node id="n14">
-      <data key="d6">
-        <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="230.4974400000014"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
@@ -268,7 +250,7 @@ DC +5V</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n15">
+    <node id="n14">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="251.0353600000021"/>
@@ -280,7 +262,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n16">
+    <node id="n15">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="271.57328000000274"/>
@@ -298,7 +280,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n17">
+    <node id="n16">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="271.57328000000274"/>
@@ -309,7 +291,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n18">
+    <node id="n17">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="251.0353600000021"/>
@@ -327,7 +309,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n19">
+    <node id="n18">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="230.4974400000014"/>
@@ -345,7 +327,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n20">
+    <node id="n19">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="209.9595200000007"/>
@@ -363,7 +345,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n21">
+    <node id="n20">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="209.9595200000007"/>
@@ -381,7 +363,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n22">
+    <node id="n21">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="12.209599999999824" y="287.035360000002"/>
@@ -399,7 +381,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n23">
+    <node id="n22">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="290.95136000000207"/>
@@ -410,7 +392,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n24">
+    <node id="n23">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="34.566399999999916" y="287.035360000002"/>
@@ -428,7 +410,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n25">
+    <node id="n24">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="290.951360000002"/>
@@ -446,7 +428,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n26">
+    <node id="n25">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="12.209599999999824" y="326.95136000000207"/>
@@ -464,7 +446,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n27">
+    <node id="n26">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="34.566399999999916" y="306.4134400000013"/>
@@ -482,7 +464,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n28">
+    <node id="n27">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="310.3294400000013"/>
@@ -500,7 +482,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n29">
+    <node id="n28">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="330.86736000000207"/>
@@ -511,7 +493,7 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n30">
+    <node id="n29">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="12.209599999999824" y="306.4134400000013"/>
@@ -529,25 +511,25 @@ GND</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n31">
+    <node id="n30">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="15.761599999999817" y="310.3294400000013"/>
           <y:Fill color="#FFFFFF" transparent="false"/>
           <y:BorderStyle hasColor="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="custom" textColor="#000000" visible="true" width="35.125" x="-35.783064271999876" y="15.652504381999279">#7
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="8" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6015625" modelName="custom" textColor="#000000" visible="true" width="35.125" x="-41.64953999999969" y="-45.58602925000065">#7
 GPIO 04<y:LabelModel>
               <y:SmartNodeLabelModel distance="4.0"/>
             </y:LabelModel>
             <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="-0.5" nodeRatioX="-0.5" nodeRatioY="0.5" offsetX="-0.6580642719998764" offsetY="9.652504381999279" upX="0.0" upY="-1.0"/>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.5" nodeRatioX="-0.5" nodeRatioY="-0.5" offsetX="-6.524539999999689" offsetY="-21.98446675000065" upX="0.0" upY="-1.0"/>
             </y:ModelParameter>
           </y:NodeLabel>
           <y:Shape type="ellipse"/>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n32">
+    <node id="n31">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="13.831999999999994" width="13.103999999999985" x="34.566399999999916" y="326.951360000002"/>
@@ -565,7 +547,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n33">
+    <node id="n32">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="6.0" width="6.0" x="38.11839999999991" y="330.86736000000207"/>
@@ -576,62 +558,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n34">
-      <data key="d6">
-        <y:ShapeNode>
-          <y:Geometry height="30.0" width="30.0" x="-82.1696000000001" y="298.40729917440353"/>
-          <y:Fill color="#FF0000" transparent="false"/>
-          <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="13.0" y="13.0">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:Shape type="triangle"/>
-        </y:ShapeNode>
-      </data>
-    </node>
-    <node id="n35">
-      <data key="d6">
-        <y:ShapeNode>
-          <y:Geometry height="1.0" width="30.0" x="-82.16960000000005" y="297.40729917440353"/>
-          <y:Fill color="#FFCC00" transparent="false"/>
-          <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="-12.452724992" y="-70.40957194240309">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.5" nodeRatioX="-0.5" nodeRatioY="-0.5" offsetX="-8.452724992" offsetY="-66.40957194240309" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:Shape type="rectangle"/>
-        </y:ShapeNode>
-      </data>
-    </node>
-    <node id="n36">
-      <data key="d6">
-        <y:ShapeNode>
-          <y:Geometry height="45.51892480000001" width="45.51892480000001" x="-89.9290624000001" y="290.6478367744035"/>
-          <y:Fill hasColor="false" transparent="false"/>
-          <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="20.759462400000004" y="20.759462400000018">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:Shape type="ellipse"/>
-        </y:ShapeNode>
-      </data>
-    </node>
-    <node id="n37">
-      <data key="d5"/>
+    <node id="n33">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="182.067055616" y="262.72992"/>
@@ -649,8 +576,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n38">
-      <data key="d5"/>
+    <node id="n34">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="197.91139840000002" y="262.72992"/>
@@ -668,8 +594,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n39">
-      <data key="d5"/>
+    <node id="n35">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="212.82393395200003" y="262.72992"/>
@@ -687,8 +612,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n40">
-      <data key="d5"/>
+    <node id="n36">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="166.13331916800007" y="262.72992"/>
@@ -706,8 +630,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n41">
-      <data key="d5"/>
+    <node id="n37">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="226.67756799999995" y="262.72992"/>
@@ -725,8 +648,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n42">
-      <data key="d5"/>
+    <node id="n38">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="182.067055616" y="248.19452159999997"/>
@@ -744,8 +666,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n43">
-      <data key="d5"/>
+    <node id="n39">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="197.91139840000002" y="248.19452159999997"/>
@@ -763,8 +684,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n44">
-      <data key="d5"/>
+    <node id="n40">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="212.82393395200003" y="248.19452159999997"/>
@@ -782,8 +702,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n45">
-      <data key="d5"/>
+    <node id="n41">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="181.89557401599998" y="233.65912319999993"/>
@@ -801,8 +720,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n46">
-      <data key="d5"/>
+    <node id="n42">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="197.7399168" y="233.65912319999993"/>
@@ -820,8 +738,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n47">
-      <data key="d5"/>
+    <node id="n43">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="212.652452352" y="233.65912319999993"/>
@@ -839,8 +756,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n48">
-      <data key="d5"/>
+    <node id="n44">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="165.96183756800008" y="233.6591231999999"/>
@@ -858,8 +774,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n49">
-      <data key="d5"/>
+    <node id="n45">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="226.50608639999996" y="233.6591231999999"/>
@@ -877,8 +792,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n50">
-      <data key="d5"/>
+    <node id="n46">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="181.89557401599998" y="219.12372479999988"/>
@@ -896,8 +810,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n51">
-      <data key="d5"/>
+    <node id="n47">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="197.7399168" y="219.12372479999988"/>
@@ -915,8 +828,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n52">
-      <data key="d5"/>
+    <node id="n48">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="212.652452352" y="219.12372479999988"/>
@@ -934,8 +846,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n53">
-      <data key="d5"/>
+    <node id="n49">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="165.96183756800008" y="219.12372479999988"/>
@@ -953,8 +864,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n54">
-      <data key="d5"/>
+    <node id="n50">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="12.12721203199996" x="226.50608639999996" y="219.12372479999988"/>
@@ -972,8 +882,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n55">
-      <data key="d5"/>
+    <node id="n51">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="181.89557401599998" y="204.58832639999983"/>
@@ -991,8 +900,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n56">
-      <data key="d5"/>
+    <node id="n52">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="197.7399168" y="204.58832639999983"/>
@@ -1010,8 +918,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n57">
-      <data key="d5"/>
+    <node id="n53">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="9.02848000000003" width="9.301734399999987" x="212.652452352" y="204.58832639999983"/>
@@ -1029,8 +936,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n58">
-      <data key="d5"/>
+    <node id="n54">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="4.2145075199991595" width="9.301734399999987" x="181.89557401599998" y="194.86690048000065"/>
@@ -1048,8 +954,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n59">
-      <data key="d5"/>
+    <node id="n55">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="4.2145075199991595" width="9.301734399999987" x="197.7399168" y="194.86690048000065"/>
@@ -1067,8 +972,7 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n60">
-      <data key="d5"/>
+    <node id="n56">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="4.2145075199991595" width="9.301734399999987" x="212.652452352" y="194.86690048000065"/>
@@ -1086,7 +990,25 @@ GPIO 04<y:LabelModel>
         </y:ShapeNode>
       </data>
     </node>
-    <edge id="e0" source="n15" target="n1">
+    <node id="n57">
+      <data key="d6">
+        <y:ShapeNode>
+          <y:Geometry height="178.27519999999993" width="48.131200000000035" x="-75.75200000000021" y="186.4803200000011"/>
+          <y:Fill color="#FFFFFF" transparent="false"/>
+          <y:BorderStyle hasColor="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="22.065600000000018" y="87.13759999999996">
+            <y:LabelModel>
+              <y:SmartNodeLabelModel distance="4.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </y:ModelParameter>
+          </y:NodeLabel>
+          <y:Shape type="trapezoid"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <edge id="e0" source="n14" target="n1">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -1098,7 +1020,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e1" source="n21" target="n3">
+    <edge id="e1" source="n20" target="n3">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -1110,7 +1032,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e2" source="n2" target="n17">
+    <edge id="e2" source="n2" target="n16">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -1122,7 +1044,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e3" source="n13" target="n4">
+    <edge id="e3" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1131,7 +1053,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e4" source="n13" target="n4">
+    <edge id="e4" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1140,7 +1062,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e5" source="n13" target="n4">
+    <edge id="e5" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1149,7 +1071,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e6" source="n13" target="n4">
+    <edge id="e6" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1158,7 +1080,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e7" source="n13" target="n4">
+    <edge id="e7" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1167,7 +1089,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e8" source="n13" target="n4">
+    <edge id="e8" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1176,7 +1098,7 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e9" source="n13" target="n4">
+    <edge id="e9" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -1185,34 +1107,10 @@ GPIO 04<y:LabelModel>
         </y:SplineEdge>
       </data>
     </edge>
-    <edge id="e10" source="n13" target="n4">
+    <edge id="e10" source="n57" target="n4">
       <data key="d10">
         <y:SplineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
-          <y:LineStyle color="#000000" type="line" width="1.0"/>
-          <y:Arrows source="none" target="none"/>
-        </y:SplineEdge>
-      </data>
-    </edge>
-    <edge id="e11" source="n17" target="n34">
-      <data key="d10">
-        <y:SplineEdge>
-          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="14.990234375">
-            <y:Point x="-90.13564339200012" y="267.20045363200086"/>
-            <y:Point x="-107.45025459200012" y="326.1042104320008"/>
-            <y:Point x="-71.89408000000006" y="361.0276799999998"/>
-          </y:Path>
-          <y:LineStyle color="#0000FF" type="line" width="1.0"/>
-          <y:Arrows source="none" target="none"/>
-        </y:SplineEdge>
-      </data>
-    </edge>
-    <edge id="e12" source="n35" target="n23">
-      <data key="d10">
-        <y:SplineEdge>
-          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
-            <y:Point x="-52.92430259200012" y="275.9560632320007"/>
-          </y:Path>
           <y:LineStyle color="#000000" type="line" width="1.0"/>
           <y:Arrows source="none" target="none"/>
         </y:SplineEdge>
