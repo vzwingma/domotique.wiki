@@ -160,9 +160,9 @@ Le branchement est le suivant :
 L'émetteur est branché sur le GPIO 18 (pin physique #12, wiringPi #1)
 
 ## Interface logicielle
-L'interface est réalisée par le [module de détection de présence] (https://github.com/vzwingma/domotique/wiki/_Module-PIR) `recepteurPIR` écrit en C.
+L'interface est réalisée par le [module de détection de présence] (https://github.com/vzwingma/domotique/wiki/_Module-PIR) et le module `gpio` écrit en C.
 
 ### Exécution: 
 La commande d'exécution est la suivante : 
 
-      sudo ./recepteurPIR 1
+      gpio read 1
