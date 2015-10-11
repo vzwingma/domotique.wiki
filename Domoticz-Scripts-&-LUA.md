@@ -41,8 +41,7 @@ Il récupère les UserVariables suivantes :
 
      freebox_apptoken : Le token applicatif qui a été généré lors de l'enregistrement de l'application sur l'[API de la Freebox](http://dev.freebox.fr/sdk/os/login/)
      freebox_appid : L'id de l'application utilisé lors de l'enregistrement de l'application sur l'API Freebox
-     freebox_id_Smartphone_V : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
-     freebox_id_Smartphone_S : id du smartphone à superviser. L'id est défini dans la liste des périphériques dans FreeboxOS
+     freebox_mac_adress_smartphones : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans FreeboxOS. Le séparateur est ";"
 
 Le script est découpé en plusieurs étapes : 
 - lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
