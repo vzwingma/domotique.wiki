@@ -1,0 +1,25 @@
+# Fonctions
+Ce module gère les données depuis le récepteur de température et d'humidité vers le Raspberry Pi
+
+## Réception des données de température et d'humidité
+
+Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; celui-ci lit les données du capteur via la librairie WiringPi et le module C recepteurDHT11
+
+### Installation
+
+[Installation du récepteur DHT11 sur GPIO Raspberry](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-de-temp%C3%A9rature-et-dhumidit%C3%A9-dht11)
+
+### Compilation
+
+Charger le script [reception.c](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) puis le compiler sur le Raspberry Pi avec la commande suivante : 
+
+     g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
+
+### Exécution
+
+     sudo ./recepteurDHT11 $pin
+
+
+où 
+
+     - pin est le pin OUT du GPIO connecté au récepteur
