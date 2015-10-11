@@ -22,4 +22,6 @@ Charger le script [reception.c](https://github.com/vzwingma/domotique/blob/maste
 
 où 
 
-     - pin est le pin OUT du GPIO connecté au récepteur
+     - pin est le pin OUT WiringPi du GPIO connecté au récepteur
+
+Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
