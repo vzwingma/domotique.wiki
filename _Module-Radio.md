@@ -27,7 +27,7 @@ où
      - noBouton le n° de bouton de la télécommande
      - ON/OFF allumer ou éteindre la prise
 
-## Réception de commandes radio
+## Réception de commandes radio (Obsolète)
 
 Ce module reçoit les commandes de la part de la télécommande et les transmets sous forme de chaine binaire, via la librairie WiringPi et le module C radioReception
 
