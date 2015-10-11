@@ -1,7 +1,7 @@
-# Fonctions
+# Réception des données de température et d'humidité
 Ce module gère les données depuis le récepteur de température et d'humidité vers le Raspberry Pi
 
-## Réception des données de température et d'humidité
+## Fonctions
 
 Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; celui-ci lit les données du capteur via la librairie WiringPi et le module C recepteurDHT11
 
