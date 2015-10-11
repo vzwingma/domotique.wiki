@@ -142,8 +142,25 @@ Le branchement est le suivant :
 
 L'émetteur est branché sur le GPIO 04 (pin physique #07, wiringPi #07)
 
+## Interface logicielle
+L'interface est réalisée par le [module de réception de la température et d'humidité] `recepteurDHT11` (https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) écrit en C.
+
+### Exécution: 
+La commande d'exécution est la suivante : 
+
+      sudo ./recepteurDHT11 7
+
+
+# Détecteur de proximité (PIR)
+## Schéma électrique
+Le branchement est le suivant : 
+
+![Emetteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPIR.png)
+
+L'émetteur est branché sur le GPIO 18 (pin physique #12, wiringPi #1)
+
 ## Script de réception
-Ce fichier `recepteurDHT11` est le [script C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de la température et d'humidité.
+Le fichier `recepteurPIR` est le [script C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de l'état de présence.
 
 ### Compilation : 
 La commande de compilation est la suivante : 
