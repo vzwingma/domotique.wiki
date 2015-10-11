@@ -143,7 +143,7 @@ Le branchement est le suivant :
 L'émetteur est branché sur le GPIO 04 (pin physique #07, wiringPi #07)
 
 ## Interface logicielle
-L'interface est réalisée par le [module de réception de la température et d'humidité] `recepteurDHT11` (https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) écrit en C.
+L'interface est réalisée par le [module de réception de la température et d'humidité] (https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) `recepteurDHT11` écrit en C.
 
 ### Exécution: 
 La commande d'exécution est la suivante : 
