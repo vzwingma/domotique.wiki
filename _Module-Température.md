@@ -19,9 +19,15 @@ Charger le script [reception.c](https://github.com/vzwingma/domotique/blob/maste
 
      sudo ./recepteurDHT11 $pin
 
-
-où 
-
-     - pin est le pin OUT WiringPi du GPIO connecté au récepteur
+où `pin` est le pin OUT WiringPi du GPIO connecté au récepteur
 
 Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
+
+#### Résultat
+
+Le résultat du script est de la forme suivante : 
+
+     Humidite = 33.0 %, Température = 23.0 *C
+    |230|330|
+
+La première ligne est pour les logs, la seconde permet d'être traitée par le script LUA
