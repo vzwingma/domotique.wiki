@@ -187,3 +187,12 @@ La valeur de l'interrupteur est définie de la manière suivante :
 
      id_dht11|0|valeur_temperature;valeur_humidité;1
 
+## Lecture du capteur de présence PIR
+
+Ce script [Shell](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_dht11.lua) est un script démon qui est en constante utilisation.
+
+Ce script appelle le programme [GPIO](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de la librairie [WiringPi}(https://github.com/vzwingma/domotique/tree/master/wiringPi)
+
+Celui ci indique en réponse la présence ou l’absence d'une personne avec O ou 1.
+
+Ce script doit être très réactif et ne peut pas attendre l'intervalle d'exécution de Domoticz à 1 minute. Ainsi, ce script lit sans arrêt la valeur du capteur de présence et dès que la valeur change, il appelle le service REST de Domoticz pour publier le changement de valeur.
