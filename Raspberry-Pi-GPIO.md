@@ -159,17 +159,10 @@ Le branchement est le suivant :
 
 L'émetteur est branché sur le GPIO 18 (pin physique #12, wiringPi #1)
 
-## Script de réception
-Le fichier `recepteurPIR` est le [script C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de réception de l'état de présence.
+## Interface logicielle
+L'interface est réalisée par le [module de détection de présence] (https://github.com/vzwingma/domotique/wiki/_Module-PIR) `recepteurPIR` écrit en C.
 
-### Compilation : 
-La commande de compilation est la suivante : 
+### Exécution: 
+La commande d'exécution est la suivante : 
 
-     g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
-
-## recepteurDHT11
-Le script prend 1 paramètre :  
-
-     - pin : le numéro de pin WiringPi coté Raspberry Pi 
-
-Attention pour le premier paramètre, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#pins-wiringpi-des-gpio), et il doit s'agit d'un GPIO GCLK
+      sudo ./recepteurPIR 1
