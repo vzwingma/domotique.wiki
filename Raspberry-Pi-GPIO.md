@@ -150,7 +150,7 @@ La commande de compilation est la suivante :
 
      g++ recepteurDHT11.c -o recepteurDHT11 -lwiringPi
 
-## radioEmission
+## recepteurDHT11
 Le script prend 1 paramètre :  
 
      - pin : le numéro de pin WiringPi coté Raspberry Pi 
