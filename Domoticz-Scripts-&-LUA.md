@@ -2,11 +2,11 @@ Cette page présente les scripts LUA et Bash définis pour Domoticz :
 
 * [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
 * [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-freebox-player)
-* [Commandes des interrupteurs Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
+* [Commandes des composants Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
 * [Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
 * [Réveil-matin](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#r%C3%A9veil-matin)
 * [Remise à zéro des statuts](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
-
+* [Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
 
 La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser les traitements et le parsing JSON
 
@@ -166,3 +166,24 @@ Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont l
 - La nuit (à 00:00 et 06:00), l'interrupteur `Lampe de la chambre` est forcément éteint : ce script force l'état à Off.
 - La nuit (à 00:00 et 06:00), l'interrupteur `Cuisine` est forcément éteint : ce script force l'état à Off.
 - La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
+
+## Lecture de température et d'humidité
+
+Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_dht11.lua) est de type script_time et donc déclenché toutes les minutes.
+
+Ce script appelle le programme en [C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) `receptionDHT11`
+
+Celui ci indique en réponse les valeurs de température et d'humidité sous la forme suivante : 
+
+     Humidite = 33.0 %, Température = 23.0 *C
+     |230|330|
+     
+Le script vérifie la validité des valeurs remontées car il y a beaucoup d'erreurs (humidité > 100% ou une température > 40°C), ou encore avec une variation beaucoup trop importante par rapport à la valeur précédente (+ 30%).
+Dans ce dernier cas, la nouvelle valeur est plafonnée à 30% de l'ancienne valeur pour lisser le changement de valeur.
+
+Une fois le calcul réalisé, la valeur est publiée sur Domoticz en mettant à jour le capteur Température+Humidité dont l'id est donné par la variable Domoticz `interrupteur_id_dht11`
+
+La valeur de l'interrupteur est définie de la manière suivante : 
+
+     id_dht11|0|valeur_temperature;valeur_humidité;1
+
