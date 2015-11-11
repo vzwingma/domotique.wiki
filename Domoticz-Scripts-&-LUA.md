@@ -14,6 +14,9 @@ La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans
 
 Les actions liés aux actions d'un interrupteur sont écrites en bash notamment les commandes radio.
 
+
+
+
 # LUA
 
 La documentation se trouve [ici](http://www.domoticz.com/wiki/Smart_Lua_Scripts) et la liste des commandes spéciales [ici](http://www.domoticz.com/wiki/LUA_commands)
@@ -78,6 +81,7 @@ Une fois l'état courant des smartphone, il reste à le comparer à l'état d'`A
 
 Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
 
+***
 
 ## Commande Freebox Player
 
@@ -105,6 +109,7 @@ La séquence est donc la suivante  :
     - `0` (appui long)
     - `2` (appui court)
 
+***
 
 ## Commande Interrupteurs Chacon DI/O
 
@@ -120,6 +125,7 @@ Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre
 
 Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
 
+***
 
 ## Alarme
 
@@ -144,6 +150,8 @@ Si l'alarme est désactivée :
 - Sinon : 
     - Le scénario `Bonne nuit` est activé
 
+***
+
 ## Réveil matin
 
 Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_reveil_matin.lua) est de type script_time et donc déclenché toutes les minutes.
@@ -152,10 +160,87 @@ Il récupère les UserVariables suivantes :
 
      reveil_heure : Heure de réveil
 
-- Si l'heure paramétrée est l'heure courante, que l'on est en semaine et que l'alarme n'est pas activée : 
+- Si l'heure paramétrée est l'heure courante le script appelle la fonction [lancementReveil()](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_reveil_matin.lua#L49)
+
+Cette fonction vérifie que l'on est en semaine (jour courant différent de Samedi et Dimanche), que ce n'est pas un jour férié (jour courant différent de la liste des jours fériés) et que l'alarme n'est pas activée.
+- Si c'est le cas : 
      - Le scénario `Bon matin` est activé
 - Sinon : 
     - Un log indique l'annulation du script
+
+
+#### Recherche des jours fériés
+
+Une fois par an, le script recherche la liste des jours fériés de l'année. Pour cela, il appelle l'API [holidayapi](http://holidayapi.com/v1/holidays?country=FR&year=2015) et stocke le résultat dans un fichier.
+
+Le résultat est un fichier JSON de la forme suivante : 
+
+	{
+	"status": 200,
+	"holidays": {
+		"2015-01-01": [{
+			"name": "Jour de l'an",
+			"country": "FR",
+			"date": "2015-01-01"
+		}],
+		"2015-04-06": [{
+			"name": "Lundi de Pâques",
+			"country": "FR",
+			"date": "2015-04-06"
+		}],
+		"2015-05-01": [{
+			"name": "Fête du Travail",
+			"country": "FR",
+			"date": "2015-05-01"
+		}],
+		"2015-05-08": [{
+			"name": "Fête de la Victoire 1945",
+			"country": "FR",
+			"date": "2015-05-08"
+		}],
+		"2015-05-14": [{
+			"name": "Jeudi de l'Ascension",
+			"country": "FR",
+			"date": "2015-05-14"
+		}],
+		"2015-05-25": [{
+			"name": "Lundi de Pentecôte",
+			"country": "FR",
+			"date": "2015-05-25"
+		}],
+		"2015-07-14": [{
+			"name": "Fête nationale",
+			"country": "FR",
+			"date": "2015-07-14"
+		}],
+		"2015-08-15": [{
+			"name": "Assomption",
+			"country": "FR",
+			"date": "2015-08-15"
+		}],
+		"2015-11-01": [{
+			"name": "Toussaint",
+			"country": "FR",
+			"date": "2015-11-01"
+		}],
+		"2015-11-11": [{
+			"name": "Armistice de 1918",
+			"country": "FR",
+			"date": "2015-11-11"
+		}],
+		"2015-12-25": [{
+			"name": "Noël",
+			"country": "FR",
+			"date": "2015-12-25"
+		}]
+	    }
+	}
+
+Il est ensuite utilisé pour vérifier que le jour courant n'est pas dans cette liste.
+
+Pour ne déclencher la mise à jour et ne pas spammer l'API, le script vérifie la date de dernière mise à jour du fichier qui stocke les données résultant de l'API. Si l'année est l'année courante, il est inutile d'appeler l'API; sinon, l'API est appelée et le fichier est mis à jour, modifiant la date de dernière mise à jour.
+
+***
 
 ## Remise à zéro des statuts
 
@@ -168,6 +253,8 @@ Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont l
 - La nuit (à 00:00 et 06:00), l'interrupteur `Lampe de la chambre` est forcément éteint : ce script force l'état à Off.
 - La nuit (à 00:00 et 06:00), l'interrupteur `Cuisine` est forcément éteint : ce script force l'état à Off.
 - La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
+
+***
 
 ## Lecture de température et d'humidité
 
@@ -188,6 +275,8 @@ Une fois le calcul réalisé, la valeur est publiée sur Domoticz en mettant à 
 La valeur de l'interrupteur est définie de la manière suivante : 
 
      id_dht11|0|valeur_temperature;valeur_humidité;1
+
+***
 
 ## Lecture du capteur de présence PIR
 
