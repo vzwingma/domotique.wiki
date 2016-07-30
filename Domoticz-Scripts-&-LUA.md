@@ -38,6 +38,15 @@ Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones
 La commande est découpée en deux scripts : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
 
+### Prérequis : Inscription de l'application sur la Freebox
+
+Ces étapes sont nécessaires pour enregistrer cette application auprès de la Freebox, afin de pouvoir utiliser les API Freebox dans ce script.
+Pour réaliser cette inscription, il est nécessaire de suivre le mode opératoire décrit ci dessous : 
+- http://dev.freebox.fr/sdk/os/login/
+
+Si jamais, la validation de la commande via l'écran de la Freebox échoue, la solution est décrite à la page suivante : 
+- http://dev.freebox.fr/bugs/task/13811
+
 
 ### Script LUA
 Le script LUA est déclenché périodiquement. 
