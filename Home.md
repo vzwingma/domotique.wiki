@@ -1,4 +1,4 @@
-# Gestion domotique du terrier
+# Gestion domotique
 
 Cette installation domotique composée de plusieurs modules : 
 ## Serveur central
