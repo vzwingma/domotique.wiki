@@ -107,16 +107,16 @@ Il récupère les UserVariables suivantes :
 
 puis appelle une fonction dans une coroutine pour ne pas être interrompu par Domoticz car son temps d'exécution dépasse 10 secondes.
 
-Le script les commandes http de l'API du Player via la commande `curl`. Comme la Livebox Player est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. 
+Le script les commandes http de l'API du Player via la commande `curl`. 
 
 La séquence est donc la suivante  : 
-
-- `bas` x3 pour se positionner sur CanalSat
-- `ok` pour valider
+- `on/pff` pour allumer le player
+- `volume -` x3 pour attendre la chaine avant de mettre le son
 - Enfin appuyer sur les chiffres pour sélectionner la chaine : 
-    - `1` (appui long)
-    - `0` (appui long)
-    - `2` (appui court)
+    - `1`
+    - `0`
+    - `2`
+- `volume +` x3 pour mettre le son
 
 #### Commandes Livebox Player
 
