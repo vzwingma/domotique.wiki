@@ -98,7 +98,7 @@ Cette commande permet de démarrer la Livebox Player Orange, choisir CanalSat et
 
 La commande est réalisée dans un [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
 
-Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Freebox Player` **passe à l'état** ON. 
+Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Livebox Player` **passe à l'état** ON. 
 
 Il récupère les UserVariables suivantes : 
 
@@ -117,6 +117,46 @@ La séquence est donc la suivante  :
     - `1` (appui long)
     - `0` (appui long)
     - `2` (appui court)
+
+#### Commandes Livebox Player
+
+Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=01&key=code_touche&mode=numéro_mode
+
+numéro_mode :
+0 : envoi unique de touche
+1 : appui prolongé de touche
+2 : relacher la touche après un appui prolongé
+
+code_touche :
+116 : ON/OFF
+512 : 0
+513 : 1
+514 : 2
+515 : 3
+516 : 4
+517 : 5
+518 : 6
+519 : 7
+520 : 8
+521 : 9
+402 : CH+
+403 : CH-
+115 : VOL+
+114 : VOL-
+113 : MUTE
+103 : UP
+108 : DOWN
+105 : LEFT
+116 : RIGHT
+352 : OK
+158 : BACK
+139 : MENU
+164 : PLAY/PAUSE
+168 : FBWD
+159 : FFWD
+167 : REC
+393 : VOD
+
 
 ***
 
