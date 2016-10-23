@@ -92,9 +92,9 @@ Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](
 
 ***
 
-## Commande Freebox Player
+## Commande Orange LiveBox Player
 
-Cette commande permet de démarrer le Freebox Player, choisir CanalSat et afficher la chaîne paramétrée. Ce script est utilisée comme réveil et démarrer la télévision le matin.
+Cette commande permet de démarrer la Livebox Player Orange, choisir CanalSat et afficher la chaîne paramétrée. Ce script est utilisée comme réveil et démarrer la télévision le matin.
 
 La commande est réalisée dans un [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
 
@@ -102,12 +102,12 @@ Le script LUA est de type `script_device` et donc déclenché à chaque changeme
 
 Il récupère les UserVariables suivantes : 
 
-     freebox_code : Code de la télécommande
-     freebox_channel : Chaine télé à afficher
+     ip_livebox_tv : IP de la livebox TV
+     tv_channel : Chaine télé à afficher
 
 puis appelle une fonction dans une coroutine pour ne pas être interrompu par Domoticz car son temps d'exécution dépasse 10 secondes.
 
-Le script les commandes http de l'API de la Freebox Player via la commande `curl`. Comme la Freebox TV est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. 
+Le script les commandes http de l'API du Player via la commande `curl`. Comme la Livebox Player est sur la prise que la TV, elle démarre directement avec l'alimentation en électricité. Il n'y a pas besoin d'appuyer sur `power`. 
 
 La séquence est donc la suivante  : 
 
