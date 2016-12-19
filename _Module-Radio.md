@@ -23,7 +23,10 @@ Charger le script [radioEmission.cpp](https://github.com/vzwingma/domotique/blob
 où 
 
      - pin est le pin OUT du GPIO connecté à l'émetteur
-     - télécommande est le code de télécommande : 16679162
+     - télécommande est le code de télécommande : 
+           16679162 
+           ou
+           17337810 
      - noBouton le n° de bouton de la télécommande
      - ON/OFF allumer ou éteindre la prise
 
