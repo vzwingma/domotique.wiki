@@ -1,6 +1,6 @@
 Cette page présente les scripts LUA et Bash définis pour Domoticz : 
 
-* [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox)
+* [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-orange)
 * [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-orange-livebox-player)
 * [Commandes des composants Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
 * [TODO : Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
