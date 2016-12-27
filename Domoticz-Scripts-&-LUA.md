@@ -56,7 +56,7 @@ Le script est découpé en plusieurs étapes :
 - Sinon, le script supprime le compteur dans ce fichier temporaire
      - lance les commandes HTTP de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
 
-#### Liste des périphériques connectés à la FreeBox
+#### Liste des périphériques connectés à la Livebox
 - La liste des périphériques est reçue du service [/sysbus/Devices:get](/sysbus/Devices:get).
 Le script recueille l'état du périphérique (`active` ) correspondant à l'id passé en paramètre du script.
 - Si au moins un des périphériques est actif, le statut est `true` sinon il est `false`
