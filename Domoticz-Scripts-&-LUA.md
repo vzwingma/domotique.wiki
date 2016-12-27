@@ -25,49 +25,36 @@ La documentation se trouve [ici](http://www.domoticz.com/wiki/Smart_Lua_Scripts)
 
 # Scripts 
 
-## Présence de smartphones (Via Freebox)
+## Présence de smartphones (Via Orange)
 Ce script vérifie l'état des smartphones et mets à jour l'interrupteur `Alarme` dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs.
 
-Le script est plus précis que le ping de smartphone, il utilise l'API v3 exposé par la Freebox Serveur Revolution qui maintiens la liste des périphériques connectés.
+Le script est plus précis que le ping de smartphone, il utilise l'API exposé par la Livebox Orange qui maintiens la liste des périphériques connectés.
 L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2 problèmes : 
 - Les smartphones étaient en DHCP, ils pouvaient donc changer d'adresses IP à tout moment. Cela aurait pu être corrigé en affectant des IP statiques.
 - L'iPhone désactive le Wifi et ne répond plus au ping lorsque l'écran est éteint.
 
-Ce script appelle périodiquement l'API v3 pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
+Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
 
 La commande est découpée en deux scripts : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
-
-### Prérequis : Inscription de l'application sur la Freebox
-
-Ces étapes sont nécessaires pour enregistrer cette application auprès de la Freebox, afin de pouvoir utiliser les API Freebox dans ce script.
-Pour réaliser cette inscription, il est nécessaire de suivre le mode opératoire décrit ci dessous : 
-- http://dev.freebox.fr/sdk/os/login/
-
-Si jamais, la validation de la commande via l'écran de la Freebox échoue, la solution est décrite à la page suivante : 
-- http://dev.freebox.fr/bugs/task/13811
-
 
 ### Script LUA
 Le script LUA est déclenché périodiquement. 
 
 Il récupère les UserVariables suivantes : 
 
-     freebox_apptoken : Le token applicatif qui a été généré lors de l'enregistrement de l'application sur l'[API de la Freebox](http://dev.freebox.fr/sdk/os/login/)
-     freebox_appid : L'id de l'application utilisé lors de l'enregistrement de l'application sur l'API Freebox
-     freebox_mac_adress_smartphones : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans FreeboxOS. Le séparateur est ";"
+     mac_adress_smartphones : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
 
 Le script est découpé en plusieurs étapes : 
 - lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
-    - S'authentifie auprès de la FreeBox
-    - Liste les périphériques réseau connectés à la Freebox
+    - Liste les périphériques réseau connectés à la Livebox
 
 - S'il n'y a aucun smartphone : 
     - le script met à jour un compteur dans un fichier temporaire
     - Si le compteur est supérieur à 5
         - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `On`.
 - Sinon, le script supprime le compteur dans ce fichier temporaire
-     - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
+     - lance les commandes HTTP de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
 
 
 #### Authentification FreeBox
