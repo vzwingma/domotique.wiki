@@ -41,7 +41,7 @@ La commande est découpée en deux scripts :
 ### Script LUA
 Le script LUA est déclenché périodiquement. 
 
-Il récupère les UserVariables suivantes : 
+Il récupère la UserVariables suivante : 
 
      mac_adress_smartphones : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
 
@@ -56,20 +56,9 @@ Le script est découpé en plusieurs étapes :
 - Sinon, le script supprime le compteur dans ce fichier temporaire
      - lance les commandes HTTP de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
 
-
-#### Authentification FreeBox
-pour réaliser l'[authentification](http://dev.freebox.fr/sdk/os/login/)
-
-- L'appel du service [/login](/login) permet de récupérer la valeur du challenge
-- celui ci est ensuite chiffré en HMAC SHA1, avec le `freebox_apptoken`  pour définir le mot de passe de session
-- le mot de passe est utilisé lors de l'appel en POST du service `login/session/`
-- la réponse est le token de session.
-- Le token de sessoin à utiliser pour tous les appels de service, en l'insérant dans l'entête HTTP `X-Fbx-App-Auth`
-
 #### Liste des périphériques connectés à la FreeBox
-- Le token de session à utiliser pour tous les appels de service, en l'insérant dans l'entête HTTP `X-Fbx-App-Auth`
-- La liste des périphériques est reçue du service [/lan/browser/pub/](/lan/browser/pub/).
-Le script recueille l'état du périphérique (`active` & `reachable`) correspondant à l'id passé en paramètre du script.
+- La liste des périphériques est reçue du service [/sysbus/Devices:get](/sysbus/Devices:get).
+Le script recueille l'état du périphérique (`active` ) correspondant à l'id passé en paramètre du script.
 - Si au moins un des périphériques est actif, le statut est `true` sinon il est `false`
 
 #### Mise à jour de l'interrupteur Alarme dans Domoticz
