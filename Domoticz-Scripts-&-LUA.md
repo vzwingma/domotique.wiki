@@ -273,11 +273,10 @@ Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scrip
 
 Comme les interrupteurs n'ont pas de retour d'état, il est impossible (pour le moment) de connaitre exactement l'état des interrupteurs. Par exemple, les actions via la télécommande changent l'état sans que Domoticz en soit informé.
 
-Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont logiquement  : 
-
-- La nuit (à 00:00 et 06:00), l'interrupteur `Lampe de la chambre` est forcément éteint : ce script force l'état à Off.
-- La nuit (à 00:00 et 06:00), l'interrupteur `Cuisine` est forcément éteint : ce script force l'état à Off.
+Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont logiquement dans le cas d'actions lors de scénarios : 
 - La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
+
+- Les forcages d'état unitaires sont déclenchés directement par DomoticZ en planification sur les interrupteurs
 
 ***
 
