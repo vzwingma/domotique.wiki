@@ -3,7 +3,7 @@ Cette page présente les scripts LUA et Bash définis pour Domoticz :
 * [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-orange)
 * [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-orange-livebox-player)
 * [Commandes des composants Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
-* [TODO : Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
+* [Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
 * [Réveil-matin](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#r%C3%A9veil-matin)
 * [Remise à zéro des statuts](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
 * [Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
@@ -154,7 +154,7 @@ Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzw
 
 ## Alarme
 
-Ce script est attaché à l'interrupteur `Alarme` mis à jour avec le script [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-freebox).
+Ce script est attaché à l'interrupteur `Alarme` mis à jour avec le script [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-livebox).
 
 Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_alarme.lua) est de type script_device et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Alarme` change d'état.
 
@@ -165,7 +165,7 @@ Il récupère les UserVariables suivantes :
 
 Si l'alarme est activée : 
 - Un SMS est envoyé sur le portable de l'utilisateur paramétré
-- L'interrupteur `Lampe Chambre` est désactivé
+- Les interrupteurs `Lampe 1` et `Lampe 2` sont désactivés
 - Le scénario `Arrêter télévision` est activé
 
 Si l'alarme est désactivée : 
