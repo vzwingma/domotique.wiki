@@ -28,8 +28,8 @@ Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wik
 Le résultat du script est de la forme suivante : 
 
      {
-        "temperature":"320",
-        "humidite":"230",
+        "temperature":"32.0",
+        "humidite":"23.0",
          "log":"Humidite = 32.0 %, Température = 23.0 *C "
      }
 
