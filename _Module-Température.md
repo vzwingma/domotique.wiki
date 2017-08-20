@@ -3,7 +3,11 @@ Ce module gère les données depuis le récepteur de température et d'humidité
 
 ## Fonctions
 
-Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; celui-ci lit les données du capteur via la librairie WiringPi et le module C recepteurDHT11
+Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; celui-ci lit les données du capteur via une API exposée par un conteneneur Docker `vzwingma/wiringpi:arm`. Celui ci contient la librairie WiringPi et le module C recepteurDHT11
+
+### Docker
+
+# TODO
 
 ### Installation
 
