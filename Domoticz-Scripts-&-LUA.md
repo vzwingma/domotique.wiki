@@ -284,12 +284,16 @@ Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont l
 
 Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_dht11.lua) est de type script_time et donc déclenché toutes les minutes.
 
-Ce script appelle le programme en [C](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) `receptionDHT11`
+Ce script appelle le module temperature via l'[API](https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) `receptionDHT11`
 
-Celui ci indique en réponse les valeurs de température et d'humidité sous la forme suivante : 
+Celui ci indique en réponse les valeurs de température et d'humidité sous la forme JSON suivante : 
 
-     Humidite = 33.0 %, Température = 23.0 *C
-     |230|330|
+     {
+        "temperature":"32.0",
+        "humidite":"23.0",
+         "log":"Humidite = 32.0 %, Température = 23.0 *C "
+     }
+
      
 Le script vérifie la validité des valeurs remontées car il y a beaucoup d'erreurs (humidité > 100% ou une température > 40°C), ou encore avec une variation beaucoup trop importante par rapport à la valeur précédente (+ 30%).
 Dans ce dernier cas, la nouvelle valeur est plafonnée à 30% de l'ancienne valeur pour lisser le changement de valeur.
