@@ -13,7 +13,7 @@ Ce module est déclenché toutes les minutes par un script LUA dans Domoticz; ce
 
 Charger le script [reception.c](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) puis le compiler sur le Raspberry Pi avec la commande suivante : 
 
-     g++ recepteur.c -o recepteurDHT11 -lwiringPi
+     g++ reception.c -o recepteurDHT11 -lwiringPi
 
 ### Exécution
 
@@ -27,7 +27,11 @@ Attention, il s'agit du n° [WiringPi](https://github.com/vzwingma/domotique/wik
 
 Le résultat du script est de la forme suivante : 
 
-     Humidite = 33.0 %, Température = 23.0 *C
-    |230|330|
+     {
+        "temperature":"320",
+        "humidite":"230",
+         "log":"Humidite = 32.0 %, Température = 23.0 *C "
+     }
 
-La première ligne est pour les logs, la seconde permet d'être traitée par le script LUA
+
+La réponse est en JSON pour pouvoir être traitée par les autres modules
