@@ -10,11 +10,8 @@ Dans la maison, les prises électriques Chacon sont à l'écoute en 433 MHz.
 
 ## Système central 
 
-Basé sur les applications Domoticz (HTML5, JQuery) et YANA (PHP5 + SQLLite).
+Basé sur les applications Domoticz (HTML5, JQuery) .
 
-Les commandes vocales des applications smartphones YANA sont envoyées à YANA-Serveur qui les renvoie vers Domoticz via l'[API JSON exposée](http://www.domoticz.com/wiki/Domoticz_API/JSON_URL's)
-
-  
 ## Modules applicatifs : 
 - [Domoticz](https://github.com/vzwingma/domotique/wiki/Domoticz) pour la gestion des équipements, des scénarios et des événements
 - [YANA](https://github.com/vzwingma/domotique/wiki/Domoticz#application-yana-commande-vocale) pour la réception des commandes vocales issues des applications smartphones, et transmission des ordres vers Domoticz
