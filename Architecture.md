@@ -14,7 +14,7 @@ Basé sur les applications Domoticz (HTML5, JQuery) .
 
 ## Modules applicatifs : 
 - [Domoticz](https://github.com/vzwingma/domotique/wiki/Domoticz) pour la gestion des équipements, des scénarios et des événements
-- [YANA](https://github.com/vzwingma/domotique/wiki/Domoticz#application-yana-commande-vocale) pour la réception des commandes vocales issues des applications smartphones, et transmission des ordres vers Domoticz
+- [Module DHT11](https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) pour la réception des valeurs de température et d'humidité
 - [Module radio](https://github.com/vzwingma/domotique/wiki/_Module-Radio) pour l'envoi de commandes radio vers les équipements (prises Chacon)
 
 Les événements et les scénarios de Domoticz sont complétés par des [scripts LUA](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-LUA)
