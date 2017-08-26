@@ -192,70 +192,20 @@ Cette fonction vérifie que l'on est en semaine (jour courant différent de Same
 
 #### Recherche des jours fériés
 
-Une fois par an, le script recherche la liste des jours fériés de l'année. Pour cela, il appelle l'API [holidayapi](http://holidayapi.com/v1/holidays?country=FR&year=2015) et stocke le résultat dans un fichier.
+Une fois par an, le script recherche la liste des jours fériés de l'année. Pour cela, il appelle l'API [holiday de tuxx.co](https://api.tuxx.co.uk/2.0/holidays/holidays.php) et stocke le résultat dans un fichier.
 
 Le résultat est un fichier JSON de la forme suivante : 
 
-	{
-	"status": 200,
-	"holidays": {
-		"2015-01-01": [{
-			"name": "Jour de l'an",
-			"country": "FR",
-			"date": "2015-01-01"
-		}],
-		"2015-04-06": [{
-			"name": "Lundi de Pâques",
-			"country": "FR",
-			"date": "2015-04-06"
-		}],
-		"2015-05-01": [{
-			"name": "Fête du Travail",
-			"country": "FR",
-			"date": "2015-05-01"
-		}],
-		"2015-05-08": [{
-			"name": "Fête de la Victoire 1945",
-			"country": "FR",
-			"date": "2015-05-08"
-		}],
-		"2015-05-14": [{
-			"name": "Jeudi de l'Ascension",
-			"country": "FR",
-			"date": "2015-05-14"
-		}],
-		"2015-05-25": [{
-			"name": "Lundi de Pentecôte",
-			"country": "FR",
-			"date": "2015-05-25"
-		}],
-		"2015-07-14": [{
-			"name": "Fête nationale",
-			"country": "FR",
-			"date": "2015-07-14"
-		}],
-		"2015-08-15": [{
-			"name": "Assomption",
-			"country": "FR",
-			"date": "2015-08-15"
-		}],
-		"2015-11-01": [{
-			"name": "Toussaint",
-			"country": "FR",
-			"date": "2015-11-01"
-		}],
-		"2015-11-11": [{
-			"name": "Armistice de 1918",
-			"country": "FR",
-			"date": "2015-11-11"
-		}],
-		"2015-12-25": [{
-			"name": "Noël",
-			"country": "FR",
-			"date": "2015-12-25"
-		}]
-	    }
-	}
+     [
+         {
+             "holiday": "Jour de l'an",
+             "date_start": "2017-01-01",
+             "date_end": "2017-01-01",
+             "type": "holiday",
+             "region": "France"
+         }
+     [...]
+     ]
 
 Il est ensuite utilisé pour vérifier que le jour courant n'est pas dans cette liste.
 
