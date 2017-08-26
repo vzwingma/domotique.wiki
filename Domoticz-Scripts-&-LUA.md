@@ -140,15 +140,11 @@ Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=
 
 Cette commande permet d'allumer ou éteindre les interrupteurs Chacon. Ce script est utilisé sur les actions `on` et `off` des interrupteurs déclarés dans Domoticz
 
-La commande est exécutée par le script : 
-- [script bash](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/bash/script_telecommande_chacon.sh)
+La commande est exécutée par le script LUA [script_device_radio_chacon](domotique/domoticz/scripts/lua/script_device_radio_chacon.lua)
 
-Le script est paramétré sur les interrupteurs `Salon`,`Cuisine`,`Lampe Chambre` avec les paramètres suivants :  
+Le script est paramétré sur les interrupteurs `Salon`,`Lampes Chambre` avec les paramètres suivants :  
 
-     n° de bouton : 0 pour la lampe, 1 pour la cuisine et 2 pour le salon
-     etat de l'interrupteur : `on` ou `off`
-
-Le script bash lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
+Le script appelle l'API de commande du docker radio. Celle ci lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
 
 ***
 
