@@ -53,31 +53,6 @@ La commande ci dessus doit présenter la liste des IO du Raspberry
 
 Choisir un pin GPIOx dont le mode est IN. (le niveau par défaut sera 0)
 
-# Recepteur Radio Pi
-
-## Schéma électrique
-Le branchement est le suivant : 
-
-![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
-
-## Commandes
-Le récepteur est branché sur le GPIO 27 (pin physique #13, wiringPi #2)
-
-Pour commander le GPIO, il doit être en mode IN; pour cela lancer la commande 
-
-     gpio mode #WiringPI #in/out : 
-
-ce qui donne
-
-     gpio mode 2 in
-
-Pour tester, utiliser la commande
-
-     gpio read #WiringPI
-
-ce qui donne l'état 0 ou 1 du GPIO
-
-
 # Emetteur Radio Pi
 ## Schéma électrique
 Le branchement est le suivant : 
@@ -166,3 +141,29 @@ L'interface est réalisée par le [module de détection de présence] (https://g
 La commande d'exécution est la suivante : 
 
       gpio read 1
+
+
+# Recepteur Radio Pi [TEST]
+
+## Schéma électrique
+Le branchement est le suivant : 
+
+![Récepteur / Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/RecepteurPi.png)
+
+## Commandes
+Le récepteur est branché sur le GPIO 27 (pin physique #13, wiringPi #2)
+
+Pour commander le GPIO, il doit être en mode IN; pour cela lancer la commande 
+
+     gpio mode #WiringPI #in/out : 
+
+ce qui donne
+
+     gpio mode 2 in
+
+Pour tester, utiliser la commande
+
+     gpio read #WiringPI
+
+ce qui donne l'état 0 ou 1 du GPIO
+
