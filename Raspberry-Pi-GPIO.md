@@ -7,13 +7,13 @@ Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va per
 
 # GPIO
 
-## Map des GPIO du Raspberry 2
+## Map des GPIO du Raspberry 2/3
 
 L'image suivante présente les pins du Pi. Le sens des broches est lorsque les pins sont en haut à droite de la carte
 ![GPIO](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/GPIO_Pi2.png)
 (imprimer à 17% d'un A4)
 
-Une carte interractive est disponible [ici](http://pi.gadgetoid.com/pinout)
+Une carte interactive est disponible [ici](http://pi.gadgetoid.com/pinout)
 
 L'interface est réalisée via la librairie [WiringPI](http://wiringpi.com/)  (thanks to Gordon Henderson)
 
