@@ -133,6 +133,30 @@ Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=
           167 : REC
           393 : VOD
           
+#### Statut Livebox Player
+
+Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=10
+
+le résultat est de la forme : 
+
+     {
+         "result": {
+             "responseCode": "0",
+             "message": "ok",
+             "data": {
+                 "osdContext": "CANAL",
+                 "macAddress": "22:64:D9:E0:09:C2",
+                 "wolSupport": "0",
+                 "friendlyName": "décodeur TV d'Orange",
+                 "activeStandbyState": "0"
+             }
+         }
+     }
+
+avec
+     activeStandbyState :
+          0 : télévision active
+          1 : télévision éteinte
 
 ***
 
