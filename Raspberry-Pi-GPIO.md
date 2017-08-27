@@ -1,9 +1,9 @@
 Cette page présente l'interface avec les pins (GPIO) du Raspberry Pi qui va permettre d'écouter le récepteur radio et également envoyer des commandes radio.
 
 - [GPIO Raspberry Pi](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#gpio)
-- [Recepteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-radio-pi)
 - [Emetteur Radio](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#emetteur-radio-pi)
 - [Recepteur de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#recepteur-de-temp%C3%A9rature-et-dhumidit%C3%A9-dht11)
+- [Détecteur PIR](domotique/wiki/Raspberry-Pi-GPIO#d%C3%A9tecteur-de-proximit%C3%A9-pir)
 
 # GPIO
 
