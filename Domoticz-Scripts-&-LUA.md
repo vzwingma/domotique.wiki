@@ -154,6 +154,7 @@ le résultat est de la forme :
      }
 
 avec
+
      activeStandbyState :
           0 : télévision active
           1 : télévision éteinte
