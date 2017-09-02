@@ -44,12 +44,13 @@ Le script LUA est déclenché périodiquement.
 Il récupère la UserVariables suivante : 
 
      at_home_mac_adresses : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
+     at_home_invite : le flag "mode invité". Si celui ci est à `true`, l'alarme n'est pas activée, même si aucun smartphone n'est détecté
 
 Le script est découpé en plusieurs étapes : 
 - lance les commandes http de l'API de la Livebox via la commande `curl` et 
     - Liste les périphériques réseau connectés à la Livebox
 
-- S'il n'y a aucun smartphone actif ET que la dernière activité est ancienne de plus de 15 minutes : 
+- S'il n'y a aucun smartphone actif ET que la dernière activité est ancienne de plus de 15 minutes ET que `at_home_invite ` est à `false` : 
     - le script met à jour un compteur dans un fichier temporaire
     - Si le compteur est supérieur à 5
         - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `On`.
