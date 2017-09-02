@@ -35,7 +35,7 @@ L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2
 
 Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
 
-La commande est découpée en deux scripts : 
+La commande est gérée par le scrips : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
 
 ### Script LUA
@@ -43,13 +43,13 @@ Le script LUA est déclenché périodiquement.
 
 Il récupère la UserVariables suivante : 
 
-     mac_adress_smartphones : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
+     at_home_mac_adresses : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
 
 Le script est découpé en plusieurs étapes : 
-- lance les commandes http de l'API de la Freebox Player via la commande `curl` et 
+- lance les commandes http de l'API de la Livebox via la commande `curl` et 
     - Liste les périphériques réseau connectés à la Livebox
 
-- S'il n'y a aucun smartphone : 
+- S'il n'y a aucun smartphone actif ET que la dernière activité est ancienne de plus de 15 minutes : 
     - le script met à jour un compteur dans un fichier temporaire
     - Si le compteur est supérieur à 5
         - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `On`.
@@ -58,8 +58,9 @@ Le script est découpé en plusieurs étapes :
 
 #### Liste des périphériques connectés à la Livebox
 - La liste des périphériques est reçue du service [/sysbus/Devices:get](/sysbus/Devices:get).
-Le script recueille l'état du périphérique (`active` ) correspondant à l'id passé en paramètre du script.
-- Si au moins un des périphériques est actif, le statut est `true` sinon il est `false`
+L'API recueille l'état du périphérique (`active` ) pour chacun des périphériques listés. Cependant, le périphérique peut être encore considéré comme actif même lorsqu'il n'est plus connecté au WiFI.
+L'état est complété d'une comparaison entre l'attribut LastChanged du périphérique (en UTC) et la date courante.
+
 
 #### Mise à jour de l'interrupteur Alarme dans Domoticz
 Une fois l'état courant des smartphone, il reste à le comparer à l'état d'`Alarme` dans Domoticz; s'ils sont différents, le script met à jour l'interrupeur d'`Alarme`
