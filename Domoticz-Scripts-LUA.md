@@ -35,7 +35,7 @@ L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2
 
 Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
 
-La commande est gérée par le scrips : 
+La commande est gérée par le script : 
 - [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
 
 ### Script LUA
