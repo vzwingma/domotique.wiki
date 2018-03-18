@@ -1,10 +1,9 @@
 Cette page présente les fonctions LUA définies pour les autres scripts. Ces fonctions sont décrites dans le fichier [Utils.lua](blob/master/domoticz/scripts/lua/modules/utils.lua)
 
-* [Log](wiki/Domoticz-Fonctions-LUA/_edit#log)
-* [Pause](wiki/Domoticz-Fonctions-LUA/_edit#pause)
-* [Notification Slack](wiki/Domoticz-Fonctions-LUA/_edit#slack)
-* [Notification SMS](wiki/Domoticz-Fonctions-LUA/_edit#sms)
-
+* [Log](wiki/Domoticz-Fonctions-LUA#log)
+* [Pause](wiki/Domoticz-Fonctions-LUA#pause)
+* [Notification Slack](wiki/Domoticz-Fonctions-LUA#slack)
+* [Notification SMS](wiki/Domoticz-Fonctions-LUA#sms)
 
 ### Log
 
