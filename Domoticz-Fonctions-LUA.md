@@ -24,6 +24,8 @@ Elle récupère la UserVariable suivante :
 
      slack_key : Clé du webhook Slack
 
+et publie une requête POST sur `"https://hooks.slack.com/services/`
+
 ### SMS
 
 La fonction `envoiSMS` envoie un SMS via l'API FreeMobile
@@ -32,3 +34,5 @@ Elle récupère les UserVariables suivantes :
 
      free_sms_user : User Free Mobile
      free_sms_pass : Mot de passe Free Mobile
+
+et publie une requête GET sur `https://smsapi.free-mobile.fr/sendmsg`
