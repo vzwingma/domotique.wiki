@@ -54,6 +54,14 @@ Lancer la mise à jour de raspi-config
 Activer la connexion SSH
 
 ***
+     3 Interfaces Options / P6 Serial Port
+
+Configurer les éléments suivants : 
+
+- Login shell to be accessible over serial ?  No
+- Serial port hardware to be enabled ? Yes
+
+***
 
      5 Localisation Options
 
