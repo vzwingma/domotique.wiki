@@ -68,7 +68,7 @@ Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](
 
 Cette commande est associée au device `Tydom Thermostat` et appelle le bridge Tydom pour commander le thermostat de l'appartement.
 
-La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_heat_setPoint.lua) 
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Tydom_heat_setPoint.lua) 
 
 Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
@@ -86,7 +86,7 @@ avec le body
 
 Cette commande est associée au device `MaJ Tydom Temperature` et à une tâche périodique toutes les heures, pour synchroniser la valeur du thermostat, par rapport à des commandes réalisées directement sur la box Tydom
 
-La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_heat_getTemp.lua) 
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Tydom_heat_getTemp.lua) 
 
 Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
@@ -100,7 +100,7 @@ Il utilise la UserVariables suivante pour faire le lien avec la passerelle :
 
 Cette commande est associée aux devices `Volets` et appelle le bridge Tydom pour commander la position des volets de l'appartement.
 
-La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_volets_setPosition.lua) 
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Tydom_volets_setPosition.lua) 
 
 Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
