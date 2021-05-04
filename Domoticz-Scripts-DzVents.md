@@ -1,7 +1,7 @@
 Cette page présente les scripts DzVents définis pour Domoticz : 
 
 * [Présence des smartphones](Domoticz-Scripts-DzVents#pr%C3%A9sence-de-smartphones-via-orange)
-* [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#commande-orange-livebox-player)
+* [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#tydom-thermostat)
 * [Commande Tydom Volets](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
 * [Activation Scènes](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
 * [TODO : Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
@@ -66,71 +66,28 @@ Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](
 
 ***
 
-## Commande Orange LiveBox Player
+## Tydom Thermostat
 
-Cette commande permet de démarrer la Livebox Player Orange, choisir CanalSat et afficher la chaîne paramétrée. Ce script est utilisée comme réveil et démarrer la télévision le matin.
+### Commande 
 
-La commande est réalisée dans un [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_tv_start_itele.lua) 
+Cette commande est associée au device `Tydom Thermostat` et appelle le bridge Tydom pour commander le thermostat de l'appartement.
 
-Le script LUA est de type `script_device` et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Livebox Player` **passe à l'état** ON. 
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_heat_setPoint.lua) 
 
-Il récupère les UserVariables suivantes : 
+Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
-     ip_livebox_tv : IP de la livebox TV
-     tv_channel : Chaine télé à afficher
+     `VAR_TYDOM_BRIDGE` : IP du bridge Tydom
 
-puis appelle une fonction dans une coroutine pour ne pas être interrompu par Domoticz car son temps d'exécution dépasse 10 secondes.
+### Mise à jour du statut
 
-Le script les commandes http de l'API du Player via la commande `curl`. 
+Cette commande est associée au device `MaJ Tydom Temperature` et à une tâche périodique toutes les heures, pour synchroniser la valeur du thermostat, par rapport à des commandes réalisées directement sur la box Tydom
 
-La séquence est donc la suivante  : 
-- `on/pff` pour allumer le player
-- `volume -` x3 pour attendre la chaine avant de mettre le son
-- Enfin appuyer sur les chiffres pour sélectionner la chaine : 
-    - `1`
-    - `0`
-    - `2`
-- `volume +` x3 pour mettre le son
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_heat_getTemp.lua) 
 
-#### Commandes Livebox Player
+Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
-Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=01&key=code_touche&mode=numéro_mode
+     `VAR_TYDOM_BRIDGE` : IP du bridge Tydom
 
-     numéro_mode :
-          0 : envoi unique de touche
-          1 : appui prolongé de touche
-          2 : relacher la touche après un appui prolongé
-
-     code_touche :
-          116 : ON/OFF
-          512 : 0
-          513 : 1
-          514 : 2
-          515 : 3
-          516 : 4
-          517 : 5
-          518 : 6
-          519 : 7
-          520 : 8
-          521 : 9
-          402 : CH+
-          403 : CH-
-          115 : VOL+
-          114 : VOL-
-          113 : MUTE
-          103 : UP
-          108 : DOWN
-          105 : LEFT
-          116 : RIGHT
-          352 : OK
-          158 : BACK
-          139 : MENU
-          164 : PLAY/PAUSE
-          168 : FBWD
-          159 : FFWD
-          167 : REC
-          393 : VOD
-          
 #### Statut Livebox Player
 
 Les commande ont la forme http://ip_livebox_tv:8080/remoteControl/cmd?operation=10
