@@ -5,15 +5,20 @@ Cette page présente la gestion du Raspberry Pi
 - Flasher la carte SD grâce à l'installateur Raspberry Pi Imager 
 
    - Choisir la version "Raspberry Pi OS Lite 32-bits
+
+![Flash Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-install.png)
+
    - Lancer l'écriture
 
 - Brancher le Raspberry à l'alimentation et en ethernet. 
 
-      Au démarrage, il récupère une adresse IP dynamique. La console Freebox OS permet de récupérer l'adresse IP allouée
+Au démarrage, il récupère une adresse IP dynamique. La console d'Orange permet de récupérer l'adresse IP allouée
 
 - Connexion en SSH
 
-      L'accès SSH est directement accessible. Le login mot de passe par défaut est pi/raspberry.
+L'accès SSH n'est pas directement accessible. Il faut l'activer dans la [configuration initiale](#configuration-intiale), via la console.
+
+Le login mot de passe par défaut est `pi / raspberry`
 
 ## Configuration intiale
 
@@ -21,19 +26,42 @@ Lancer la commande :  `sudo raspi-config`
 ![Configuration Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-config.png)
 
 Sélectionner les catégories suivantes : 
-- 8) Advanced Options
-     - Update tools
 
-- 2) Changement du mot de passe de l'utilisateur pi
+***
 
-       **Modifier le mot de passe de l'utilisateur pi**
+     8 Update
 
-- 4) Internalisation Options
+Lancer la mise à jour de raspi-config
+
+***
+     1 System Options / S1 Wireless Lan
+
+- Configurer la connexion WiFi
+
+***
+     1 System Options / S3 Password
+
+- Changer le mot de passe de l'utilisateur pi
+
+***
+     1 System Options / S4 Hostname
+
+- Changer le nom de host du pi
+
+***
+     3 Interfaces Options / P2 SSH
+
+Activer la connexion SSH
+
+***
+
+     5 Localisation Options
+
+Configurer les informations de localisation 
      - locale :  fr_FR.UTF-8 UTF-8  
      - Timezone : Europe/Paris
 
-- 8) Advanced Options
-     - Hostname : domatique.terrier.com
+***
 
 - Sélectionner <Finish> pour finaliser l'installation
 
@@ -67,7 +95,7 @@ Sous l'utilisateur pi :
 Sous l'utilisateur root : 
 
      uname -a
-     Linux domatique.terrier.com 3.18.11-v7+ #781 SMP PREEMPT Tue Apr 21 18:07:59 BST 2015 armv7l GNU/Linux
+     Linux domatique.com 3.18.11-v7+ #781 SMP PREEMPT Tue Apr 21 18:07:59 BST 2015 armv7l GNU/Linux
 
 Noter le n° du noyau : **3.18.11-v7 #781**
 
