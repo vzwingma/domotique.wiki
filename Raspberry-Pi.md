@@ -71,6 +71,7 @@ Redémarrer le Raspberry pour prendre en compte le nouveau nom de host :
 `sudo shutdown -r now`
 
 - Modifier le mot de passe root : 
+
       - `sudo su -`
       - `passwd `
 
