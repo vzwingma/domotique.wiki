@@ -2,6 +2,11 @@ Cette page présente la gestion du Raspberry Pi
 
 ## Installation
 
+- Flasher la carte SD grâce à l'installateur Raspberry Pi Imager 
+
+   - Choisir la version "Raspberry Pi OS Lite 32-bits
+   - Lancer l'écriture
+
 - Brancher le Raspberry à l'alimentation et en ethernet. 
 
       Au démarrage, il récupère une adresse IP dynamique. La console Freebox OS permet de récupérer l'adresse IP allouée
