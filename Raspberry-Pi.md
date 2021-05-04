@@ -12,11 +12,12 @@ Cette page présente la gestion du Raspberry Pi
 
 - Brancher le Raspberry à l'alimentation et en ethernet. 
 
-      Au démarrage, il récupère une adresse IP dynamique. La console d'Orange permet de récupérer l'adresse IP allouée
+Au démarrage, il récupère une adresse IP dynamique. La console d'Orange permet de récupérer l'adresse IP allouée
 
 - Connexion en SSH
 
-      L'accès SSH est directement accessible. Le login mot de passe par défaut est pi/raspberry.
+L'accès SSH n'est pas directement accessible. Il faut l'activer dans la configuration initiale.
+Le login mot de passe par défaut est `pi/raspberry`
 
 ## Configuration intiale
 
