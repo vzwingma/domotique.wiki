@@ -29,7 +29,6 @@ Lancer la commande :  `sudo raspi-config`
 Sélectionner les catégories suivantes : 
 
 ***
-
      8 Update
 
 Lancer la mise à jour de raspi-config
@@ -58,7 +57,8 @@ Activer la connexion SSH
 
      5 Localisation Options
 
-Configurer les informations de localisation 
+Configurer les informations de localisation  : 
+
      - locale :  fr_FR.UTF-8 UTF-8  
      - Timezone : Europe/Paris
 
@@ -73,6 +73,7 @@ Redémarrer le Raspberry pour prendre en compte le nouveau nom de host :
 - Modifier le mot de passe root : 
       - `sudo su -`
       - `passwd `
+
 **Changer le mot de passe root**
 
 ## Mise à jour des paquets
