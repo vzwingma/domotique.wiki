@@ -90,7 +90,7 @@ Sous l'utilisateur `pi` :
 - Redémarrer
    - `sudo shutdown -r now`
 
-## Installation de docker 
+## Installation de docker et docker-compose
 
 Sous l'utilisateur `pi` : 
 
@@ -102,6 +102,11 @@ Sous l'utilisateur `pi` :
 
 - Ajouter l'utilisateur `pi` dans le groupe `docker`
    - `sudo usermod -aG docker pi`
+
+- Installer Docker Compose : 
+   - `sudo apt-get install libffi-dev libssl-dev`
+   - `sudo apt install python3-pip`
+   - `pip3 install docker-compose`
 
 - Redémarrer le pi
    - `sudo shutdown -r now`
