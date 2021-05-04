@@ -16,7 +16,7 @@ Au démarrage, il récupère une adresse IP dynamique. La console d'Orange perme
 
 - Connexion en SSH
 
-L'accès SSH n'est pas directement accessible. Il faut l'activer dans la configuration initiale.
+L'accès SSH n'est pas directement accessible. Il faut l'activer dans la [configuration initiale](#configuration-intiale}.
 Le login mot de passe par défaut est `pi/raspberry`
 
 ## Configuration intiale
