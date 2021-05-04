@@ -16,8 +16,9 @@ Au démarrage, il récupère une adresse IP dynamique. La console d'Orange perme
 
 - Connexion en SSH
 
-L'accès SSH n'est pas directement accessible. Il faut l'activer dans la [configuration initiale](#configuration-intiale}.
-Le login mot de passe par défaut est `pi/raspberry`
+L'accès SSH n'est pas directement accessible. Il faut l'activer dans la [configuration initiale](#configuration-intiale), via la console.
+
+Le login mot de passe par défaut est `pi / raspberry`
 
 ## Configuration intiale
 
@@ -25,19 +26,42 @@ Lancer la commande :  `sudo raspi-config`
 ![Configuration Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-config.png)
 
 Sélectionner les catégories suivantes : 
-- 8) Advanced Options
-     - Update tools
 
-- 2) Changement du mot de passe de l'utilisateur pi
+***
 
-       **Modifier le mot de passe de l'utilisateur pi**
+     8 Update
 
-- 4) Internalisation Options
+Lancer la mise à jour de raspi-config
+
+***
+     1 System Options / S1 Wireless Lan
+
+- Configurer la connexion WiFi
+
+***
+     1 System Options / S3 Password
+
+- Changer le mot de passe de l'utilisateur pi
+
+***
+     1 System Options / S4 Hostname
+
+- Changer le nom de host du pi
+
+***
+     3 Interfaces Options / P2 SSH
+
+Activer la connexion SSH
+
+***
+
+     5 Localisation Options
+
+Configurer les informations de localisation 
      - locale :  fr_FR.UTF-8 UTF-8  
      - Timezone : Europe/Paris
 
-- 8) Advanced Options
-     - Hostname : domatique.com
+***
 
 - Sélectionner <Finish> pour finaliser l'installation
 
