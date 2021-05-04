@@ -23,6 +23,7 @@ Le login mot de passe par défaut est `pi / raspberry`
 ## Configuration intiale
 
 Lancer la commande :  `sudo raspi-config`
+
 ![Configuration Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-config.png)
 
 Sélectionner les catégories suivantes : 
