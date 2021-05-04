@@ -5,6 +5,9 @@ Cette page présente la gestion du Raspberry Pi
 - Flasher la carte SD grâce à l'installateur Raspberry Pi Imager 
 
    - Choisir la version "Raspberry Pi OS Lite 32-bits
+
+![Flash Raspberry](https://raw.githubusercontent.com/wiki/vzwingma/domotique/images/raspberry-install.png)
+
    - Lancer l'écriture
 
 - Brancher le Raspberry à l'alimentation et en ethernet. 
@@ -33,7 +36,7 @@ Sélectionner les catégories suivantes :
      - Timezone : Europe/Paris
 
 - 8) Advanced Options
-     - Hostname : domatique.terrier.com
+     - Hostname : domatique.com
 
 - Sélectionner <Finish> pour finaliser l'installation
 
@@ -67,7 +70,7 @@ Sous l'utilisateur pi :
 Sous l'utilisateur root : 
 
      uname -a
-     Linux domatique.terrier.com 3.18.11-v7+ #781 SMP PREEMPT Tue Apr 21 18:07:59 BST 2015 armv7l GNU/Linux
+     Linux domatique.com 3.18.11-v7+ #781 SMP PREEMPT Tue Apr 21 18:07:59 BST 2015 armv7l GNU/Linux
 
 Noter le n° du noyau : **3.18.11-v7 #781**
 
