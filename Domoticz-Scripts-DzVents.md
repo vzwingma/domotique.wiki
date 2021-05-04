@@ -2,17 +2,13 @@ Cette page présente les scripts DzVents définis pour Domoticz :
 
 * [Présence des smartphones](Domoticz-Scripts-DzVents#pr%C3%A9sence-de-smartphones-via-orange)
 * [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#tydom-thermostat)
-* [Commande Tydom Volets](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
-* [Activation Scènes](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
-* [TODO : Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
-* [TODO : Détection de la présence d'individus](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#lecture-du-capteur-de-pr%C3%A9sence-pir)
+* [Commande Tydom Volets](Domoticz-Scripts-DzVents#tydom-volets)
+* [Activation Scènes](Domoticz-Scripts-DzVents#scenes)
 
 
 La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser les traitements et le parsing JSON
 
 Les actions liés aux actions d'un interrupteur sont écrites en bash notamment les commandes radio.
-
-
 
 
 # DzVents
@@ -78,6 +74,14 @@ Il utilise la UserVariables suivante pour faire le lien avec la passerelle :
 
      `VAR_TYDOM_BRIDGE` : IP du bridge Tydom
 
+et appelle l'API `PUT` : `/device/{{deviceId}}/endpoints/{{endpointId}}`
+avec le body 
+
+        {
+            "name": "setpoint",
+            "value": {{température}}
+        }
+
 ### Mise à jour du statut
 
 Cette commande est associée au device `MaJ Tydom Temperature` et à une tâche périodique toutes les heures, pour synchroniser la valeur du thermostat, par rapport à des commandes réalisées directement sur la box Tydom
@@ -90,128 +94,42 @@ Il utilise la UserVariables suivante pour faire le lien avec la passerelle :
 
 ***
 
-## Commande Interrupteurs Chacon DI/O
+## Tydom Volets
 
-Cette commande permet d'allumer ou éteindre les interrupteurs Chacon. Ce script est utilisé sur les actions `on` et `off` des interrupteurs déclarés dans Domoticz
+### Commande 
 
-La commande est exécutée par le script LUA [script_device_radio_chacon](domotique/domoticz/scripts/lua/script_device_radio_chacon.lua)
+Cette commande est associée aux devices `Volets` et appelle le bridge Tydom pour commander la position des volets de l'appartement.
 
-Le script est paramétré sur les interrupteurs `Salon`,`Lampes Chambre` avec les paramètres suivants :  
+La commande est réalisée dans un [script DzVents](https://github.com/vzwingma/domotique/blob/domoticz/domoticz/scripts/dzVents/Tydom_volets_setPosition.lua) 
 
-Le script appelle l'API de commande du docker radio. Celle ci lance le script `radioEmission` (cf. [ici](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi-GPIO#radioemission) pour piloter l'émetteur radio du Raspberry Pi)
+Il utilise la UserVariables suivante pour faire le lien avec la passerelle : 
 
-***
+     `VAR_TYDOM_BRIDGE` : IP du bridge Tydom
 
-## Alarme
+et appelle l'API `PUT` : `/device/{{deviceId}}/endpoints/{{endpointId}}`
+avec le body 
 
-Ce script est attaché à l'interrupteur `Alarme` mis à jour avec le script [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-livebox).
-
-Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_device_alarme.lua) est de type script_device et donc déclenché à chaque changement de statut d'un interrupteur. Les actions sont exécutées lorsque l'interrupteur `Alarme` change d'état.
-
-Il récupère les UserVariables suivantes : 
-
-     free_sms_user : Utilisateur FreeMobile
-     free_sms_pass : Mot de passe FreeMobile
-
-Si l'alarme est activée : 
-- Un SMS est envoyé sur le portable de l'utilisateur paramétré
-- Les interrupteurs `Lampe 1` et `Lampe 2` sont désactivés
-- Le scénario `Arrêter télévision` est activé
-
-Si l'alarme est désactivée : 
-- Un SMS est envoyé sur le portable de l'utilisateur paramétré
-- S'il est moins de 22h30
-    - Le scénario `Démarrer télévision` est activé
-- Sinon : 
-    - Le scénario `Bonne nuit` est activé
+        {
+            "name": "position",
+            "value": {{pourcentage d'ouverture}}
+        }
 
 ***
 
-## Réveil matin
+## Scènes
 
-Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_reveil_matin.lua) est de type script_time et donc déclenché toutes les minutes.
+### Commande 
 
-Il récupère les UserVariables suivantes : 
+Ces commandes sont associées aux scènes Domoticz et implémentent les logiques de scénarios associées, en déclenchant des devices. Les actions sur les devices déclenchent les scripts Tydom décrits ci dessus
 
-     reveil_heure : Heure de réveil
+Pour chaque scène, la commande est réalisée dans un script DzVents [Scene_0_nom_scene.lua](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/dzVents) 
 
-- Si l'heure paramétrée est l'heure courante le script appelle la fonction [lancementReveil()](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_reveil_matin.lua#L49)
+Le script applique des modifications aux devices Domoticz :  
 
-Cette fonction vérifie que l'on est en semaine (jour courant différent de Samedi et Dimanche), que ce n'est pas un jour férié (jour courant différent de la liste des jours fériés) et que l'alarme n'est pas activée.
-- Si c'est le cas : 
-     - Le scénario `Bon matin` est activé
-- Sinon : 
-    - Un log indique l'annulation du script
+     domoticz.devices(domoticz.helpers.DEVICE_TYDOM_xxxx).action()
 
+ou aux groupes Domoticz : 
 
-#### Recherche des jours fériés
-
-Une fois par an, le script recherche la liste des jours fériés de l'année. Pour cela, il appelle l'API [holiday de tuxx.co](https://api.tuxx.co.uk/2.0/holidays/holidays.php) et stocke le résultat dans un fichier.
-
-Le résultat est un fichier JSON de la forme suivante : 
-
-     [
-         {
-             "holiday": "Jour de l'an",
-             "date_start": "2017-01-01",
-             "date_end": "2017-01-01",
-             "type": "holiday",
-             "region": "France"
-         }
-     [...]
-     ]
-
-Il est ensuite utilisé pour vérifier que le jour courant n'est pas dans cette liste.
-
-Pour ne déclencher la mise à jour et ne pas spammer l'API, le script vérifie la date de dernière mise à jour du fichier qui stocke les données résultant de l'API. Si l'année est l'année courante, il est inutile d'appeler l'API; sinon, l'API est appelée et le fichier est mis à jour, modifiant la date de dernière mise à jour.
+     domoticz.groups(domoticz.helpers.GROUPE_xxxx).action()
 
 ***
-
-## Remise à zéro des statuts
-
-Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_raz_status.lua) est de type script_time et donc déclenché toutes les minutes.
-
-Comme les interrupteurs n'ont pas de retour d'état, il est impossible (pour le moment) de connaitre exactement l'état des interrupteurs. Par exemple, les actions via la télécommande changent l'état sans que Domoticz en soit informé.
-
-Ce script permet de mettre à jour les interrupteurs dans l'état où ils sont logiquement dans le cas d'actions lors de scénarios : 
-- La nuit, si l'alarme est à `On` (personne à la maison), désactivation de l'interrupteur `Cuisine`
-
-- Les forcages d'état unitaires sont déclenchés directement par DomoticZ en planification sur les interrupteurs
-
-***
-
-## Lecture de température et d'humidité
-
-Ce script [LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_dht11.lua) est de type script_time et donc déclenché toutes les minutes.
-
-Ce script appelle le module temperature via l'[API](https://github.com/vzwingma/domotique/wiki/_Module-Temp%C3%A9rature) `receptionDHT11`
-
-Celui ci indique en réponse les valeurs de température et d'humidité sous la forme JSON suivante : 
-
-     {
-        "temperature":"32.0",
-        "humidite":"23.0",
-         "log":"Humidite = 32.0 %, Température = 23.0 *C "
-     }
-
-     
-Le script vérifie la validité des valeurs remontées car il y a beaucoup d'erreurs (humidité > 100% ou une température > 40°C), ou encore avec une variation beaucoup trop importante par rapport à la valeur précédente (+ 30%).
-Dans ce dernier cas, la nouvelle valeur est plafonnée à 30% de l'ancienne valeur pour lisser le changement de valeur.
-
-Une fois le calcul réalisé, la valeur est publiée sur Domoticz en mettant à jour le capteur Température+Humidité dont l'id est donné par la variable Domoticz `interrupteur_id_dht11`
-
-La valeur de l'interrupteur est définie de la manière suivante : 
-
-     id_dht11|0|valeur_temperature;valeur_humidité;1
-
-***
-
-## Lecture du capteur de présence PIR
-
-Ce script [Shell](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_dht11.lua) est un script démon qui est en constante utilisation.
-
-Ce script appelle le programme [GPIO](https://github.com/vzwingma/domotique/blob/master/receptionDHT11/reception.c) de la librairie [WiringPi}(https://github.com/vzwingma/domotique/tree/master/wiringPi)
-
-Celui ci indique en réponse la présence ou l’absence d'une personne avec O ou 1.
-
-Ce script doit être très réactif et ne peut pas attendre l'intervalle d'exécution de Domoticz à 1 minute. Ainsi, ce script lit sans arrêt la valeur du capteur de présence et dès que la valeur change, il appelle le service REST de Domoticz pour publier le changement de valeur.
