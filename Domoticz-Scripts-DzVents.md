@@ -1,12 +1,10 @@
 Cette page présente les scripts DzVents définis pour Domoticz : 
 
-* [Présence des smartphones](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#pr%C3%A9sence-de-smartphones-via-orange)
-* [Commandes de la télévision](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-orange-livebox-player)
-* [Commandes des composants Chacon DI.O](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#commande-interrupteurs-chacon-dio)
-* [Alarme](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
-* [Réveil-matin](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#r%C3%A9veil-matin)
-* [Remise à zéro des statuts](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
-* [Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
+* [Présence des smartphones](Domoticz-Scripts-DzVents#pr%C3%A9sence-de-smartphones-via-orange)
+* [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#commande-orange-livebox-player)
+* [Commande Tydom Volets](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
+* [Activation Scènes](Domoticz-Scripts-DzVents#commande-interrupteurs-chacon-dio)
+* [TODO : Lecture de température et d'humidité](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#remise-%C3%A0-z%C3%A9ro-des-statuts)
 * [TODO : Détection de la présence d'individus](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-&-LUA#lecture-du-capteur-de-pr%C3%A9sence-pir)
 
 
