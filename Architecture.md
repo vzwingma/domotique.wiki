@@ -5,7 +5,9 @@ L'application est basée sur
     - Les composants applicatifs sont déployées sous forme d'[images docker](https://hub.docker.com/u/vzwingmadomatic/), par [docker-compose](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml)
 - une box DeltaDore [Tydom](https://www.deltadore.fr/domotique/pilotage-maison-connectee/box-domotique/tydom-1-0-ref-6700103)
 
-# Architecture logicielle
+# Architecture technique et logicielle
+
+![Architecture ](https://github.com/vzwingma/domotique/wiki/images/Architecture.png)
 
 ## Système central 
 
