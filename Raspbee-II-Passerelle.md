@@ -1,0 +1,12 @@
+# Passerelle Raspbee II
+
+
+## Installation physique 
+
+La passerelle doit est installée sur le Raspberry conformément à la procédure décrite [ici](https://phoscon.de/en/raspbee2/install#connection) : 
+
+![Raspbee2 on Pi](https://phoscon.de/raspbee2/img/raspbee2-on-pinheader.png)
+
+## Configuration sur le Raspberry 3
+
+Pour que la passerelle fonctionne correctement, il est nécessaire d'inverser l'affectation du bluetooth sur le port série , suivant la procédure décrite [ici](Raspberry-Pi#configurer-le-port-série)
