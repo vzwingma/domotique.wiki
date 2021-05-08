@@ -13,6 +13,8 @@ Lorsque l'image est instanciée par Docker Compose, l'application Phoscon deCONZ
 
 La page firmware devrait présenter les informations sur le firmware de la passerelle
 
+![deCONZ on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee-II-deCONZ-firmware.png)
+
 ## Mise à jour du firmware
 
 ### Logs
