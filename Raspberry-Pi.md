@@ -85,6 +85,28 @@ Redémarrer le Raspberry pour prendre en compte le nouveau nom de host :
 
 **Changer le mot de passe root**
 
+## Configurer le port série 
+
+Pour permettre une communication correcte avec le [Raspbee II]() pour un Raspberry 3, il est nécessaire d'utiliser le bon port UART1 pour celui ci.
+(merci à François MOCQ pour son explication sur les ports séries : [ici](https://www.framboise314.fr/le-port-serie-du-raspberry-pi-3-pas-simple/)
+La solution la plus simple est donc de désactiver le bluetooth et associer le `/dev/`
+
+Editer la fin du fichier avec les lignes suivantes `/boot/config.txt`
+
+```
+     [all]
+     # dtoverlay=vc4-fkms-v3d
+     dtoverlay=pi3-disable-bt
+     enable_uart=1
+```
+
+Au reboot, la ligne de commande `ls -l /dev | grep serial` 
+doit donner la réponse suivante : 
+
+```
+     lrwxrwxrwx 1 root root           7 mai    8 21:06 serial0 -> ttyAMA0
+     lrwxrwxrwx 1 root root           5 mai    8 21:06 serial1 -> ttyS0
+```
 ## Mise à jour des paquets
 
 Sous l'utilisateur `pi` : 
