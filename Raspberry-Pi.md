@@ -87,7 +87,7 @@ Redémarrer le Raspberry pour prendre en compte le nouveau nom de host :
 
 ## Configurer le port série 
 
-Pour permettre une communication correcte avec le [Raspbee II]() pour un Raspberry 3, il est nécessaire d'utiliser le bon port UART1 pour celui ci.
+Pour permettre une communication correcte avec le [Raspbee II](Raspbee-II) pour un Raspberry 3, il est nécessaire d'utiliser le bon port UART1 pour celui ci.
 (merci à François MOCQ pour son explication sur les ports séries : [ici](https://www.framboise314.fr/le-port-serie-du-raspberry-pi-3-pas-simple/)
 La solution la plus simple est donc de désactiver le bluetooth et associer le `/dev/`
 

@@ -1,11 +1,16 @@
 Cette page présente les fonctions globales et variables globales LUA définies pour les autres scripts. Ces fonctions sont décrites dans le fichier [global_data.lua](https://github.com/vzwingma/master/blob/domoticz/domoticz/scripts/dzVents/global_data.lua)
 
-* [Log](Domoticz-Global-LUA#log)
+* [Fonctions](Domoticz-Global-LUA#Fonctions)
 * [Variables](Domoticz-Global-LUA#Variables)
 
-### Log
+### Fonctions
 
-La fonction log permet de préfixer les messages avec le nom du module : 
+Ce groupe décrit les fonctions globales utilisées par les autres scripts : 
+- `getModeDomicile` : Indique le mode du domicile
+- `getNodeFromJSonTreeByName` : Parcours un arbre JSON pour y retrouver un noeud
+- `callTydomBridgeGET` : Appel HTTP/GET vers le bridge Tydom
+- `callTydomBridgePUT` : Appel HTTP/PUT vers le bridge Tydom 
+- `callLiveboxPOST` : Appels HTTP/POST vers la Livebox
 
 ### Variables
 
