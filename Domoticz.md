@@ -10,7 +10,7 @@ L'image docker de DomoticZ dépoyable sur arm est disponible sur [DockerHub](htt
 
 Le fichier docker-compose pour créer le conteneur est [docker-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
 
-Le script de démarrage est [start-domotique.sh](https://github.com/vzwingma/domotique/blob/master/_docker/start-domotique.sh)
+Le script de démarrage est [re_start-domotique.sh](https://github.com/vzwingma/domotique/blob/master/_docker/re_start-domotique.sh)
 
 
 
@@ -28,6 +28,8 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 - Copier les [scripts LUA](https://github.com/vzwingma/master/tree/domoticz/domoticz/scripts/dzVents) dans `~/appli/domoticz/scripts/dzVents`
 
-- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables définies dans les pages de description des scripts 
+- Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables définies ci dessous : 
+
+
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
