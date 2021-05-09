@@ -30,6 +30,6 @@ La page de description des scripts est [ici](https://github.com/vzwingma/domotiq
 
 - Dans Domoticz, ouvrir la page "User Variables", et ajouter les variables définies ci dessous : 
 
-
+![](https://github.com/vzwingma/domotique/wiki/images/domoticz_vars.png)
 
 Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
