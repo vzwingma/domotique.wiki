@@ -4,7 +4,7 @@ Cette page présente les scripts DzVents définis pour Domoticz :
 * [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#tydom-thermostat)
 * [Commande Tydom Volets](Domoticz-Scripts-DzVents#tydom-volets)
 * [Activation Scènes](Domoticz-Scripts-DzVents#sc%C3%A8nes)
-
+* [Activation Groupes](Domoticz-Scripts-DzVents#groupes)
 
 La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser les traitements et le parsing JSON
 
@@ -129,6 +129,20 @@ Le script applique des modifications aux devices Domoticz :
      domoticz.devices(domoticz.helpers.DEVICE_TYDOM_xxxx).action()
 
 ou aux groupes Domoticz : 
+
+     domoticz.groups(domoticz.helpers.GROUPE_xxxx).action()
+
+***
+
+## Groupes
+
+### Commande 
+
+Ces commandes sont associées aux groupes Domoticz et implémentent les logiques sur les devices associés. Les actions sur les devices déclenchent les scripts Tydom décrits ci dessus
+
+Pour chaque groupe, la commande est réalisée dans un script DzVents [Groupes_nom_groupe.lua](https://github.com/vzwingma/domotique/tree/master/domoticz/scripts/dzVents) 
+
+Le script applique des modifications aux groupes Domoticz : 
 
      domoticz.groups(domoticz.helpers.GROUPE_xxxx).action()
 
