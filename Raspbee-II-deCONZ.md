@@ -15,7 +15,7 @@ La page firmware devrait présenter les informations sur le firmware de la passe
 
 ![deCONZ on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee-II-deCONZ-firmware.png)
 
-## <s>Mise à jour du firmware</s>
+## Mise à jour du firmware
 
 ### Logs
 
@@ -101,5 +101,5 @@ GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
 Reboot device /dev/ttyAMA0 (RaspBee)
 deCONZ firmware version 26610700
 Bootloader version 0x00030003, app crc: 0x769F0F78
-flashing 164241 bytes: |===============
+flashing 164241 bytes: |=================|
 ```
