@@ -10,4 +10,4 @@ Pour que la passerelle fonctionne correctement, il est nécessaire d'inverser l'
 
 ## Mise à jour du firmware
 
-Le firmware peut (et doit ?) être mis à jour pour bien fonctionner. Cela est réalisé par l'intermédiaire du module (deCONZ)[Raspbee-II-deCONZ], déployé dans une image docker. La procédure est [ici](Raspbee-II-deCONZ#mise-%C3%A0-jour-du-firmware)
+Le firmware peut et doit ? être mis à jour pour bien fonctionner. Cela est réalisé par l'intermédiaire du module (deCONZ)[Raspbee-II-deCONZ], déployé dans une image docker. La procédure est [ici](Raspbee-II-deCONZ#mise-%C3%A0-jour-du-firmware)
