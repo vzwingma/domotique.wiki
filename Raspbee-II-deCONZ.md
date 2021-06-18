@@ -48,7 +48,7 @@ Pour cela, exécuter les commandes suivantes :
 
              marthoc/deconz Firmware Flashing Script
 
-                       Version: 0.7
+                       Version: 0.8
 
 -------------------------------------------------------------------
 
