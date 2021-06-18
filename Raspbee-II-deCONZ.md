@@ -103,3 +103,7 @@ deCONZ firmware version 26610700
 Bootloader version 0x00030003, app crc: 0x769F0F78
 flashing 164241 bytes: |=================|
 ```
+
+Il ne reste plus qu'à redémarrer le conteneur 
+
+- docker start docker_deconz_1
