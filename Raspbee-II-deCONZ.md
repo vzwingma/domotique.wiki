@@ -15,7 +15,7 @@ La page firmware devrait présenter les informations sur le firmware de la passe
 
 ![deCONZ on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee-II-deCONZ-firmware.png)
 
-## <s>Mise à jour du firmware</s>
+## Mise à jour du firmware
 
 ### Logs
 
@@ -34,19 +34,21 @@ En lisant les logs, il est possible de lire les lignes suivantes :
 
 Dans ce cas, il peut être utile de mettre à jour le firmware de la carte Raspbee II
 
-### <s>Mise à jour</s> : Ne fonctionne pas (encore)
+### Mise à jour du firmware
 
-<s>Pour cela, exécuter les commandes suivantes : </s>
+La procédure est issue de la procédure décrite sur [marthoc](https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware)
+
+Pour cela, exécuter les commandes suivantes :
 
 - `docker stop docker_deconz_1`
-- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/serial/by-id/usb-dresden_elektronik_ingenieurtechnik_GmbH_ConBee_II_DExxxxxxx-if00:/dev/ttyAMA0  -v /lib/modules:/lib/modules -v /sys:/sys marthoc/deconz`
+- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0  -v /lib/modules:/lib/modules -v /sys:/sys marthoc/deconz`
 
 ```
 -------------------------------------------------------------------
 
              marthoc/deconz Firmware Flashing Script
 
-                       Version: 0.7
+                       Version: 0.8
 
 -------------------------------------------------------------------
 
@@ -61,9 +63,7 @@ Path             | Vendor | Product | Serial     | Type
 Enter the full device path, or press Enter now to exit.
 ```
 
-<s>
 - Entrer le chemin `/dev/ttyAMA0`
-</s>
 
 ```
 Firmware available for flashing:
@@ -79,9 +79,7 @@ from http://deconz.dresden-elektronik.de/deconz-firmware/
 or press Enter now to exit.
 ```
 
-<s>
 - Recopier le nom du firmware : `deCONZ_RaspBeeII_0x00000000.bin.GCF`
-</s>
 
 ```
 -------------------------------------------------------------------
@@ -93,6 +91,19 @@ Timeout .....: 60
 Are the above values correct?
 ```
 
-<s>
 - Valider avec `Y`
-</s>
+- Vous verrez ensuite le firmware flashé sur la carte 
+
+```
+Flashing...
+
+GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
+Reboot device /dev/ttyAMA0 (RaspBee)
+deCONZ firmware version 26610700
+Bootloader version 0x00030003, app crc: 0x769F0F78
+flashing 164241 bytes: |=================|
+```
+
+Il ne reste plus qu'à redémarrer le conteneur 
+
+- docker start docker_deconz_1

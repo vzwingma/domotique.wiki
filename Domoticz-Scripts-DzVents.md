@@ -5,11 +5,11 @@ Cette page présente les scripts DzVents définis pour Domoticz :
 * [Commande Tydom Volets](Domoticz-Scripts-DzVents#tydom-volets)
 * [Activation Scènes](Domoticz-Scripts-DzVents#sc%C3%A8nes)
 * [Activation Groupes](Domoticz-Scripts-DzVents#groupes)
+* [Supervision Pluie](Domoticz-Scripts-DzVents#pluie)
+* [Supervision IoT](Domoticz-Scripts-DzVents#IoT)
+* [Porte d'entrée](Domoticz-Scripts-DzVents#Porte)
 
-La plupart des scripts sont en LUA pour accéder aux variables de Domoticz (sans passer par l'API HTTP) et réaliser les traitements et le parsing JSON
-
-Les actions liés aux actions d'un interrupteur sont écrites en bash notamment les commandes radio.
-
+La plupart des scripts sont en LUA / DzVents
 
 # DzVents
 
@@ -18,47 +18,36 @@ La documentation se trouve [ici](https://www.domoticz.com/wiki/DzVents:_next_gen
 # Scripts 
 
 ## Présence de smartphones (Via Orange)
-Ce script vérifie l'état des smartphones et mets à jour l'interrupteur `Alarme` dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs.
+Ce script vérifie l'état des smartphones et mets à jour le device `Equipement personnel` dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs, ou rallumer la lumière en revenant le soir.
 
 Le script est plus précis que le ping de smartphone, il utilise l'API exposé par la Livebox Orange qui maintiens la liste des périphériques connectés.
 L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2 problèmes : 
 - Les smartphones étaient en DHCP, ils pouvaient donc changer d'adresses IP à tout moment. Cela aurait pu être corrigé en affectant des IP statiques.
 - L'iPhone désactive le Wifi et ne répond plus au ping lorsque l'écran est éteint.
 
-Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état de l'interrupteur `Alarme` dans Domoticz, si celui ci a changé.
+Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état dans Domoticz, si celui ci a changé.
 
 La commande est gérée par le script : 
-- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/lua/script_time_network_status.lua) 
+- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Livebox_LAN_statuts.lua) 
 
 ### Script LUA
 Le script LUA est déclenché périodiquement. 
 
 Il récupère la UserVariables suivante : 
 
-     at_home_mac_adresses : la liste des adresses MAC des périphériques à superviser. Les adresses sont visibles dans la liste des périphériques dans l'admin de la livebox. Le séparateur est ";"
-     at_home_invite : le flag "mode invité". Si celui ci est à `true`, l'alarme n'est pas activée, même si aucun smartphone n'est détecté
+     livebox_devices : la liste des équipements à superviser. Le séparateur est ","
 
 Le script est découpé en plusieurs étapes : 
 - lance les commandes http de l'API de la Livebox via la commande `curl` et 
+    - S'[authentifie](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Livebox_getStatuts.lua) sur la Livebox 
     - Liste les périphériques réseau connectés à la Livebox
-
-- S'il n'y a aucun smartphone actif ET que la dernière activité est ancienne de plus de 15 minutes ET que `at_home_invite ` est à `false` : 
-    - le script met à jour un compteur dans un fichier temporaire
-    - Si le compteur est supérieur à 5
-        - lance les commandes http de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `On`.
-- Sinon, le script supprime le compteur dans ce fichier temporaire
-     - lance les commandes HTTP de l'API de Domoticz via la commande `curl` et met à jour l'état de l'interrupteur `alarme` à `Off`.
+    - Met à jour le statut des équipements domotiques : le Raspberry et la box tydom
+    - Met à jour le statut des équipements Livebox: la livebox et la box TV
+    - Met à jour le nombre des mobiles connectés
 
 #### Liste des périphériques connectés à la Livebox
-- La liste des périphériques est reçue du service [/sysbus/Devices:get](/sysbus/Devices:get).
-L'API recueille l'état du périphérique (`active` ) pour chacun des périphériques listés. Cependant, le périphérique peut être encore considéré comme actif même lorsqu'il n'est plus connecté au WiFI.
-L'état est complété d'une comparaison entre l'attribut LastChanged du périphérique (en UTC) et la date courante.
-
-
-#### Mise à jour de l'interrupteur Alarme dans Domoticz
-Une fois l'état courant des smartphone, il reste à le comparer à l'état d'`Alarme` dans Domoticz; s'ils sont différents, le script met à jour l'interrupeur d'`Alarme`
-
-Remarque : La mise à jour de l'interrupteur déclenche le traitement [suivant](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-%26-LUA#alarme)
+- La liste des périphériques est reçue du service [Devices.Device.HGW](Devices.Device.HGW).
+L'API recueille l'état du périphérique (`active` ) pour chacun des périphériques listés
 
 ***
 
@@ -145,5 +134,23 @@ Pour chaque groupe, la commande est réalisée dans un script DzVents [Groupes_n
 Le script applique des modifications aux groupes Domoticz : 
 
      domoticz.groups(domoticz.helpers.GROUPE_xxxx).action()
+
+***
+
+## Pluie
+
+TODO
+
+***
+
+## IoT
+
+TODO
+
+***
+
+## Porte
+
+TODO
 
 ***
