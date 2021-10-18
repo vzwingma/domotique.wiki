@@ -359,7 +359,7 @@ Tydom</y:NodeLabel>
         <y:ShapeNode>
           <y:Geometry height="144.39889320375573" width="784.0025806451613" x="528.8941599209347" y="1442.5866227328597"/>
           <y:Fill hasColor="false" transparent="false"/>
-          <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <y:BorderStyle color="#0D1117" raised="false" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="390.00129032258064" y="70.19944660187775">
             <y:LabelModel>
               <y:SmartNodeLabelModel distance="4.0"/>
