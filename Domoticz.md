@@ -39,7 +39,7 @@ Regarder les logs dans Domoticz pour vérifier qu'ils sont bien exécutés.
 Certaines intégrations sont réalisées à partir de scripts python, pré-intégrés dans l'image docker de domoticz.
 C'est le cas pour l'intégration vers : 
 - Linky (par le script Python [ici](https://github.com/vzwingma/DomoticzLinky))
-- l'application [deCONZ](../Raspbee-II-deCONZ) (par le script Python [ici](https://github.com/vzwingma/Domoticz-deCONZ))
+- l'application [deCONZ](Raspbee-II-deCONZ) (par le script Python [ici](https://github.com/vzwingma/Domoticz-deCONZ))
 
 #### Installation des scripts
 
