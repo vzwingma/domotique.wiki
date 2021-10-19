@@ -106,4 +106,4 @@ flashing 164241 bytes: |=================|
 
 Il ne reste plus qu'à redémarrer le conteneur 
 
-- docker start docker_deconz_1
+- `docker start docker_deconz_1`
