@@ -6,7 +6,7 @@ Cette installation domotique composée de plusieurs modules :
 
 ## Composants physiques 
 1. La box Tydom qui pilote le thermostat de la chaudière centrale et les volets
-2. La gateway [Raspbee II](wiki/RaspbeeII-Passerelle) qui pilote les ampoules et les robinets de radiateur
+2. La gateway [Raspbee II](wiki/Raspbee-II) qui pilote les ampoules et les robinets de radiateur
 3. Le Raspberry 3 qui porte le système central 
 
 ## Système central
