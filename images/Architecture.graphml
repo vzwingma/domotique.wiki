@@ -116,9 +116,9 @@
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="133.20000000000005" width="215.0078740157481" x="803.2949218749998" y="1053.4207031250025"/>
-                  <y:Fill color="#1B81A548" transparent="false"/>
+                  <y:Fill color="#86B0BF" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="28.521484375" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="95.201171875" x="59.903351070374015" xml:space="preserve" y="10.0">Domoticz</y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="28.521484375" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="95.201171875" x="59.903351070374015" xml:space="preserve" y="10.0">Domoticz</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -138,9 +138,9 @@
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="107.80955769164987" width="174.02330178573402" x="1120.817018221385" y="1078.8111454333527"/>
-                  <y:Fill color="#1B81A548" transparent="false"/>
+                  <y:Fill color="#86B0BF" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="112.203125" x="30.91008839286701" xml:space="preserve" y="10.0">Tydom-bridge</y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="112.203125" x="30.91008839286701" xml:space="preserve" y="10.0">Tydom-bridge</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -182,9 +182,9 @@
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="107.80955769164987" width="174.02330178573402" x="543.9426671815127" y="1078.8111454333525"/>
-                  <y:Fill color="#1B81A548" transparent="false"/>
+                  <y:Fill color="#86B0BF" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="76.21875" x="48.90227589286701" xml:space="preserve" y="10.0">deCONZ </y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="76.21875" x="48.90227589286701" xml:space="preserve" y="10.0">deCONZ </y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -373,7 +373,6 @@ Tydom</y:NodeLabel>
       </data>
     </node>
     <node id="n15">
-      <data key="d5"/>
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="31.474270048826995" width="51.39248891736511" x="1240.5480573956677" y="1151.7246280831885"/>
