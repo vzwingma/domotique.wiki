@@ -2,7 +2,7 @@
 
 La passerelle doit est installée sur le Raspberry conformément à la procédure décrite [ici](https://phoscon.de/en/raspbee2/install#connection) : 
 
-![Raspbee2 on Pi](https://phoscon.de/raspbee2/img/raspbee2-on-pinheader.png)
+![Raspbee2 on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee2-on-pinheader.png)
 
 ## Configuration sur le Raspberry 3
 
