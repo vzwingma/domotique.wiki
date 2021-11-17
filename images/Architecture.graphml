@@ -17,33 +17,30 @@
     <node id="n0">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="165.509916736062" width="810.8976528256064" x="513.9426671815127" y="1430.7659217811984"/>
+          <y:Geometry height="144.39889320375573" width="784.0025806451613" x="1486.4158990513713" y="1320.5492506525318"/>
           <y:Fill hasColor="false" transparent="false"/>
-          <y:BorderStyle color="#384D54" raised="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="403.4488264128032" y="10.0"/>
-          <y:Shape type="roundrectangle"/>
+          <y:BorderStyle hasColor="false" raised="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="390.00129032258064" y="70.19944660187775">
+            <y:LabelModel>
+              <y:SmartNodeLabelModel distance="4.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </y:ModelParameter>
+          </y:NodeLabel>
+          <y:Shape type="rectangle"/>
         </y:ShapeNode>
       </data>
     </node>
     <node id="n1">
       <data key="d6">
-        <y:SVGNode>
-          <y:Geometry height="70.41481826143215" width="104.29800109863288" x="858.6498583335574" y="779.4175795778281"/>
-          <y:Fill color="#CCCCFF" transparent="false"/>
-          <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="50.1490005493165" y="74.41481826143217">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.0" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:SVGNodeProperties usingVisualBounds="true"/>
-          <y:SVGModel svgBoundsPolicy="0">
-            <y:SVGContent refid="1"/>
-          </y:SVGModel>
-        </y:SVGNode>
+        <y:ShapeNode>
+          <y:Geometry height="156.2195941554171" width="810.8976528256064" x="1471.4644063119492" y="1315.3103168817959"/>
+          <y:Fill hasColor="false" transparent="false"/>
+          <y:BorderStyle color="#384D54" raised="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="403.4488264128031" y="10.0"/>
+          <y:Shape type="roundrectangle"/>
+        </y:ShapeNode>
       </data>
     </node>
     <node id="n2" yfiles.foldertype="group">
@@ -51,13 +48,13 @@
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
             <y:GenericGroupNode configuration="DemoGroup">
-              <y:Geometry height="395.65430850499615" width="810.8976528256064" x="513.9426671815127" y="929.8579158101797"/>
+              <y:Geometry height="265.5820876349567" width="815.940170046709" x="1466.4218890908471" y="958.1779383200414"/>
               <y:Fill color="#2BA02D" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
-              <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Century Gothic" fontSize="15" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="22.39111328125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="tr" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="93.09912109375" x="717.7985317318564" xml:space="preserve" y="0.0">Raspberry Pi</y:NodeLabel>
+              <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Century Gothic" fontSize="15" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="22.39111328125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="tr" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="156.05078125" x="659.889388796709" xml:space="preserve" y="0.0">Raspberry Pi               </y:NodeLabel>
               <y:State autoResize="true" closed="false" closedHeight="50.0" closedWidth="50.0"/>
               <y:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
-              <y:BorderInsets bottom="101" bottomF="100.89152119017331" left="0" leftF="0.0" right="0" rightF="0.0" top="45" topF="44.66511259467052"/>
+              <y:BorderInsets bottom="12" bottomF="12.474526196054285" left="0" leftF="0.0" right="0" rightF="0.0" top="16" topF="16.009886718750067"/>
             </y:GenericGroupNode>
             <y:GenericGroupNode configuration="DemoGroup">
               <y:Geometry height="50.0" width="50.0" x="-25.0" y="-25.0"/>
@@ -78,13 +75,13 @@
             <y:ProxyAutoBoundsNode>
               <y:Realizers active="0">
                 <y:GroupNode>
-                  <y:Geometry height="197.70656143890233" width="780.8976528256064" x="528.9426671815127" y="1011.9141416861003"/>
+                  <y:Geometry height="184.70656143890233" width="780.8976528256069" x="1486.4644063119492" y="1011.5789383200415"/>
                   <y:Fill hasColor="false" transparent="false"/>
-                  <y:BorderStyle color="#FFFFFF" type="dashed" width="1.0"/>
-                  <y:NodeLabel alignment="left" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Century Gothic" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.39111328125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="780.8976528256064" x="0.0" xml:space="preserve" y="0.0">docker-compose</y:NodeLabel>
+                  <y:BorderStyle color="#C0C0C0" type="dashed" width="1.0"/>
+                  <y:NodeLabel alignment="left" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Century Gothic" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.39111328125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="780.8976528256069" x="0.0" xml:space="preserve" y="0.0">                   docker-compose</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                   <y:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
-                  <y:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+                  <y:Insets bottom="2" bottomF="2.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
                   <y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="4" topF="4.115448157652281"/>
                 </y:GroupNode>
                 <y:GroupNode>
@@ -104,21 +101,21 @@
             <node id="n2::n0::n0">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="41.33437500000002" width="41.33437500000002" x="808.8542968750003" y="1056.3800055443571"/>
+                  <y:Geometry height="41.33437500000002" width="41.33437500000002" x="1766.3760360054368" y="1056.0448021782984"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="18.667187499999955" y="45.33437499999991"/>
-                  <y:Image alphaImage="true" refid="2"/>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="18.667187500000182" y="45.33437499999991"/>
+                  <y:Image alphaImage="true" refid="1"/>
                 </y:ImageNode>
               </data>
             </node>
             <node id="n2::n0::n1">
               <data key="d6">
                 <y:ShapeNode>
-                  <y:Geometry height="133.20000000000005" width="215.0078740157481" x="803.2949218749998" y="1053.4207031250025"/>
-                  <y:Fill color="#86B0BF" transparent="false"/>
+                  <y:Geometry height="133.20000000000005" width="215.0078740157481" x="1760.8166610054366" y="1053.0854997589438"/>
+                  <y:Fill color="#BBDBE7" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="28.521484375" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="95.201171875" x="59.903351070374015" xml:space="preserve" y="10.0">Domoticz</y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="20" fontStyle="bold" hasBackgroundColor="false" hasLineColor="false" height="28.521484375" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="95.201171875" x="59.9033510703739" xml:space="preserve" y="10.0">Domoticz</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -126,21 +123,21 @@
             <node id="n2::n0::n2">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="808.8542968750003" y="1137.8207031250026"/>
+                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="1766.3760360054368" y="1137.485499758944"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="22.399999999999977" y="52.799999999999955"/>
-                  <y:Image alphaImage="true" refid="3"/>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="22.40000000000009" y="52.799999999999955"/>
+                  <y:Image alphaImage="true" refid="2"/>
                 </y:ImageNode>
               </data>
             </node>
             <node id="n2::n0::n3">
               <data key="d6">
                 <y:ShapeNode>
-                  <y:Geometry height="107.80955769164987" width="174.02330178573402" x="1120.817018221385" y="1078.8111454333527"/>
-                  <y:Fill color="#86B0BF" transparent="false"/>
+                  <y:Geometry height="107.80955769164987" width="174.02330178573402" x="2078.338757351822" y="1078.475942067294"/>
+                  <y:Fill color="#BBDBE7" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="112.203125" x="30.91008839286701" xml:space="preserve" y="10.0">Tydom-bridge</y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="112.203125" x="30.910088392866783" xml:space="preserve" y="10.0">Tydom-bridge</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -148,43 +145,43 @@
             <node id="n2::n0::n4">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="1126.8078097711755" y="1137.8207031250026"/>
+                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="2084.329548901612" y="1137.485499758944"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
                   <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="22.40000000000009" y="52.799999999999955"/>
-                  <y:Image alphaImage="true" refid="3"/>
+                  <y:Image alphaImage="true" refid="2"/>
                 </y:ImageNode>
               </data>
             </node>
             <node id="n2::n0::n5">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="33.245190743337844" width="33.245190743337844" x="948.5426247827537" y="1144.7480432372047"/>
+                  <y:Geometry height="33.245190743337844" width="33.245190743337844" x="1906.0643639131902" y="1144.412839871146"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
                   <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="14.622595371668922" y="37.245190743337844"/>
-                  <y:Image alphaImage="true" refid="4"/>
+                  <y:Image alphaImage="true" refid="3"/>
                 </y:ImageNode>
               </data>
             </node>
             <node id="n2::n0::n6">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="31.545061711079825" width="31.545061711079825" x="981.7878155260915" y="1146.4481722694627"/>
+                  <y:Geometry height="31.545061711079825" width="31.545061711079825" x="1939.309554656528" y="1146.112968903404"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="13.772530855539912" y="35.545061711079825"/>
-                  <y:Image alphaImage="true" refid="5"/>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="13.772530855540026" y="35.545061711079825"/>
+                  <y:Image alphaImage="true" refid="4"/>
                 </y:ImageNode>
               </data>
             </node>
             <node id="n2::n0::n7">
               <data key="d6">
                 <y:ShapeNode>
-                  <y:Geometry height="107.80955769164987" width="174.02330178573402" x="543.9426671815127" y="1078.8111454333525"/>
-                  <y:Fill color="#86B0BF" transparent="false"/>
+                  <y:Geometry height="107.80955769164987" width="174.02330178573402" x="1501.4644063119492" y="1078.4759420672938"/>
+                  <y:Fill color="#BBDBE7" transparent="false"/>
                   <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="76.21875" x="48.90227589286701" xml:space="preserve" y="10.0">deCONZ </y:NodeLabel>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="76.21875" x="48.90227589286678" xml:space="preserve" y="10.0">deCONZ </y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -192,11 +189,11 @@
             <node id="n2::n0::n8">
               <data key="d6">
                 <y:ImageNode>
-                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="550.4913707485978" y="1137.8207031250026"/>
+                  <y:Geometry height="48.799999999999955" width="48.799999999999955" x="1508.0131098790343" y="1137.485499758944"/>
                   <y:Fill color="#CCCCFF" transparent="false"/>
                   <y:BorderStyle color="#000000" type="line" width="1.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="22.399999999999977" y="52.799999999999955"/>
-                  <y:Image alphaImage="true" refid="3"/>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="22.399999999999864" y="52.799999999999955"/>
+                  <y:Image alphaImage="true" refid="2"/>
                 </y:ImageNode>
               </data>
             </node>
@@ -205,11 +202,11 @@
         <node id="n2::n1">
           <data key="d6">
             <y:ImageNode>
-              <y:Geometry height="63.5625" width="64.54973118279571" x="653.416237784451" y="1011.9287901236003"/>
+              <y:Geometry height="63.5625" width="64.54973118279571" x="1501.4644063119492" y="1011.5935867575415"/>
               <y:Fill color="#CCCCFF" transparent="false"/>
               <y:BorderStyle color="#000000" type="line" width="1.0"/>
               <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Century Gothic" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.712890625" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="false" width="104.634765625" x="-20.042517221102116" xml:space="preserve" y="63.5625">docker-compose</y:NodeLabel>
-              <y:Image alphaImage="true" refid="6"/>
+              <y:Image alphaImage="true" refid="5"/>
             </y:ImageNode>
           </data>
         </node>
@@ -218,18 +215,18 @@
     <node id="n3">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="53.40100000000007" width="42.39385510204087" x="1267.4464649050783" y="956.2726961123801"/>
+          <y:Geometry height="53.40100000000007" width="42.39385510204087" x="2232.285624736777" y="958.1779383200414"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="19.196927551020508" y="57.40100000000007"/>
-          <y:Image alphaImage="true" refid="7"/>
+          <y:Image alphaImage="true" refid="6"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n4">
       <data key="d6">
         <y:SVGNode>
-          <y:Geometry height="69.9489974975586" width="56.55509948730469" x="794.6930524897365" y="779.6504899597649"/>
+          <y:Geometry height="69.9489974975586" width="56.55509948730469" x="1840.0430482696581" y="871.4805537257087"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="26.277549743652344" y="73.9489974975586">
@@ -242,7 +239,7 @@
           </y:NodeLabel>
           <y:SVGNodeProperties usingVisualBounds="true"/>
           <y:SVGModel svgBoundsPolicy="0">
-            <y:SVGContent refid="8"/>
+            <y:SVGContent refid="7"/>
           </y:SVGModel>
         </y:SVGNode>
       </data>
@@ -250,10 +247,10 @@
     <node id="n5">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="53.40100000000007" width="176.0078740157481" x="1119.8247321063784" y="1465.3474791986976"/>
+          <y:Geometry height="53.40100000000007" width="176.0078740157481" x="2077.346471236815" y="1343.3101071183696"/>
           <y:Fill hasColor="false" transparent="false"/>
           <y:BorderStyle hasColor="false" raised="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="62.8515625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="104.53125" x="35.73831200787413" xml:space="preserve" y="-4.725281249999853">Equipements
+          <y:NodeLabel alignment="left" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="62.8515625" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="c" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="104.53125" x="35.7383120078739" xml:space="preserve" y="-4.725281249999853">Equipements
 - Volets
 - Thermostat</y:NodeLabel>
           <y:Shape type="roundrectangle"/>
@@ -263,36 +260,36 @@
     <node id="n6">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="84.26242681666858" width="54.18247582490588" x="883.7076209704209" y="1449.9167657903633"/>
+          <y:Geometry height="84.26242681666858" width="54.18247582490588" x="1841.2293601008575" y="1327.8793937100354"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="sides" modelPosition="e" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="40.9609375" x="58.18247582490585" xml:space="preserve" y="30.32261965833436">Linky</y:NodeLabel>
-          <y:Image alphaImage="true" refid="9"/>
+          <y:Image alphaImage="true" refid="8"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n7">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="43.582294530154286" width="43.582294530154286" x="579.5689986306123" y="1449.9167657903633"/>
+          <y:Geometry height="43.582294530154286" width="43.582294530154286" x="1537.090737761049" y="1327.8793937100354"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="160.59375" x="-31.096007614481664" xml:space="preserve" y="47.582294530154286">Equipements ZigBee<y:LabelModel><y:SmartNodeLabelModel distance="4.0"/></y:LabelModel><y:ModelParameter><y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.6289187023293736" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/></y:ModelParameter></y:NodeLabel>
-          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="62.8515625" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="173.7578125" x="-31.096007614481664" xml:space="preserve" y="72.19322231447495">- Ampoule Hue
-- Température Xiaomi
-- Ouverture Xiaomi
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="160.59375" x="-31.09600761448155" xml:space="preserve" y="47.582294530154286">Equipements ZigBee<y:LabelModel><y:SmartNodeLabelModel distance="4.0"/></y:LabelModel><y:ModelParameter><y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.6289187023293736" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/></y:ModelParameter></y:NodeLabel>
+          <y:NodeLabel alignment="left" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="62.8515625" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#FFFFFF" verticalTextPosition="bottom" visible="true" width="185.658203125" x="-37.04620292698155" xml:space="preserve" y="72.19322231447495">- Ampoules Hue
+- Température/Humidité Xiaomi
+- Ouvertures Xiaomi
 - Détecteur de fumée Xiaomi<y:LabelModel><y:SmartNodeLabelModel distance="4.0"/></y:LabelModel><y:ModelParameter><y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.7799440515212557" nodeRatioY="0.5" offsetX="0.0" offsetY="28.610927784320666" upX="0.0" upY="-1.0"/></y:ModelParameter></y:NodeLabel>
-          <y:Image alphaImage="true" refid="10"/>
+          <y:Image alphaImage="true" refid="9"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n8">
       <data key="d6">
         <y:ShapeNode>
-          <y:Geometry height="63.562500000000114" width="174.02330178573402" x="543.9426671815127" y="1261.949724315176"/>
+          <y:Geometry height="63.562500000000114" width="174.02330178573402" x="1501.4644063119492" y="1221.7478168817959"/>
           <y:Fill color="#01498D" transparent="false"/>
-          <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.42578125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="false" width="64.85546875" x="54.58391651786701" xml:space="preserve" y="4.0">Phoscon 
+          <y:BorderStyle color="#0000FF" raised="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.42578125" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="false" width="64.85546875" x="54.58391651786678" xml:space="preserve" y="4.0">Phoscon 
 Raspbee II</y:NodeLabel>
           <y:Shape type="roundrectangle"/>
         </y:ShapeNode>
@@ -301,84 +298,78 @@ Raspbee II</y:NodeLabel>
     <node id="n9">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="25.766876621047395" width="83.33802143057505" x="589.2853073590921" y="1263.9619333883782"/>
+          <y:Geometry height="25.766876621047395" width="83.33802143057505" x="1546.8070464895288" y="1223.7600259549981"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="false" width="62.037109375" x="10.650456027787527" xml:space="preserve" y="29.76687662104746">Raspbee II</y:NodeLabel>
-          <y:Image alphaImage="true" refid="11"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="false" width="62.037109375" x="10.65045602778764" xml:space="preserve" y="29.76687662104746">Raspbee II</y:NodeLabel>
+          <y:Image alphaImage="true" refid="10"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n10">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="81.37167968750009" width="81.43954597581326" x="1167.1088961263456" y="1337.453233204437"/>
+          <y:Geometry height="81.37167968750009" width="81.43954597581326" x="2124.6306352567826" y="1226.838104436347"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="20" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="53.04296875" horizontalTextPosition="center" iconTextGap="4" modelName="sides" modelPosition="e" textColor="#89C277" verticalTextPosition="bottom" visible="true" width="68.794921875" x="85.43954597581319" xml:space="preserve" y="14.164355468750045">Box 
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Century Gothic" fontSize="20" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="53.04296875" horizontalTextPosition="center" iconTextGap="4" modelName="sides" modelPosition="e" textColor="#89C277" verticalTextPosition="bottom" visible="true" width="68.794921875" x="85.43954597581342" xml:space="preserve" y="14.164355468750045">Box 
 Tydom</y:NodeLabel>
-          <y:Image alphaImage="true" refid="12"/>
+          <y:Image alphaImage="true" refid="11"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n11">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="44.35491136861879" width="44.78976344086015" x="623.1512931607666" y="1449.530457371131"/>
+          <y:Geometry height="44.35491136861879" width="44.78976344086015" x="1580.6730322912033" y="1327.493085290803"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="20.39488172043002" y="48.35491136861879"/>
-          <y:Image alphaImage="true" refid="13"/>
+          <y:Image alphaImage="true" refid="12"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n12">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="29.427665948650315" width="42.883438854538724" x="536.6855597760735" y="1462.7157309777576"/>
+          <y:Geometry height="29.427665948650315" width="42.883438854538724" x="1494.2072989065102" y="1340.6783588974297"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="19.44171942726939" y="33.42766594865043"/>
-          <y:Image alphaImage="true" refid="14"/>
+          <y:Image alphaImage="true" refid="13"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n13">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="35.706837129067516" width="58.976948219248584" x="671.9998740934011" y="1462.6224323922104"/>
+          <y:Geometry height="35.706837129067516" width="58.976948219248584" x="1629.5216132238377" y="1340.5850603118824"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="27.48847410962435" y="39.70683712906748"/>
-          <y:Image alphaImage="true" refid="15"/>
+          <y:Image alphaImage="true" refid="14"/>
         </y:ImageNode>
       </data>
     </node>
     <node id="n14">
       <data key="d6">
-        <y:ShapeNode>
-          <y:Geometry height="144.39889320375573" width="784.0025806451613" x="528.8941599209347" y="1442.5866227328597"/>
-          <y:Fill hasColor="false" transparent="false"/>
-          <y:BorderStyle color="#0D1117" raised="false" type="line" width="1.0"/>
-          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="390.00129032258064" y="70.19944660187775">
-            <y:LabelModel>
-              <y:SmartNodeLabelModel distance="4.0"/>
-            </y:LabelModel>
-            <y:ModelParameter>
-              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
-            </y:ModelParameter>
-          </y:NodeLabel>
-          <y:Shape type="rectangle"/>
-        </y:ShapeNode>
-      </data>
-    </node>
-    <node id="n15">
-      <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="31.474270048826995" width="51.39248891736511" x="1240.5480573956677" y="1151.7246280831885"/>
+          <y:Geometry height="31.474270048826995" width="51.39248891736511" x="2198.0697965261043" y="1151.3894247171297"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="23.696244458682486" y="35.474270048827066"/>
+          <y:Image alphaImage="true" refid="15"/>
+        </y:ImageNode>
+      </data>
+    </node>
+    <node id="n15">
+      <data key="d5"/>
+      <data key="d6">
+        <y:ImageNode>
+          <y:Geometry height="11.35708235294118" width="79.89120000000003" x="2078.338757351822" y="900.7765112980173"/>
+          <y:Fill color="#CCCCFF" transparent="false"/>
+          <y:BorderStyle color="#000000" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="37.94560000000001" y="15.357082352941234"/>
           <y:Image alphaImage="true" refid="16"/>
         </y:ImageNode>
       </data>
@@ -387,15 +378,17 @@ Tydom</y:NodeLabel>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
-          <y:LineStyle color="#FF0000" type="line" width="1.0"/>
-          <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="50.421875" x="-52.42181916699792" xml:space="preserve" y="53.80784218815734">HTTPS 
-(443)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:LineStyle color="#993366" type="line" width="1.0"/>
+          <y:Arrows source="standard" target="none"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="62.8515625" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#993366" verticalTextPosition="bottom" visible="false" width="50.421875" x="-52.42180855218612" xml:space="preserve" y="-11.12386684766716">HTTPS 
+&amp;
+MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="1.0" textColor="#993366" verticalTextPosition="bottom" visible="true" width="30.390625" x="1.0000664478138788" xml:space="preserve" y="14.453216741034566">8883<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e1" source="n10" target="n14">
+    <edge id="e1" source="n10" target="n0">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="286.93321887073694" ty="-72.206095141187"/>
@@ -411,19 +404,18 @@ Tydom</y:NodeLabel>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#339966" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="1.0" textColor="#339966" verticalTextPosition="bottom" visible="true" width="56.328125" x="-58.32815262874533" xml:space="preserve" y="24.014057411815656">GPIO
-(Serial)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#339966" verticalTextPosition="bottom" visible="true" width="101.703125" x="-103.70314201393376" xml:space="preserve" y="6.945736489783485">GPIO (Serial)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e3" source="n8" target="n14">
+    <edge id="e3" source="n8" target="n0">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="14.559124156069402" tx="-289.9411321691357" ty="-72.22467578634792"/>
           <y:LineStyle color="#993366" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#993366" verticalTextPosition="bottom" visible="true" width="55.6328125" x="-57.63284012874533" xml:space="preserve" y="46.74070770370531">ZigBee<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#993366" verticalTextPosition="bottom" visible="true" width="55.6328125" x="-57.63282951393376" xml:space="preserve" y="5.801854079663826">ZigBee<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -434,8 +426,8 @@ Tydom</y:NodeLabel>
           <y:Path sx="0.5149636743936981" sy="12.695221154175215" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="51.28125" x="25.64730939981655" xml:space="preserve" y="1.9999818963651705">HTTP
-(9101)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="38.0234375" x="32.27622626462835" xml:space="preserve" y="-25.61720389156835">HTTP<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="30.390625" x="36.09263251462835" xml:space="preserve" y="0.9999836084316485">9101<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -446,32 +438,66 @@ Tydom</y:NodeLabel>
           <y:Path sx="-3.799201823501903" sy="12.695221154174988" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="51.28125" x="-61.42547607421898" xml:space="preserve" y="1.9999818963651705">HTTPS 
-(9143)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="-56.13646399456343" xml:space="preserve" y="-25.617203891568806">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="30.390625" x="-40.53490149456343" xml:space="preserve" y="1.9999836084311937">9143<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e4" source="n1" target="n2::n0::n1">
+    <edge id="e4" source="n4" target="n2::n0::n1">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="51.28125" x="-53.28128027728235" xml:space="preserve" y="10.103027722072738">HTTPS 
-(8443)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="-47.99214612731453" xml:space="preserve" y="44.036761330949275">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.75" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="30.390625" x="-31.3905836273143" xml:space="preserve" y="66.69684221486841">8443<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e5" source="n2::n0::n1" target="n14">
+    <edge id="e5" source="n2::n0::n1" target="n0">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="-10.096591360641582" ty="-72.18751449602564"/>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.25" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="50.421875" x="-52.42190527728246" xml:space="preserve" y="58.25854533165443">HTTPS 
-(443)<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.25" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="-47.99214612731453" xml:space="preserve" y="32.67614451359077">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="23.79296875" x="-24.792927377314754" xml:space="preserve" y="59.0838791119877">443<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="n2::n0::n3" target="n10">
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="-5.0" sy="0.0" tx="-5.000000000000227" ty="-2.2737367544323206E-13"/>
+          <y:LineStyle color="#993366" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.0" textColor="#993366" verticalTextPosition="bottom" visible="true" width="46.265625" x="-48.26555855218612" xml:space="preserve" y="8.49332065233284">MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="n2::n0::n1" target="n15">
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="23.701141117126213" sy="-13.020703125002456" tx="-4.698023343357226" ty="3.896435502097838"/>
+          <y:LineStyle color="#FF0000" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.25" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="67.49770528440376" xml:space="preserve" y="-58.033092002427566">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="12.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="23.79296875" x="68.57663602278876" xml:space="preserve" y="-35.94871853351515">443<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/></y:LabelModel><y:ModelParameter><y:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="32.44847894751679" distanceToCenter="true" position="right" ratio="0.2865418736042956" segment="-1"/></y:ModelParameter><y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:BendStyle smoothed="false"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="n15" target="n4">
+      <data key="d10">
+        <y:PolyLineEdge>
+          <y:Path sx="-39.951805512280785" sy="0.0" tx="0.0" ty="0.0"/>
+          <y:LineStyle color="#0000FF" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#0000FF" verticalTextPosition="bottom" visible="true" width="34.640625" x="-108.18437947685743" xml:space="preserve" y="1.9999743494879567">SMS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
@@ -479,59 +505,7 @@ Tydom</y:NodeLabel>
   </graph>
   <data key="d7">
     <y:Resources>
-      <y:Resource id="1" xml:space="preserve">&lt;?xml version="1.0" encoding="utf-8"?&gt;
-&lt;svg version="1.1"
-	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-	 x="0px" y="0px" width="68px" height="46px" viewBox="-0.064 -0.075 68 46" enable-background="new -0.064 -0.075 68 46"
-	 xml:space="preserve"&gt;
-&lt;defs&gt;
-&lt;/defs&gt;
-&lt;radialGradient id="SVGID_1_" cx="478.8413" cy="1991.2729" r="21.6001" gradientTransform="matrix(1.15 0 0 1 -526.6598 -1982.4023)" gradientUnits="userSpaceOnUse"&gt;
-	&lt;stop  offset="0" style="stop-color:#F2F2F2"/&gt;
-	&lt;stop  offset="1" style="stop-color:#8D8D8D"/&gt;
-&lt;/radialGradient&gt;
-&lt;path fill="url(#SVGID_1_)" d="M10.263,1.903c0-0.987,0.807-1.794,1.794-1.794h43.279c0.986,0,1.795,0.807,1.795,1.794v26.978
-	c0,0.987-0.809,1.794-1.795,1.794h-43.28c-0.987,0-1.794-0.807-1.794-1.794L10.263,1.903L10.263,1.903z"/&gt;
-&lt;path display="none" fill="none" stroke="#3C89C9" stroke-width="0.2185" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
-	M10.263,1.903c0-0.987,0.807-1.794,1.794-1.794h43.279c0.986,0,1.795,0.807,1.795,1.794v26.978c0,0.987-0.809,1.794-1.795,1.794
-	h-43.28c-0.987,0-1.794-0.807-1.794-1.794L10.263,1.903L10.263,1.903z"/&gt;
-&lt;radialGradient id="SVGID_2_" cx="455.894" cy="1983.9624" r="47.8462" fx="493.5344" fy="1977.5143" gradientTransform="matrix(1.1935 0 0 1 -509.6731 -1982.4023)" gradientUnits="userSpaceOnUse"&gt;
-	&lt;stop  offset="0" style="stop-color:#4D4D4D"/&gt;
-	&lt;stop  offset="1" style="stop-color:#999999"/&gt;
-&lt;/radialGradient&gt;
-&lt;path fill="url(#SVGID_2_)" d="M11.18,2.819c0-0.987,0.807-1.794,1.794-1.794h41.649c0.986,0,1.795,0.807,1.795,1.794v24.943
-	c0,0.985-0.809,1.794-1.795,1.794H12.974c-0.987,0-1.794-0.809-1.794-1.794V2.819z"/&gt;
-&lt;radialGradient id="SVGID_3_" cx="456.8843" cy="1984.0386" r="30.6699" gradientTransform="matrix(1.1923 0 0 1 -510.1314 -1982.4023)" gradientUnits="userSpaceOnUse"&gt;
-	&lt;stop  offset="0" style="stop-color:#9CD7FF"/&gt;
-	&lt;stop  offset="1" style="stop-color:#3C89C9"/&gt;
-&lt;/radialGradient&gt;
-&lt;path fill="url(#SVGID_3_)" d="M11.689,3.228c0-0.987,0.807-1.794,1.794-1.794h40.633c0.986,0,1.795,0.807,1.795,1.794v24.126
-	c0,0.986-0.809,1.794-1.795,1.794H13.483c-0.987,0-1.794-0.809-1.794-1.794V3.228z"/&gt;
-&lt;path opacity="0.24" fill="#F2F2F2" d="M11.689,21.472V3.228c0-0.987,0.807-1.794,1.794-1.794h40.633
-	c0.986,0,1.795,0.807,1.795,1.794v9.454c0,0.987-10.518,5.21-18.256,6.795C29.917,21.062,11.689,21.472,11.689,21.472z"/&gt;
-&lt;linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="131.3501" y1="-212.2612" x2="131.3501" y2="-170.6274" gradientTransform="matrix(1 0 0 -1 -97.6001 -165.0498)"&gt;
-	&lt;stop  offset="0" style="stop-color:#4D4D4D"/&gt;
-	&lt;stop  offset="0.0667" style="stop-color:#717171"/&gt;
-	&lt;stop  offset="0.069" style="stop-color:#757575"/&gt;
-	&lt;stop  offset="0.0831" style="stop-color:#8C8C8C"/&gt;
-	&lt;stop  offset="0.0996" style="stop-color:#9E9E9E"/&gt;
-	&lt;stop  offset="0.1196" style="stop-color:#AAAAAA"/&gt;
-	&lt;stop  offset="0.1466" style="stop-color:#B1B1B1"/&gt;
-	&lt;stop  offset="0.2121" style="stop-color:#B3B3B3"/&gt;
-	&lt;stop  offset="1" style="stop-color:#C5C5C5"/&gt;
-&lt;/linearGradient&gt;
-&lt;path fill="url(#SVGID_4_)" d="M58.385,32.234c-0.689-0.856-2.154-1.559-3.254-1.559H12c-1.1,0-2.552,0.711-3.227,1.579
-	l-7.546,9.717C0,43.55,0.042,43.785,0,44.55v0.125c0.056,0.393,0.311,1.002,1.248,1.002h64.75c0.75,0.002,1.5-0.252,1.5-1.002V44.55
-	c0-0.813,0-0.813-1.254-2.559L58.385,32.234z"/&gt;
-&lt;path opacity="0.23" fill="#F2F2F2" enable-background="new    " d="M58.385,32.234c-0.689-0.856-2.154-1.559-3.254-1.559H12
-	c-1.1,0-2.552,0.711-3.227,1.579l-7.055,9.085l58.098-7.33L58.385,32.234z"/&gt;
-&lt;path fill="#6E6E6E" d="M59.75,37.205c0.344,0.431,0.172,0.783-0.377,0.783H8.249c-0.55,0-0.742-0.369-0.427-0.819l2.786-3.986
-	c0.315-0.45,1.023-0.819,1.573-0.819h42.729c0.551,0,1.279,0.354,1.623,0.783L59.75,37.205z"/&gt;
-&lt;path fill="#6E6E6E" d="M40.43,41.906c0.072,0.217-0.057,0.395-0.285,0.395H26.727c-0.229,0-0.364-0.18-0.3-0.398l0.822-2.826
-	c0.064-0.221,0.303-0.399,0.532-0.399h11.167c0.229,0,0.475,0.179,0.547,0.396L40.43,41.906z"/&gt;
-&lt;/svg&gt;
-</y:Resource>
-      <y:Resource id="2" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCCAYAAAB8GMlFAACAAElEQVR4Xuy9CXxdZ32nb9lxEhKS&#13;
+      <y:Resource id="1" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCCAYAAAB8GMlFAACAAElEQVR4Xuy9CXxdZ32nb9lxEhKS&#13;
 UBIIJEDohKbQFkqHUqYz06GlnZaWLtCydIXS0s5AafuHFggQSMhK9o3sCYmzOpvjOIsTZ/O+27It&#13;
 25KtfbNkW5YsyZZkLf793/ece6Wrc8/3Pvc6tMO9er98vkg6z31i6Szve85dZ1lISEhISMgMzqzk&#13;
 gpCQkJCQkJmUMBGGhISEhMzohIkwJCQkJGRGJ0yEISEhISEzOmEiDAkJCQmZ0QkTYUhISEjIjE6Y&#13;
@@ -1354,7 +1328,7 @@ hACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQA&#13
 gKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICo&#13;
 UYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGEAICoUYQAgKhRhACAqFGE&#13;
 AICoUYQAgKhRhACAqFGEAICo/QvEEgF/iPXdFgAAAABJRU5ErkJggg==</y:Resource>
-      <y:Resource id="3" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAA3qUlEQVR4Xu2dB5gVRbr3Yb977978&#13;
+      <y:Resource id="2" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAA3qUlEQVR4Xu2dB5gVRbr3Yb977978&#13;
 7U3f7r2LkSyZma4D4r3LOud0GLICBpIKiKAoSVDiIDmDJAkiGcmKIFnAhGmVJAZcMK1xV3evrruL&#13;
 ob56u3tm+rzV53T3OX3CzHl/z/N/pmemqzpU1dsV36pRgyAIgiAIgiAIgiAIgiAIgiAIgiAIgiAI&#13;
 giAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgggdpur3sqgxJhuKRPVr8PUJgsgh&#13;
@@ -1605,7 +1579,7 @@ i1nOIkDi2HhF/NwFvbxQ4NKp7mUKqLJDm1xUlSdaE67gns20AC9D8JX+yG46HBZaCePxsFY+rdmQ&#13
 NrDISsS51kxvkWET+Tvwg2mcLY/K58X9vgZV/yDDgIEQzTX4usKHLWKtJXnJek9mIQeDCj4DYGh8&#13;
 P3y4YJ5I4GnK/oEm9x1QlpiV706ImuX4sDZSIQiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiC&#13;
 IAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAgih/x/qTFVFJ6JaJ0AAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="4" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAA0/klEQVR4Xu3dCZgcZZ348XALAh6o&#13;
+      <y:Resource id="3" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAA0/klEQVR4Xu3dCZgcZZ348XALAh6o&#13;
 wCIeiKIGBRymqjtTVRk3iGbVv9eGlWMFPBDFC1euZKq6EVQQ75PV1fXCI54goqurUdJVPcGoixi8&#13;
 EFEwAmGmqifJVPdw1P99J6D4q5rJHH3X9/M83ychCelOdb1Hz3RXL1kCAAAAAAAAAAAAAAAAAAAA&#13;
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#13;
@@ -1844,7 +1818,7 @@ jy5/zvTbGdXGYqpqP6vhDx9ZH3WeHPvLHq/fXqc/OTG5/viHJsmSXeVtAAAAAAAAAAAAAAAAAAAA&#13
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#13;
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#13;
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdJ//D9jaTs6krlVmAAAAAElFTkSuQmCC</y:Resource>
-      <y:Resource id="5" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAlgAAAJYCAYAAAC+ZpjcAAB2+klEQVR4XuydB5wURdqHe0kqJjAH&#13;
+      <y:Resource id="4" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAlgAAAJYCAYAAAC+ZpjcAAB2+klEQVR4XuydB5wURdqHe0kqJjAH&#13;
 zJ7iGU89w5k9vTv1zFnRM5yeZ/7UO85wVnfPsruIIqwYVoKIAVlFFERPMREUAyomBAMCIkGQnGG3&#13;
 v7d6dqDnrVp2d7Znprvr//x+j4O7Haanq/v973R3lWUBAEAI2LbdhuxAHkQeT55FXkHeStpCiB70&#13;
 8gRZTQ4nR5Af0c8v4MvKB3XvqcJxnDtpnTfTv6+if5/puu5R9P970f+34/MAAAAAAOSF7t27b0Th&#13;
@@ -2380,7 +2354,7 @@ BgAAACgTpzfWVxUQ9TZJkk/YfTcC7eurdt+NUO/be+2+AQAAAMqoWNhPxc8btHy/ioal8gr9+1a5&#13
 K9X2H+32G4H29Rm773H4iLxH/iT7G5fJc7P71I7274V/T+w+AQAAAOqOio/p3d3de/sbv/3gmCqm&#13;
 TpKnyg/ptU/6K2NTdVO4Swdw/Zm8Vl4pB7X/i/3voN/nfP87Zb+bH1n/SHmQ/93932C3BQAwEf4f&#13;
 Q7CTtwnP7l0AAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="6" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAA1IAAANFCAYAAABx9c0kAACAAElEQVR4Xuydd3hUZfbHSaaXTEnv&#13;
+      <y:Resource id="5" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAA1IAAANFCAYAAABx9c0kAACAAElEQVR4Xuydd3hUZfbHSaaXTEnv&#13;
 vSckQCABQggkIaEIoQUCofcOgdBBOiggCMgiRVBsiCKg0ps0daUIKIK9bXF114oFgXx/73nv3CQM&#13;
 7K67P1Bcz+d5zjPJTGbmznD/uB/Oe75vrVoMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAM&#13;
 wzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAMwzAM&#13;
@@ -7176,7 +7150,7 @@ ZWVljpCowJ6PxTAMwzAMwzAMc0Hx5JNPOjdu3JgzadKkGUOHDl0tpGqdOF1RXV09e+HChZXLli3r&#13
 e88994SeOHGCW/gYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEY&#13;
 hmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEY&#13;
 hmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhmEYhvn++R8NAxB5gRKPhgAAAABJRU5ErkJggg==</y:Resource>
-      <y:Resource id="7" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAYUAAAHqCAYAAADrgVLHAACAAElEQVR4Xuy9C7RtV1nnuXtf24SL&#13;
+      <y:Resource id="6" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAYUAAAHqCAYAAADrgVLHAACAAElEQVR4Xuy9C7RtV1nnuXtf24SL&#13;
 DxK5ueDr3kTq4VtR20fOoRsKtCVBBFSqpMg9N4A2QUm0unWMsrrHqOGonJOyC7AEuoRoBNQCzNmn&#13;
 5FF2oaBVpQmV5JwDJKWSx71JwNx7eQUwAlrVrp6/veb/3Lm/u/be673X2nvOMf5jn7P3WnPNxzfn&#13;
 f36POddgEFMnU5Ik/0Me2PtiimmRycqnhb0+ppiWOtkBMA32vjAF1w09Dk2Bfp+bZ0wxNZkCmZ0l&#13;
@@ -7916,7 +7890,7 @@ geEL/h28i3fybspAWShTSAKc7iabLNtyR4gAxG1gYmJiYpIjoeL0ilQEgYJF0YokuCb0o2mmjDlB&#13
 zeo8JIuvOPzTguAZofLnHbyLd/JuyiBLICYBIwITExOTMiVUqF7BStmGJAEI2LI6D8kCqwLlXQQ8&#13;
 I1T+vIN36b0TSQDEdTIxMTExKUFiZesVcEgUIVngdpLiLgqeFSt/EYCRgImJiUkdJFbGAfLIoghy&#13;
 lb8Ql8vExMTEpEYSK+2yEL/HxKRt8v8Bag/Qxpc/t0wAAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="8" xml:space="preserve">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+      <y:Resource id="7" xml:space="preserve">&lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;svg version="1.1" id="Ebene_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 width="57px" height="65px" viewBox="0 0 57 65" enable-background="new 0 0 57 65" xml:space="preserve"&gt;
 &lt;g&gt;
@@ -7975,7 +7949,7 @@ lb8Ql8vExMTEpEYSK+2yEL/HxKRt8v8Bag/Qxpc/t0wAAAAASUVORK5CYII=</y:Resource>
 &lt;/g&gt;
 &lt;/svg&gt;
 </y:Resource>
-      <y:Resource id="9" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAARkAAAG1CAYAAADNzoCCAACAAElEQVR4Xuy9B3gc15Wguy/uvn1v&#13;
+      <y:Resource id="8" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAARkAAAG1CAYAAADNzoCCAACAAElEQVR4Xuy9B3gc15Wguy/uvn1v&#13;
 Z2bHQZFiJkEEEoE5i8pMCCQVHFayLdlWtOSR7Zl1kPw89ow8Yb2OClbOgbLEAGbEbqBzRCJI5AyQ&#13;
 lEQSuYGz55xbt7u6qhsEQBAgxIvv+7+Lrq6urq66969zQ936D/9hAv8A4H8zLlN/6k/9Tf4flcVp&#13;
 Xx7lj9Dxvxswvq9QKC4txjJoKo/GcnxZ/ul+0P+B/J8a/xfyfyP/UUvpNS2ndRQXhzGzKD6/6M+7&#13;
@@ -8736,7 +8710,7 @@ BCGccxTRUDRDotFL5kopIaMRiVGEUigR+dRYhkfVS/4INxPGY1Cv0fHSzj8VYooUqIqkbz+hzxSl&#13
 kDxkdYmm0bAQimAoyqH3VJ2i5fURsR4ZMUVLIyKSwWA8BvVSL/Ua4S+t8FKhl2NLJPRZVmdk9KFv&#13;
 u5Tv6XspDWPEcaVUiUO91Gs0vLTCLiMMfQSil4axKmMUioo41Eu91Cv2yygJvSyM04zff9pe/z+a&#13;
 pGOKUEbmuQAAAABJRU5ErkJggg==</y:Resource>
-      <y:Resource id="10" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADoElEQVR4Xu2Yy2sTURyFIyIKYu7M&#13;
+      <y:Resource id="9" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADoElEQVR4Xu2Yy2sTURyFIyIKYu7M&#13;
 Tattsa24cSGCOx+4ciMu/A8EBd104calUBNoQdomLVaqJJkpVFBEhZaavo19pFAEcePCnUgX0rSN&#13;
 80otttpxbnRKemYmCUwejfTAt7hp5v6+254kk3o8e9nLXooWVeQvpaO0UxNoQhFpUhHohpIgujRD&#13;
 fitxr6KMcO+1GN+i6559eG3FwmTSUf66JpLPhriOKPPEgvSO/FRipM+4dj/uV9asC1wz+22jdL4D&#13;
@@ -8754,7 +8728,7 @@ NTpmOYDdvY88TmZxv7JHD3sOyGH6yalGTvWR35J1fcJzGPerSLSo77JTjZzqo47Qu7hPRdP37Llu&#13
 RzyxYAteX/GgeNUdwB8M6XbggUzw+ooHxavuAChogtXZtRVC8ao7AFan6iqE4lV3ABQ0wers2gqh&#13;
 eNUdwEwgEDjk7wh9xCoFgqEPd3p7D+Lzd2UC3d3UHwz2G+Jqa2eX4g+FhEBPD4fP28v/kD/JqqHA&#13;
 1gCOkgAAAABJRU5ErkJggg==</y:Resource>
-      <y:Resource id="11" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAP0AAABWCAYAAAAE7pDRAACAAElEQVR4XsR9d3wWx7U2qEtUdztO&#13;
+      <y:Resource id="10" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAP0AAABWCAYAAAAE7pDRAACAAElEQVR4XsR9d3wWx7U2qEtUdztO&#13;
 nDhOnNhxEt8U35u40AQSooMxHeOOewHTJYEqSKjQe+9d9N577yB6x2DTq+37x/Od58zMat9Xwnbu&#13;
 ze9+f5zf7rs7Oztz5jynzcy+pcq0nYmwtyYj9M2JCCO9PRmRcgx9a5KlyYbketg7U+9N71qyv8Pf&#13;
 nYaY92fJNR5nIvy96Sj3QYG9PlOvO4pqO0Ovk/zXy8jzek+e5e9onr8zBeFvTkC4tC1a3hcp74oR&#13;
@@ -9422,7 +9396,7 @@ wHYee8cAPKhTAB5Azz4sOQ7G4FX6Ys4bywdgu0l6tIrAYGAC/v9Ytds/BHqy1eLvIJAP2f5P6GTv&#13
 gzUC7Ukofb+T7vuPgT79vty91T3oQh64ixuPcY5LHfQhDyBZR4CKP7wOwEOo2QGETt2OSmwtVXWQ&#13;
 k9oUp5Ack+8pJMpYzB3A+xi8He/s95REmQB6i6mHhBmkPGoljCa2j8XU/wnQe8ergT3KaAuJNf88&#13;
 +E/2/v9VlAS1XtdfHxPvfx/wEHiAyY5wPgq672BW6ff7/2YH3Eyp72eZAAAAAElFTkSuQmCC</y:Resource>
-      <y:Resource id="12" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAABLAAAASvCAYAAAAZoQOBAACAAElEQVR4Xuyd6ZLcOLKl5/2fbH7M&#13;
+      <y:Resource id="11" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAABLAAAASvCAYAAAAZoQOBAACAAElEQVR4Xuyd6ZLcOLKl5/2fbH7M&#13;
 YjZzbezeLkm5xb7nvkocHHcc4NAJRmRKVd3VVUnTETO4giAIuH90gP+t+5w+p3/l9CPoxDTc/Psv&#13;
 6nP6O0+xPH1UvzzFA0aFabg6lucPKh4w6vuP4/rVKZ6P4uofP35Jp6dGnvyN9OOEvndvo/rx4y3d&#13;
 oKTved4QtlHFY/zs9P77256wK2RJ/y4Kh+R2sVy50s5vr0nPad+oV9P3ou+mtx+q16zn7vX7i+nt&#13;
@@ -35409,7 +35383,7 @@ tX7vCBnH/zvg/T7s7LrF8cdbD2y7i+OH/d8gY+xI8Z0khtD/SXsBfd4G//m+K3ZTiv+xcO/dTtD2&#13
 Xwd6v6u0sNekE7DGuu1eF62Tj/+iKHh0T7ZB72uW8hBlpUc0Ne0sQV4Z2bafvN2BdMb0H+9tUv5P&#13;
 4t71r8duaU4Fpc7SfPY4zv90acTb4L+efvxNP94k/0awx/ev2TsB+9tnuvf7+Cf1rvjw+c/8+f8B&#13;
 Cr6eTUQmxc8AAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="13" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAtEAAALKCAYAAAD02A1fAACAAElEQVR4Xuy9+bcdxZGu3f//j/e7&#13;
+      <y:Resource id="12" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAtEAAALKCAYAAAD02A1fAACAAElEQVR4Xuy9+bcdxZGu3f//j/e7&#13;
 bUAI6Httt6/bgCTmWWBmjDFmnufBjGJGTK7vPCU94uUla5+jgTY0GWvFqqrMyIjIyKzMd+fOqvq3&#13;
 f5s0adKkST8ZXXbp4WUXt3xTyze3/KRJkyZNmjRp0qRJ50SXH77swOCyZa+47PLl0ksOLYcPXbpw&#13;
 Tn7LXPWnK5drjh5brr/2uuXYkaPLdddcu9x0w43L7bfettx1/M7lnj/fvdx79z0r33/vfSs/cN/9&#13;
@@ -40935,7 +40909,7 @@ mj2t2Snkln/653LrrbfWJzMym83Nj8THvBLbqQ0NDZXFQ4vKkiVLyvKly8qKFSvK6lXvVABnB4l1&#13
 b/5/Vwtglxvw6nplHjQCOLMtHEtP/vLDOm7K3b17d71Bj5libtIDiDf+6cPywQcflPfWra/tXLrk&#13;
 rbJ48eL6l37EfqZSqVQqlUqlUjeMlgDvi/9Q3n5r6Q8AP+ZlY6+XjoUB9jF9KpVKpX4Z/R+t2oW5&#13;
 MO+haQAAAABJRU5ErkJggg==</y:Resource>
-      <y:Resource id="14" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAYgAAAENCAYAAAAVPvJNAACAAElEQVR4Xuydh3cTV7f271/6rXXv&#13;
+      <y:Resource id="13" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAAYgAAAENCAYAAAAVPvJNAACAAElEQVR4Xuydh3cTV7f271/6rXXv&#13;
 e+/7kgIJJCSBhCSQAOmQQIDQe++99+LebVxw77ZsWZYlWbLN/s5zRls+3jNqtiRL8szyb40058zR&#13;
 yJKeZ/ap//Vf7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu7uZu&#13;
 7uZu7uZu7uZu7uZu7uZu7uZumdtWffgBffjxR/TBRx/Sfz5YRTL93x/bj/3r4w/og3Wf0Kq1a+jf&#13;
@@ -41829,7 +41803,7 @@ ro4PwVALeAlTPHwQZurTscQVMTerpAwTYIShVhze5Qx+rzfzigJv7OWujnK3f9lup52c7wFYkDJ5&#13
 d2Ve7stB2K6pAgwPUG31fqp0aeWu3gq3f5XLQxryq7meval60hDAe8B5saGnrvhx/mzkJYBA+vwP&#13;
 SbNQqjzK8Xtm+fdfXur3x9Q7aCrCvU/YD01CxfgcuY/gKb5JzX5nj1+PX49fj1+PX/8BLzwwZ8+u&#13;
 Pzw28f+g1/8Ptu9lh8bLRjYAAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="15" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAABVEAAAM4CAYAAADFy6J7AACAAElEQVR4Xuy9BXdVy5ru31/ijvG/&#13;
+      <y:Resource id="14" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAABVEAAAM4CAYAAADFy6J7AACAAElEQVR4Xuy9BXdVy5ru31/ijvG/&#13;
 t7tP9+0+ujcWEgJxT5AEElyCuweCu0twQiBohLi7u7u7uwL7nPsFnn+9NTPDSkU2i03TnD71jPEb&#13;
 75RateZcc82ZkWe99dY//ZOUlJSUlJSUlJSUlJTUD6GW//3PaPo//4qmfyZ+95l/+Tc0/Svjd/8+&#13;
 kX/7v2j6d8bvGP8m7Pud2p7Ff/8PNP7Hf6L6T39h/JnxE6r/zJb/PBbVdXX/HzXa8X0/K23/9LPS&#13;
@@ -48404,7 +48378,7 @@ s9vndjEuMao6QV5eYCgMXFQJ97EMKrWxbdhWtAERz6BdBq8J4EJz2B8YcgP7GPsb7wMuRjdvHsYa&#13
 neF8DqY7n42pzmdlMo0fP5ESE8fT2LFjjRR9/enWaDQajUaj0Wg0Go1Go9FoNO9F0L0bQ0KgyzeG&#13;
 hcA0HKGey8/H/XDgeTwEhRTZABXOYNSoeAOqnQFLalQ+hwPL4vlol4U5bnPltN2+3S4uogRQUY3K&#13;
 arSF+VgWcp3HDGW4ba99Zu8jjUbjnf8PVkAoAOjH7pQAAAAASUVORK5CYII=</y:Resource>
-      <y:Resource id="16" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAA3UAAAIeCAYAAAAcSiYNAACAAElEQVR4Xuy9CXxUZ724D9VWrUur&#13;
+      <y:Resource id="15" type="java.awt.image.BufferedImage" xml:space="preserve">iVBORw0KGgoAAAANSUhEUgAAA3UAAAIeCAYAAAAcSiYNAACAAElEQVR4Xuy9CXxUZ724D9VWrUur&#13;
 rfvuRasiNDMni4hNJhCykQQCDCQEAlkICZTSam3vvR/v//K73ivQBcpOWJJASxe62dLFrla96nWr&#13;
 1Wqr1brV1qpt7b6xzP/7TjIQ3vMmmUxmJuc953k+n+eTKknmnPecOXOenG3MGAAAAAAYFuFweJbj&#13;
 ON8SnxWfFu+U/69W/mms/r0AAAAAAADgISTgtooxkxJ23xM/r/8MAAAAAAAAeIDc3NxmPeQMHpHv&#13;
@@ -48993,6 +48967,48 @@ Zd8AAAAAAE3yj2TGVl2bKbrKzSWhHT1c9gUAAAAA0IbTZ0f2doXdGSZV9+YUYN1Lqq52xxmRxwcA&#13
 AAAAdIFeow9xxddMphjrMK6Q+4N/j2/i3Ik95TEBAAAAAF1mEv3yyKqfyeKsjWxzmanZ0cfKYwAA&#13;
 AAAASjQyO/JQk6jIFWXX5RRru8pWVxh+PK7rI2S7AAAAAIAeCqfCPeJUnRgnum6s/nVOAdeIf8TS&#13;
 fe5bUaLetmqtepJsBwCAYfE/Uhr8HEqSHPUAAAAASUVORK5CYII=</y:Resource>
+      <y:Resource id="16" type="java.awt.image.BufferedImage" xml:space="preserve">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</y:Resource>
     </y:Resources>
   </data>
 </graphml>
