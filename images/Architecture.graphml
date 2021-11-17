@@ -15,6 +15,25 @@
   <graph edgedefault="directed" id="G">
     <data key="d0" xml:space="preserve"/>
     <node id="n0">
+      <data key="d5"/>
+      <data key="d6">
+        <y:ShapeNode>
+          <y:Geometry height="30.0" width="100.19794242423586" x="2068.1853861397044" y="891.455052474488"/>
+          <y:Fill color="#FFFFFF" transparent="false"/>
+          <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="48.09897121211816" y="13.0">
+            <y:LabelModel>
+              <y:SmartNodeLabelModel distance="4.0"/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </y:ModelParameter>
+          </y:NodeLabel>
+          <y:Shape type="roundrectangle"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n1">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="144.39889320375573" width="784.0025806451613" x="1486.4158990513713" y="1320.5492506525318"/>
@@ -32,7 +51,7 @@
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n1">
+    <node id="n2">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="156.2195941554171" width="810.8976528256064" x="1471.4644063119492" y="1315.3103168817959"/>
@@ -43,7 +62,7 @@
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n2" yfiles.foldertype="group">
+    <node id="n3" yfiles.foldertype="group">
       <data key="d6">
         <y:ProxyAutoBoundsNode>
           <y:Realizers active="0">
@@ -68,8 +87,8 @@
           </y:Realizers>
         </y:ProxyAutoBoundsNode>
       </data>
-      <graph edgedefault="directed" id="n2:">
-        <node id="n2::n0" yfiles.foldertype="group">
+      <graph edgedefault="directed" id="n3:">
+        <node id="n3::n0" yfiles.foldertype="group">
           <data key="d4" xml:space="preserve"/>
           <data key="d6">
             <y:ProxyAutoBoundsNode>
@@ -97,8 +116,8 @@
               </y:Realizers>
             </y:ProxyAutoBoundsNode>
           </data>
-          <graph edgedefault="directed" id="n2::n0:">
-            <node id="n2::n0::n0">
+          <graph edgedefault="directed" id="n3::n0:">
+            <node id="n3::n0::n0">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="41.33437500000002" width="41.33437500000002" x="1766.3760360054368" y="1056.0448021782984"/>
@@ -109,7 +128,7 @@
                 </y:ImageNode>
               </data>
             </node>
-            <node id="n2::n0::n1">
+            <node id="n3::n0::n1">
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="133.20000000000005" width="215.0078740157481" x="1760.8166610054366" y="1053.0854997589438"/>
@@ -120,7 +139,7 @@
                 </y:ShapeNode>
               </data>
             </node>
-            <node id="n2::n0::n2">
+            <node id="n3::n0::n2">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="48.799999999999955" width="48.799999999999955" x="1766.3760360054368" y="1137.485499758944"/>
@@ -131,7 +150,7 @@
                 </y:ImageNode>
               </data>
             </node>
-            <node id="n2::n0::n3">
+            <node id="n3::n0::n3">
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="107.80955769164987" width="174.02330178573402" x="2078.338757351822" y="1078.475942067294"/>
@@ -142,7 +161,7 @@
                 </y:ShapeNode>
               </data>
             </node>
-            <node id="n2::n0::n4">
+            <node id="n3::n0::n4">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="48.799999999999955" width="48.799999999999955" x="2084.329548901612" y="1137.485499758944"/>
@@ -153,7 +172,7 @@
                 </y:ImageNode>
               </data>
             </node>
-            <node id="n2::n0::n5">
+            <node id="n3::n0::n5">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="33.245190743337844" width="33.245190743337844" x="1906.0643639131902" y="1144.412839871146"/>
@@ -164,7 +183,7 @@
                 </y:ImageNode>
               </data>
             </node>
-            <node id="n2::n0::n6">
+            <node id="n3::n0::n6">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="31.545061711079825" width="31.545061711079825" x="1939.309554656528" y="1146.112968903404"/>
@@ -175,7 +194,7 @@
                 </y:ImageNode>
               </data>
             </node>
-            <node id="n2::n0::n7">
+            <node id="n3::n0::n7">
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="107.80955769164987" width="174.02330178573402" x="1501.4644063119492" y="1078.4759420672938"/>
@@ -186,7 +205,7 @@
                 </y:ShapeNode>
               </data>
             </node>
-            <node id="n2::n0::n8">
+            <node id="n3::n0::n8">
               <data key="d6">
                 <y:ImageNode>
                   <y:Geometry height="48.799999999999955" width="48.799999999999955" x="1508.0131098790343" y="1137.485499758944"/>
@@ -199,7 +218,7 @@
             </node>
           </graph>
         </node>
-        <node id="n2::n1">
+        <node id="n3::n1">
           <data key="d6">
             <y:ImageNode>
               <y:Geometry height="63.5625" width="64.54973118279571" x="1501.4644063119492" y="1011.5935867575415"/>
@@ -212,7 +231,7 @@
         </node>
       </graph>
     </node>
-    <node id="n3">
+    <node id="n4">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="53.40100000000007" width="42.39385510204087" x="2232.285624736777" y="958.1779383200414"/>
@@ -223,7 +242,7 @@
         </y:ImageNode>
       </data>
     </node>
-    <node id="n4">
+    <node id="n5">
       <data key="d6">
         <y:SVGNode>
           <y:Geometry height="69.9489974975586" width="56.55509948730469" x="1840.0430482696581" y="871.4805537257087"/>
@@ -244,7 +263,7 @@
         </y:SVGNode>
       </data>
     </node>
-    <node id="n5">
+    <node id="n6">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="53.40100000000007" width="176.0078740157481" x="2077.346471236815" y="1343.3101071183696"/>
@@ -257,7 +276,7 @@
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n6">
+    <node id="n7">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="84.26242681666858" width="54.18247582490588" x="1841.2293601008575" y="1327.8793937100354"/>
@@ -268,7 +287,7 @@
         </y:ImageNode>
       </data>
     </node>
-    <node id="n7">
+    <node id="n8">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="43.582294530154286" width="43.582294530154286" x="1537.090737761049" y="1327.8793937100354"/>
@@ -283,7 +302,7 @@
         </y:ImageNode>
       </data>
     </node>
-    <node id="n8">
+    <node id="n9">
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="63.562500000000114" width="174.02330178573402" x="1501.4644063119492" y="1221.7478168817959"/>
@@ -295,7 +314,7 @@ Raspbee II</y:NodeLabel>
         </y:ShapeNode>
       </data>
     </node>
-    <node id="n9">
+    <node id="n10">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="25.766876621047395" width="83.33802143057505" x="1546.8070464895288" y="1223.7600259549981"/>
@@ -306,7 +325,7 @@ Raspbee II</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n10">
+    <node id="n11">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="81.37167968750009" width="81.43954597581326" x="2124.6306352567826" y="1226.838104436347"/>
@@ -318,7 +337,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n11">
+    <node id="n12">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="44.35491136861879" width="44.78976344086015" x="1580.6730322912033" y="1327.493085290803"/>
@@ -329,7 +348,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n12">
+    <node id="n13">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="29.427665948650315" width="42.883438854538724" x="1494.2072989065102" y="1340.6783588974297"/>
@@ -340,7 +359,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n13">
+    <node id="n14">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="35.706837129067516" width="58.976948219248584" x="1629.5216132238377" y="1340.5850603118824"/>
@@ -351,7 +370,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n14">
+    <node id="n15">
       <data key="d6">
         <y:ImageNode>
           <y:Geometry height="31.474270048826995" width="51.39248891736511" x="2198.0697965261043" y="1151.3894247171297"/>
@@ -362,7 +381,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <node id="n15">
+    <node id="n16">
       <data key="d5"/>
       <data key="d6">
         <y:ImageNode>
@@ -374,7 +393,7 @@ Tydom</y:NodeLabel>
         </y:ImageNode>
       </data>
     </node>
-    <edge id="e0" source="n2::n0::n3" target="n10">
+    <edge id="e0" source="n3::n0::n3" target="n11">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -388,7 +407,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e1" source="n10" target="n0">
+    <edge id="e1" source="n11" target="n1">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="286.93321887073694" ty="-72.206095141187"/>
@@ -398,7 +417,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e2" source="n2::n0::n7" target="n9">
+    <edge id="e2" source="n3::n0::n7" target="n10">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -409,7 +428,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e3" source="n8" target="n0">
+    <edge id="e3" source="n9" target="n1">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="14.559124156069402" tx="-289.9411321691357" ty="-72.22467578634792"/>
@@ -420,7 +439,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="n2::n0::e0" source="n2::n0::n1" target="n2::n0::n3">
+    <edge id="n3::n0::e0" source="n3::n0::n1" target="n3::n0::n3">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.5149636743936981" sy="12.695221154175215" tx="0.0" ty="0.0"/>
@@ -432,7 +451,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="n2::n0::e1" source="n2::n0::n1" target="n2::n0::n7">
+    <edge id="n3::n0::e1" source="n3::n0::n1" target="n3::n0::n7">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-3.799201823501903" sy="12.695221154174988" tx="0.0" ty="0.0"/>
@@ -444,7 +463,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e4" source="n4" target="n2::n0::n1">
+    <edge id="e4" source="n5" target="n3::n0::n1">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -456,7 +475,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e5" source="n2::n0::n1" target="n0">
+    <edge id="e5" source="n3::n0::n1" target="n1">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="-10.096591360641582" ty="-72.18751449602564"/>
@@ -468,7 +487,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e6" source="n2::n0::n3" target="n10">
+    <edge id="e6" source="n3::n0::n3" target="n11">
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-5.0" sy="0.0" tx="-5.000000000000227" ty="-2.2737367544323206E-13"/>
@@ -479,25 +498,25 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e7" source="n2::n0::n1" target="n15">
+    <edge id="e7" source="n3::n0::n1" target="n0">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="23.701141117126213" sy="-13.020703125002456" tx="-4.698023343357226" ty="3.896435502097838"/>
+          <y:Path sx="23.701141117126213" sy="-13.020703125002456" tx="0.0" ty="14.990234375"/>
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.25" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="67.49770528440376" xml:space="preserve" y="-58.033092002427566">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="12.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="23.79296875" x="68.57663602278876" xml:space="preserve" y="-35.94871853351515">443<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/></y:LabelModel><y:ModelParameter><y:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="32.44847894751679" distanceToCenter="true" position="right" ratio="0.2865418736042956" segment="-1"/></y:ModelParameter><y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.25" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="70.04228937364587" xml:space="preserve" y="-55.69967553873266">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="12.0" fontFamily="Consolas" fontSize="12" fontStyle="italic" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="23.79296875" x="65.23647011359026" xml:space="preserve" y="-29.207240511917917">443<y:LabelModel><y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/></y:LabelModel><y:ModelParameter><y:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="32.44847894751679" distanceToCenter="true" position="right" ratio="0.2865418736042956" segment="-1"/></y:ModelParameter><y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
     </edge>
-    <edge id="e8" source="n15" target="n4">
+    <edge id="e8" source="n0" target="n5">
       <data key="d10">
         <y:PolyLineEdge>
-          <y:Path sx="-39.951805512280785" sy="0.0" tx="0.0" ty="0.0"/>
+          <y:Path sx="-50.09225774369361" sy="0.0" tx="0.0" ty="0.0"/>
           <y:LineStyle color="#0000FF" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#0000FF" verticalTextPosition="bottom" visible="true" width="34.640625" x="-108.18437947685743" xml:space="preserve" y="1.9999743494879567">SMS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#0000FF" verticalTextPosition="bottom" visible="true" width="34.640625" x="-103.0718560985415" xml:space="preserve" y="1.9999743494879567">SMS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
