@@ -20,7 +20,7 @@ La page firmware devrait présenter les informations sur le firmware de la passe
 ### Logs
 
 La lecture des logs du conteneur se fait via la commande : 
-`docker logs docker logs docker_deconz_1`
+`docker logs docker_deconz_1`
 
 En lisant les logs, il est possible de lire les lignes suivantes : 
 ```
