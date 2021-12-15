@@ -36,7 +36,7 @@ Dans ce cas, il peut être utile de mettre à jour le firmware de la carte Raspb
 
 ### Mise à jour du firmware
 
-La procédure est issue de la procédure décrite sur [marthoc](https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware)
+La procédure est issue de la procédure décrite sur [deconz-docker](https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware)
 
 Pour cela, exécuter les commandes suivantes :
 
