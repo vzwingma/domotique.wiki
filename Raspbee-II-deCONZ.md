@@ -38,6 +38,8 @@ Dans ce cas, il peut être utile de mettre à jour le firmware de la carte Raspb
 
 La procédure est issue de la procédure décrite sur [deconz-docker](https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware)
 
+Et la liste des Firmwares disponible est ici : [firmware](http://deconz.dresden-elektronik.de/deconz-firmware/)
+
 Pour cela, exécuter les commandes suivantes :
 
 - `docker stop docker_deconz_1`
