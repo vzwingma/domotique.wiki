@@ -43,8 +43,7 @@ Et la liste des Firmwares disponible est ici : [firmware](http://deconz.dresden-
 Pour cela, exécuter les commandes suivantes :
 
 - `docker stop docker_deconz_1`
-- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0  -v /lib/modules:/lib/modules -v /sys:/sys marthoc/deconz`
-
+- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0 -v /lib/modules:/lib/modules -v /sys:/sys deconzcommunity/deconz`
 ```
 -------------------------------------------------------------------
 
