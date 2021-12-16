@@ -20,7 +20,7 @@ La page firmware devrait présenter les informations sur le firmware de la passe
 ### Logs
 
 La lecture des logs du conteneur se fait via la commande : 
-`docker logs docker logs docker_deconz_1`
+`docker logs docker_deconz_1`
 
 En lisant les logs, il est possible de lire les lignes suivantes : 
 ```
@@ -36,13 +36,14 @@ Dans ce cas, il peut être utile de mettre à jour le firmware de la carte Raspb
 
 ### Mise à jour du firmware
 
-La procédure est issue de la procédure décrite sur [marthoc](https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware)
+La procédure est issue de la procédure décrite sur [deconz-docker](https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware)
+
+Et la liste des Firmwares disponible est ici : [firmware](http://deconz.dresden-elektronik.de/deconz-firmware/)
 
 Pour cela, exécuter les commandes suivantes :
 
 - `docker stop docker_deconz_1`
-- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0  -v /lib/modules:/lib/modules -v /sys:/sys marthoc/deconz`
-
+- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0 -v /lib/modules:/lib/modules -v /sys:/sys deconzcommunity/deconz`
 ```
 -------------------------------------------------------------------
 
