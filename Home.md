@@ -14,7 +14,7 @@ Cette installation domotique composée de plusieurs modules :
    1. [Scripts DzVents LUA](wiki/Domoticz-Scripts-DzVents)
    2. [Fonctions globales LUA](wiki/Domoticz-Global-LUA)
 2. [Passerelle Tydom](wiki/Tydom-Passerelle) qui fait la passerelle entre l'application de domotique et la box Tydom
-3. [Passerelle deCONZ](wiki/RaspbeeII-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway RaspbeeII
+3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway RaspbeeII
 
 -- [Deprecié]
 -- 2. [Interface radio](wiki/_Module-Radio)
