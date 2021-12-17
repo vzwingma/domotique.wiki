@@ -17,10 +17,11 @@ Le système central est exécuté autour de l'application Domoticz.
 
 ## Modules applicatifs
 - [Domoticz](https://github.com/vzwingma/domotique/wiki/Domoticz) pour la gestion des équipements, des scénarios et des événements
+
+Les événements et les scénarios de Domoticz sont exécutés par des [scripts DzVents](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-DzVents)
+
 - [Bridge Tydom](https://github.com/vzwingma/domotique/tree/master/tydom-bridge), une application NodeJS qui fait l'interface avec les API de la box Tydom
 - [Gateway deCONZ](https://phoscon.de/en/raspbee2/install#docker), une application Phoscon qui fait l'interface avec le composant [Raspbee II](https://phoscon.de/en/raspbee2), qui communique avec les équipements Zigbee, notamment les ampoules Philips Hue
 
 ## Module technique
 - [Watchtower](wiki/watchtower), le composant surveille les mises à jour des images docker sur [dockerHub](https://hub.docker.com/) et mets à jour les conteneurs en conséquence
-
-Les événements et les scénarios de Domoticz sont exécutés par des [scripts DzVents](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-DzVents)
