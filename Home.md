@@ -14,9 +14,14 @@ Cette installation domotique composée de plusieurs modules :
    1. [Scripts DzVents LUA](wiki/Domoticz-Scripts-DzVents)
    2. [Fonctions globales LUA](wiki/Domoticz-Global-LUA)
 2. [Passerelle Tydom](wiki/Tydom-Passerelle) qui fait la passerelle entre l'application de domotique et la box Tydom
-3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway RaspbeeII
+3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway Raspbee II
+4. [WatchTower](wiki/WatchTower) qui surveille et exécute la mise à jour des versions des images Docker
+
 
 -- [Deprecié]
--- 2. [Interface radio](wiki/_Module-Radio)
--- 3. [Interface Température et humidité](wiki/_Module-Température)
--- 4. [Interface capteur de présence](wiki/_Module-PIR)
+
+-- 5. [Interface radio](wiki/_Module-Radio)
+
+-- 6. [Interface Température et humidité](wiki/_Module-Température)
+
+-- 7. [Interface capteur de présence](wiki/_Module-PIR)
