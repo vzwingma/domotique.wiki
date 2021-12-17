@@ -3,7 +3,7 @@
 Le système de domotique est basée sur
 - un [Raspberry Pi 3 b](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi) 
     - Une passerelle [Raspbee2](https://phoscon.de/en/raspbee2/), branché sur les connecteurs GPIO du Pi, et qui permet de communiquer avec les équipements en Zigbee
-    - Les [composants applicatifs](https://github.com/vzwingma/domotique/wiki/Architecture#modules-applicatifs) sont déployées sous forme d'[images docker](https://hub.docker.com/u/vzwingmadomatic/), par [docker-compose](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml)
+    - Les [composants applicatifs](https://github.com/vzwingma/domotique/wiki/Architecture#modules-applicatifs) sont déployées sous forme d'[images docker](https://hub.docker.com/u/vzwingmadomatic/), par [docker-compose](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml). La mise à jour automatique des images docker est supervisée et exécutée par [WatchTower](wiki/watchtower)
 - une box [Tydom](https://www.deltadore.fr/domotique/pilotage-maison-connectee/box-domotique/tydom-1-0-ref-6700103), qui permet de communiquer avec les équipements DeltaDore de l'appartement
 
 
