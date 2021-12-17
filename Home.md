@@ -15,7 +15,7 @@ Cette installation domotique composée de plusieurs modules :
    2. [Fonctions globales LUA](wiki/Domoticz-Global-LUA)
 2. [Passerelle Tydom](wiki/Tydom-Passerelle) qui fait la passerelle entre l'application de domotique et la box Tydom
 3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway Raspbee II
-4. [WatchTower](wiki/WatchTower) qui surveille et exécute la mise à jour des versions des images Docker
+4. [WatchTower](wiki/Docker#watch-tower) qui surveille et exécute la mise à jour des versions des images Docker
 
 
 -- [Deprecié]
