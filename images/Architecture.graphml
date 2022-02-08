@@ -561,9 +561,9 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
-          <y:LineStyle color="#0000FF" type="line" width="1.0"/>
+          <y:LineStyle color="#3366FF" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#0000FF" verticalTextPosition="bottom" visible="true" width="97.734375" x="-135.56373417631949" xml:space="preserve" y="1.9999976101928496">Notification 
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.234375" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#3366FF" verticalTextPosition="bottom" visible="true" width="97.734375" x="-135.56373417631949" xml:space="preserve" y="1.9999976101928496">Notification 
 Signal<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
