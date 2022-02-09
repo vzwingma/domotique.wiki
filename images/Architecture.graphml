@@ -245,9 +245,9 @@
               <data key="d6">
                 <y:ShapeNode>
                   <y:Geometry height="107.80955769164987" width="174.02330178573402" x="2654.8576249762787" y="918.2352444866484"/>
-                  <y:Fill color="#BBDBE7" transparent="false"/>
-                  <y:BorderStyle color="#1B81A5" raised="false" type="line" width="2.0"/>
-                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#135C76" verticalTextPosition="bottom" visible="true" width="56.359375" x="58.83196339286724" xml:space="preserve" y="10.0">Frontal</y:NodeLabel>
+                  <y:Fill color="#C0C0C0" transparent="false"/>
+                  <y:BorderStyle color="#A3A3A3" raised="false" type="line" width="2.0"/>
+                  <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="10.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#5B5B5B" verticalTextPosition="bottom" visible="true" width="56.359375" x="58.83196339286724" xml:space="preserve" y="10.0">Frontal</y:NodeLabel>
                   <y:Shape type="roundrectangle"/>
                 </y:ShapeNode>
               </data>
@@ -539,7 +539,7 @@ MQTT<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angle
           <y:LineStyle color="#FF0000" type="line" width="1.0"/>
           <y:Arrows source="none" target="standard"/>
           <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="45.9921875" x="-47.99229639647956" xml:space="preserve" y="42.94641335114375">HTTPS<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
-          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.75" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="30.390625" x="-32.390733896479105" xml:space="preserve" y="65.05695440717727">8243<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
+          <y:EdgeLabel alignment="center" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Consolas" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="16.0" horizontalTextPosition="center" iconTextGap="4" modelName="side_slider" preferredPlacement="anywhere" ratio="0.5" textColor="#FF0000" verticalTextPosition="bottom" visible="true" width="30.390625" x="1.9998911035208948" xml:space="preserve" y="46.75500710114375">8243<y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute" angleRotationOnRightSide="co" distance="-1.0" frozen="true" placement="anywhere" side="anywhere" sideReference="relative_to_edge_flow"/></y:EdgeLabel>
           <y:BendStyle smoothed="false"/>
         </y:PolyLineEdge>
       </data>
