@@ -360,7 +360,7 @@ Raspbee II</y:NodeLabel>
     <node id="n9">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="29.427665948650315" width="42.883438854538724" x="2367.755976762345" y="1357.7698020168582"/>
+          <y:Geometry height="29.427665948650315" width="42.883438854538724" x="2375.9479767623448" y="1361.297003855139"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="19.441719427269163" y="33.42766594865043"/>
@@ -371,7 +371,7 @@ Raspbee II</y:NodeLabel>
     <node id="n10">
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="35.706837129067516" width="58.976948219248584" x="2503.0702910796726" y="1357.6765034313112"/>
+          <y:Geometry height="35.706837129067516" width="58.976948219248584" x="2501.2275756168838" y="1357.6765034313112"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="27.48847410962435" y="39.70683712906748"/>
@@ -439,7 +439,7 @@ Tydom</y:NodeLabel>
       <data key="d5"/>
       <data key="d6">
         <y:ImageNode>
-          <y:Geometry height="62.07999999999993" width="62.07999999999993" x="2436.140616199991" y="1344.9708368294641"/>
+          <y:Geometry height="62.07999999999993" width="62.07999999999993" x="2428.9894956168837" y="1344.9708368294641"/>
           <y:Fill color="#CCCCFF" transparent="false"/>
           <y:BorderStyle color="#000000" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Century Gothic" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="23.6171875" horizontalTextPosition="center" iconTextGap="4" modelName="sandwich" modelPosition="s" textColor="#EEEEEE" verticalTextPosition="bottom" visible="true" width="160.59375" x="-49.256875000000036" xml:space="preserve" y="62.07999999999993">Equipements ZigBee</y:NodeLabel>
