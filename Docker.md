@@ -21,3 +21,6 @@ Les paramètres sont :
 * Intervalle de supervision (en seconde)
 
      - `WATCHTOWER_POLL_INTERVAL = 60`
+
+# Proxy HTTPD 
+Le proxy est déployé en amont des modules Domoticz pour protéger l'accès depuis Internet. Les appels sont filtrés pour n'autoriser que les accès de nos téléphones.
