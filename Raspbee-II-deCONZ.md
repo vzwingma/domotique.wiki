@@ -108,3 +108,7 @@ flashing 164241 bytes: |=================|
 Il ne reste plus qu'à redémarrer le conteneur 
 
 - `docker start docker_deconz_1`
+
+# Installation du plugin dans DomoticZ
+
+La procédure est décrite [ici](https://github.com/vzwingma/domotique/wiki/Domoticz#deconz)
