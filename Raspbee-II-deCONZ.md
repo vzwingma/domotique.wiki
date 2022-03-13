@@ -111,4 +111,4 @@ Il ne reste plus qu'à redémarrer le conteneur
 
 # Installation du plugin dans DomoticZ
 
-La procédure est décrite [ici](https://github.com/vzwingma/domotique/wiki/Domoticz#deconz)
+La procédure est décrite [ici](https://github.com/vzwingma/domotique/wiki/Domoticz#deconz---configuration)
