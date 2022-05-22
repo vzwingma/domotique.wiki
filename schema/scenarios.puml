@@ -1,7 +1,9 @@
-@startuml "Scénarios Domoticz"
+@startuml "ScenariosDomoticz"
 start
 !theme lightgray
 skinparam ConditionEndStyle hline
+
+Title "Scénarios Domoticz"
 
 ' ******* Scénario Init ********
 partition "**Scénario 0** - Préparation Chauffage" {
@@ -119,20 +121,10 @@ partition "**Scénario 3** - Soirée" {
   partition "Gestion des Volets" {
 
     switch (Mode domicile ?)
-    case (Normal)
-      if (Présence domicile) then (présent)
+    case (Normal ou Vacances)
         :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
-      else (absent) 
-        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
-      endif
     case (Eté)
-      :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_ete</font></i>;
-    case (Vacs)
-      if (Présence domicile) then (présent)
-        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
-      else (absent) 
-        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
-      endif
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_ete</font></i>;
     endswitch
     :Fermeture des volets <u>au maximum à</u> <b><i>%Volet</i></b> (individuellement);
   }
@@ -165,8 +157,7 @@ partition "**Scénario 4** - Nuit 2" {
 
   note right 
     1h en semaine
-    **ET**
-    3h du matin
+    3h les week-ends
   end note
 
   :Extinction de toutes les lumières;
