@@ -16,7 +16,7 @@ Cette installation domotique composée de plusieurs modules :
 2. [Passerelle Tydom](wiki/Tydom-Passerelle) qui fait la passerelle entre l'application de domotique et la box Tydom
 3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway Raspbee II
 4. [WatchTower](wiki/Docker#watch-tower) qui surveille et exécute la mise à jour des versions des images Docker
-5. [Proxy HTTPD](wiki/Docker#httpd) qui sert de proxy à l'accès externe (via Internet) pour intercepter les requêtes et valider que les requêtes proviennent bien des équipements autorisés
+5. [Proxy HTTPD](wiki/Docker#proxy-httpd) qui sert de proxy à l'accès externe (via Internet) pour intercepter les requêtes et valider que les requêtes proviennent bien des équipements autorisés
 
 -- [Deprecié]
 
