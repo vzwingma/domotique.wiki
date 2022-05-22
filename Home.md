@@ -1,6 +1,6 @@
 # Gestion domotique
 
-Cette installation domotique composée de plusieurs modules : 
+L'installation domotique est composée de plusieurs modules : 
 
 ![Architecture ](https://github.com/vzwingma/domotique/wiki/images/Architecture.png)
 
