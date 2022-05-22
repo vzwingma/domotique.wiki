@@ -1,0 +1,796 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="2779.1667px" preserveAspectRatio="none" style="width:1922px;height:2779px;background:#00000000;" version="1.1" viewBox="0 0 1922 2779" width="1922.9167px" zoomAndPan="magnify"><defs><linearGradient id="g1hhy0tlnnv0sh0" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#5C85AD"/><stop offset="100%" stop-color="#336699"/></linearGradient><linearGradient id="g1hhy0tlnnv0sh1" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#D2D2D2"/><stop offset="100%" stop-color="#A8A8A8"/></linearGradient><linearGradient id="g1hhy0tlnnv0sh2" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#F3F3F3"/><stop offset="100%" stop-color="#E2E2E2"/></linearGradient></defs><g><ellipse cx="957.2917" cy="20.8333" fill="#336699" rx="10.4167" ry="10.4167" style="stroke:none;stroke-width:1.0416666666666667;"/><rect height="272.0907" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="587.5" x="748.9583" y="41.6667"/><path d="M1020.8333,41.6667 L1020.8333,73.5514 L1010.4167,83.9681 L748.9583,83.9681 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="762.5" y="68.2638">Scénario 0</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="159.375" x="843.75" y="68.2638">- Préparation Chauffage</text><path d="M1180.2083,168.809 L1180.2083,234.1248 L1315.625,234.1248 L1315.625,179.2257 L1305.2083,168.809 L1180.2083,168.809 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1305.2083,168.809 L1305.2083,179.2257 L1315.625,179.2257 L1305.2083,168.809 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="92.7083" x="1196.875" y="198.4914">7h en semaine.</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="90.625" x="1196.875" y="215.5243">8h le week-end</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="901.5625,101.6764,1013.0208,101.6764,1025.5208,119.2993,1013.0208,136.9222,901.5625,136.9222,889.0625,119.2993,901.5625,101.6764" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="911.9792" y="123.9878">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="840.1042" y="106.3649">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="1035.9375" y="106.3649">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="169.7917" x="769.7917" y="147.3389"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="786.4583" y="177.5798">T°</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="798.9583" y="177.5798">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="116.6667" x="806.25" y="176.5727">param_temp_matin</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="198.9583" x="960.4167" y="147.3389"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="977.0833" y="177.5798">T°</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="989.5833" y="177.5798">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="145.8333" x="996.875" y="176.5727">param_temp_matin_abs</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="190.625" x="861.9792" y="252.2013"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="141.6667" x="878.6458" y="281.8441">Réglage du thermostat à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="1023.4375" y="281.8441">T°</text><rect height="449.9837" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="563.0208" x="754.1667" y="324.174"/><path d="M916.6667,324.174 L916.6667,356.0588 L906.25,366.4754 L754.1667,366.4754 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="767.7083" y="350.7711">Scénario 1</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="50" x="848.9583" y="350.7711">- Réveil</text><path d="M1146.3542,578.89 L1146.3542,644.2057 L1296.3542,644.2057 L1296.3542,589.3066 L1285.9375,578.89 L1146.3542,578.89 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1285.9375,578.89 L1285.9375,589.3066 L1296.3542,589.3066 L1285.9375,578.89 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="107.2917" x="1163.0208" y="608.5724">8h15 en semaine.</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="105.2083" x="1163.0208" y="625.6053">9h50 le week-end</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="908.8542,455.8024,1005.7292,455.8024,1018.2292,473.4253,1005.7292,491.0482,908.8542,491.0482,896.3542,473.4253,908.8542,455.8024" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="76.0417" x="919.2708" y="478.1138">Mode domicile?</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="211.4583" x="775" y="536.7106"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="791.6667" y="566.9515">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="831.25" y="566.9515">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="131.25" x="838.5417" y="565.9444">param_volet_reveil</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="80.5013" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="180.2083" x="790.625" y="622.8231"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="102.0833" x="807.2917" y="652.4658">Ouverture du volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="88.5417" x="807.2917" y="668.1885">Chambre Nous</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" text-decoration="underline" textLength="72.9167" x="810.4167" y="683.9111">au minimum</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="886.4583" y="683.9111">à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="42.7083" x="896.875" y="683.9111">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="11.4583" x="942.7083" y="683.9111">%</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="957.2917,713.741,957.2917,713.741,969.7917,726.241,957.2917,738.741,957.2917,738.741,944.7917,726.241,957.2917,713.741" style="stroke:#A8A8A8;stroke-width:1.5625;"/><polygon fill="url(#g1hhy0tlnnv0sh1)" points="901.5625,384.1838,1013.0208,384.1838,1025.5208,401.8066,1013.0208,419.4295,901.5625,419.4295,889.0625,401.8066,901.5625,384.1838" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="971.875" y="441.7409">présent</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="911.9792" y="406.4952">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="1035.9375" y="388.8723">absent</text><rect height="498.3398" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="1900" x="11.4583" y="784.5744"/><path d="M168.75,784.5744 L168.75,816.4591 L158.3333,826.8758 L11.4583,826.8758 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="25" y="811.1715">Scénario 2</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="44.7917" x="106.25" y="811.1715">- Matin</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="908.8542,844.5841,1005.7292,844.5841,1018.2292,862.207,1005.7292,879.8299,908.8542,879.8299,896.3542,862.207,908.8542,844.5841" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="76.0417" x="919.2708" y="866.8955">Mode domicile?</text><rect height="279.2969" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="671.875" x="21.875" y="920.284"/><path d="M197.9167,920.284 L197.9167,952.1688 L187.5,962.5854 L21.875,962.5854 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="85.4167" x="35.4167" y="946.8811">Scénario 2a</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="55.2083" x="125" y="946.8811">- Normal</text><path d="M513.5417,1047.4264 L513.5417,1112.7421 L672.9167,1112.7421 L672.9167,1057.843 L662.5,1047.4264 L513.5417,1047.4264 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M662.5,1047.4264 L662.5,1057.843 L672.9167,1057.843 L662.5,1047.4264 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="103.125" x="530.2083" y="1077.1088">8h30 en semaine</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="116.6667" x="530.2083" y="1094.1416">10h00 en week-end</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="200.5208,980.2938,311.9792,980.2938,324.4792,997.9167,311.9792,1015.5396,200.5208,1015.5396,188.0208,997.9167,200.5208,980.2938" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="210.9375" y="1002.6052">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="139.0625" y="984.9823">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="334.8958" y="984.9823">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="204.1667" x="34.375" y="1025.9562"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="51.0417" y="1056.1971">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="90.625" y="1056.1971">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="123.9583" x="97.9167" y="1055.19">param_volet_matin</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="233.3333" x="259.375" y="1025.9562"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="276.0417" y="1056.1971">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="315.625" y="1056.1971">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="153.125" x="322.9167" y="1055.19">param_volet_matin_abs</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="206.25" x="153.125" y="1130.8187"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="127.0833" x="169.7917" y="1160.4614">Ouverture des volets à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="42.7083" x="300" y="1160.4614">%Volet</text><rect height="314.7135" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="472.9167" x="714.5833" y="920.284"/><path d="M867.7083,920.284 L867.7083,952.1688 L857.2917,962.5854 L714.5833,962.5854 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="86.4583" x="728.125" y="946.8811">Scénario 2b</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="31.25" x="818.75" y="946.8811">- Eté</text><path d="M1002.0833,1083.9823 L1002.0833,1132.2652 L1166.6667,1132.2652 L1166.6667,1094.399 L1156.25,1083.9823 L1002.0833,1083.9823 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1156.25,1083.9823 L1156.25,1094.399 L1166.6667,1094.399 L1156.25,1083.9823 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="121.875" x="1018.75" y="1113.6648">10h00 tous les jours</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="233.3333" x="735.4167" y="1051.9124"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="752.0833" y="1082.1533">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="791.6667" y="1082.1533">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="153.125" x="798.9583" y="1081.1462">param_volet_matin_ete</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="206.25" x="748.9583" y="1138.0249"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="127.0833" x="765.625" y="1167.6676">Ouverture des volets à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="42.7083" x="895.8333" y="1167.6676">%Volet</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="796.3542,980.2938,907.8125,980.2938,920.3125,997.9167,907.8125,1015.5396,796.3542,1015.5396,783.8542,997.9167,796.3542,980.2938" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="866.6667" y="1037.851">présent</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="806.7708" y="1002.6052">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="930.7292" y="984.9823">absent</text><rect height="279.2969" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="692.7083" x="1208.3333" y="920.284"/><path d="M1403.125,920.284 L1403.125,952.1688 L1392.7083,962.5854 L1208.3333,962.5854 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="85.4167" x="1221.875" y="946.8811">Scénario 2c</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="73.9583" x="1311.4583" y="946.8811">- Vacances</text><path d="M1715.625,1047.4264 L1715.625,1112.7421 L1880.2083,1112.7421 L1880.2083,1057.843 L1869.7917,1047.4264 L1715.625,1047.4264 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1869.7917,1047.4264 L1869.7917,1057.843 L1880.2083,1057.843 L1869.7917,1047.4264 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="121.875" x="1732.2917" y="1077.1088">10h00 tous les jours</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="68.75" x="1732.2917" y="1094.1416">+/- 30 mins</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="1397.1354,980.2938,1508.5938,980.2938,1521.0938,997.9167,1508.5938,1015.5396,1397.1354,1015.5396,1384.6354,997.9167,1397.1354,980.2938" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="1407.5521" y="1002.6052">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="1335.6771" y="984.9823">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="1531.5104" y="984.9823">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="204.1667" x="1229.1667" y="1025.9562"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="1245.8333" y="1056.1971">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="1285.4167" y="1056.1971">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="123.9583" x="1292.7083" y="1055.19">param_volet_matin</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="240.625" x="1454.1667" y="1025.9562"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="1470.8333" y="1056.1971">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="1510.4167" y="1056.1971">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="160.4167" x="1517.7083" y="1055.19">param_volet_matin_vacs</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="206.25" x="1349.7396" y="1130.8187"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="127.0833" x="1366.4063" y="1160.4614">Ouverture des volets à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="42.7083" x="1496.6146" y="1160.4614">%Volet</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="957.2917,1245.4142,957.2917,1245.4142,969.7917,1257.9142,957.2917,1270.4142,957.2917,1270.4142,944.7917,1257.9142,957.2917,1245.4142" style="stroke:#A8A8A8;stroke-width:1.5625;"/><rect height="762.0982" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="1382.2917" x="338.0208" y="1293.3309"/><path d="M502.6042,1293.3309 L502.6042,1325.2157 L492.1875,1335.6323 L338.0208,1335.6323 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="351.5625" y="1319.928">Scénario 3</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="52.0833" x="432.8125" y="1319.928">- Soirée</text><path d="M1576.5625,1691.9963 L1576.5625,1757.312 L1699.4792,1757.312 L1699.4792,1702.4129 L1689.0625,1691.9963 L1576.5625,1691.9963 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1689.0625,1691.9963 L1689.0625,1702.4129 L1699.4792,1702.4129 L1689.0625,1691.9963 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="78.125" x="1593.2292" y="1721.6787">45 min après</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="80.2083" x="1593.2292" y="1738.7115">le crépuscule</text><rect fill="#FFFFFF" height="286.5885" style="stroke:#000000;stroke-width:2.0833333333333335;" width="320.8333" x="803.125" y="1346.049"/><path d="M988.5417,1346.049 L988.5417,1377.9338 L978.125,1388.3504 L803.125,1388.3504 " fill="none" style="stroke:#000000;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="154.1667" x="816.6667" y="1372.6461">(Gestion des Lumières)</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="251.0417" x="831.7708" y="1477.6774"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="50" x="848.4375" y="1507.9183">%Lampe</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="898.4375" y="1507.9183">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="160.4167" x="905.7292" y="1506.9112">param_lampe_salon_soir</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="266.6667" x="823.9583" y="1548.1649"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="71.875" x="840.625" y="1577.8076">Allumage de</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="92.7083" x="915.625" y="1577.8076">Lampe du salon</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="1011.4583" y="1577.8076">à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="52.0833" x="1021.875" y="1577.8076">%Lampe</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="901.5625,1406.0588,1013.0208,1406.0588,1025.5208,1423.6816,1013.0208,1441.3045,901.5625,1441.3045,889.0625,1423.6816,901.5625,1406.0588" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="971.875" y="1463.6159">présent</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="911.9792" y="1428.3702">Présence domicile</text><rect fill="#FFFFFF" height="399.8749" style="stroke:#000000;stroke-width:2.0833333333333335;" width="1217.7083" x="348.4375" y="1643.0542"/><path d="M514.0625,1643.0542 L514.0625,1674.939 L503.6458,1685.3556 L348.4375,1685.3556 " fill="none" style="stroke:#000000;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="134.375" x="361.9792" y="1669.6513">(Gestion des Volets)</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="907.2917,1703.064,1007.2917,1703.064,1019.7917,1720.6868,1007.2917,1738.3097,907.2917,1738.3097,894.7917,1720.6868,907.2917,1703.064" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="79.1667" x="917.7083" y="1725.3754">Mode domicile ?</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="528.125,1800.6399,639.5833,1800.6399,652.0833,1818.2627,639.5833,1835.8856,528.125,1835.8856,515.625,1818.2627,528.125,1800.6399" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="538.5417" y="1822.9513">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="466.6667" y="1805.3284">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="662.5" y="1805.3284">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="196.875" x="369.2708" y="1846.3023"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="385.9375" y="1876.5432">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="425.5208" y="1876.5432">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="116.6667" x="432.8125" y="1875.5361">param_volet_soir</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="226.0417" x="586.9792" y="1846.3023"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="603.6458" y="1876.5432">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="643.2292" y="1876.5432">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="145.8333" x="650.5208" y="1875.5361">param_volet_soir_abs</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="226.0417" x="844.2708" y="1800.6399"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="860.9375" y="1830.8807">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="900.5208" y="1830.8807">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="145.8333" x="907.8125" y="1829.8737">param_volet_soir_ete</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="1260.4167,1800.6399,1371.875,1800.6399,1384.375,1818.2627,1371.875,1835.8856,1260.4167,1835.8856,1247.9167,1818.2627,1260.4167,1800.6399" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="1270.8333" y="1822.9513">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="1198.9583" y="1805.3284">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="1394.7917" y="1805.3284">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="196.875" x="1101.5625" y="1846.3023"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="1118.2292" y="1876.5432">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="1157.8125" y="1876.5432">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="116.6667" x="1165.1042" y="1875.5361">param_volet_soir</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="226.0417" x="1319.2708" y="1846.3023"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="39.5833" x="1335.9375" y="1876.5432">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="1375.5208" y="1876.5432">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="145.8333" x="1382.8125" y="1875.5361">param_volet_soir_abs</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="957.2917,1935.5398,957.2917,1935.5398,969.7917,1948.0398,957.2917,1960.5398,957.2917,1960.5398,944.7917,1948.0398,957.2917,1935.5398" style="stroke:#A8A8A8;stroke-width:1.5625;"/><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="393.75" x="760.4167" y="1981.3731"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="120.8333" x="777.0833" y="2011.0158">Fermeture des volets</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" text-decoration="underline" textLength="85.4167" x="901.0417" y="2011.0158">au maximum à</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="0" x="989.5833" y="2011.0158"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-style="italic" font-weight="bold" lengthAdjust="spacing" textLength="42.7083" x="989.5833" y="2011.0158">%Volet</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="102.0833" x="1035.4167" y="2011.0158">(individuellement)</text><rect height="453.6662" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="628.125" x="745.8333" y="2065.8457"/><path d="M892.7083,2065.8457 L892.7083,2097.7305 L882.2917,2108.1472 L745.8333,2108.1472 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="759.375" y="2092.4428">Scénario 4</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="34.375" x="840.625" y="2092.4428">- Nuit</text><path d="M1183.3333,2274.9217 L1183.3333,2340.2374 L1353.125,2340.2374 L1353.125,2285.3383 L1342.7083,2274.9217 L1183.3333,2274.9217 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1342.7083,2274.9217 L1342.7083,2285.3383 L1353.125,2285.3383 L1342.7083,2274.9217 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="95.8333" x="1200" y="2304.6041">23h en semaine</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="127.0833" x="1200" y="2321.637">23h59 les week-ends</text><rect fill="#FFFFFF" height="121.5658" style="stroke:#000000;stroke-width:2.0833333333333335;" width="216.6667" x="848.9583" y="2118.5638"/><path d="M1014.5833,2118.5638 L1014.5833,2150.4486 L1004.1667,2160.8653 L848.9583,2160.8653 " fill="none" style="stroke:#000000;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="134.375" x="862.5" y="2145.1609">(Gestion des Volets)</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="195.8333" x="859.375" y="2178.5736"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="162.5" x="876.0417" y="2208.2163">Fermeture de tous les volets</text><rect fill="#FFFFFF" height="256.4657" style="stroke:#000000;stroke-width:2.0833333333333335;" width="416.6667" x="756.25" y="2250.5463"/><path d="M943.75,2250.5463 L943.75,2282.431 L933.3333,2292.8477 L756.25,2292.8477 " fill="none" style="stroke:#000000;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="156.25" x="769.7917" y="2277.1434">(Gestion du thermostat)</text><polygon fill="url(#g1hhy0tlnnv0sh1)" points="901.5625,2310.556,1013.0208,2310.556,1025.5208,2328.1789,1013.0208,2345.8018,901.5625,2345.8018,889.0625,2328.1789,901.5625,2310.556" style="stroke:#A8A8A8;stroke-width:1.5625;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="911.9792" y="2332.8674">Présence domicile</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="38.5417" x="840.1042" y="2315.2445">présent</text><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="1035.9375" y="2315.2445">absent</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="162.5" x="777.0833" y="2356.2185"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="793.75" y="2386.4594">T°</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="806.25" y="2386.4594">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="109.375" x="813.5417" y="2385.4523">param_temp_soir</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.6541" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="191.6667" x="960.4167" y="2356.2185"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="977.0833" y="2386.4594">T°</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="7.2917" x="989.5833" y="2386.4594">=</text><text fill="#336699" font-family="monospace" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="138.5417" x="996.875" y="2385.4523">param_temp_soir_abs</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="187.5" x="863.5417" y="2445.4559"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="138.5417" x="880.2083" y="2475.0987">Réglage du thermostatà</text><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="12.5" x="1021.875" y="2475.0987">T°</text><rect height="194.2586" rx="7.8125" ry="7.8125" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;fill:none;" width="412.5" x="827.0833" y="2529.9286"/><path d="M986.4583,2529.9286 L986.4583,2561.8134 L976.0417,2572.23 L827.0833,2572.23 " fill="none" style="stroke:#E2E2E2;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" font-weight="bold" lengthAdjust="spacing" textLength="77.0833" x="840.625" y="2556.5257">Scénario 4</text><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="46.875" x="921.875" y="2556.5257">- Nuit 2</text><path d="M1087.5,2606.4219 L1087.5,2688.7705 L1218.75,2688.7705 L1218.75,2616.8386 L1208.3333,2606.4219 L1087.5,2606.4219 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><path d="M1208.3333,2606.4219 L1208.3333,2616.8386 L1218.75,2616.8386 L1208.3333,2606.4219 " fill="url(#g1hhy0tlnnv0sh0)" style="stroke:#888888;stroke-width:1.0416666666666667;"/><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="88.5417" x="1104.1667" y="2636.1043">1h en semaine</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" font-weight="bold" lengthAdjust="spacing" textLength="16.6667" x="1104.1667" y="2653.1372">ET</text><text fill="#FFFFFF" font-family="&quot;Verdana&quot;" font-size="13.5417" lengthAdjust="spacing" textLength="70.8333" x="1104.1667" y="2670.1701">3h du matin</text><rect fill="#FFFFFF" height="129.0405" style="stroke:#000000;stroke-width:2.0833333333333335;" width="239.5833" x="837.5" y="2582.6467"/><path d="M1022.9167,2582.6467 L1022.9167,2614.5315 L1012.5,2624.9481 L837.5,2624.9481 " fill="none" style="stroke:#000000;stroke-width:2.0833333333333335;"/><text fill="#888888" font-family="&quot;Verdana&quot;" font-size="14.5833" lengthAdjust="spacing" textLength="154.1667" x="851.0417" y="2609.2438">(Gestion des Lumières)</text><rect fill="url(#g1hhy0tlnnv0sh2)" height="49.056" rx="7.8125" ry="7.8125" style="stroke:#F3F3F3;stroke-width:1.0416666666666667;" width="218.75" x="847.9167" y="2642.6565"/><text fill="#336699" font-family="&quot;Verdana&quot;" font-size="12.5" lengthAdjust="spacing" textLength="185.4167" x="864.5833" y="2672.2992">Extinction de toutes les lumières</text><ellipse cx="957.2917" cy="2756.4789" rx="11.4583" ry="11.4583" style="stroke:#336699;stroke-width:1.0416666666666667;fill:none;"/><ellipse cx="957.2917" cy="2756.4789" fill="#336699" rx="6.25" ry="6.25" style="stroke:#19334C;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="889.0625" x2="854.6875" y1="119.2993" y2="119.2993"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="854.6875" x2="854.6875" y1="119.2993" y2="147.3389"/><polygon fill="#E2E2E2" points="850.5208,136.9222,854.6875,147.3389,858.8542,136.9222,854.6875,141.0889" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1025.5208" x2="1059.8958" y1="119.2993" y2="119.2993"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1059.8958" x2="1059.8958" y1="119.2993" y2="147.3389"/><polygon fill="#E2E2E2" points="1055.7292,136.9222,1059.8958,147.3389,1064.0625,136.9222,1059.8958,141.0889" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="854.6875" x2="854.6875" y1="196.993" y2="215.743"/><polygon fill="#E2E2E2" points="850.5208,205.3263,854.6875,215.743,858.8542,205.3263,854.6875,209.493" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1059.8958" x2="1059.8958" y1="196.993" y2="215.743"/><polygon fill="#E2E2E2" points="1055.7292,205.3263,1059.8958,215.743,1064.0625,205.3263,1059.8958,209.493" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="854.6875" x2="1059.8958" y1="215.743" y2="215.743"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="215.743" y2="252.2013"/><polygon fill="#E2E2E2" points="953.125,241.7847,957.2917,252.2013,961.4583,241.7847,957.2917,245.9513" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="31.25" y2="101.6764"/><polygon fill="#E2E2E2" points="953.125,91.2598,957.2917,101.6764,961.4583,91.2598,957.2917,95.4264" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="880.7292" x2="880.7292" y1="586.3647" y2="622.8231"/><polygon fill="#E2E2E2" points="876.5625,612.4064,880.7292,622.8231,884.8958,612.4064,880.7292,616.5731" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="896.3542" x2="880.7292" y1="473.4253" y2="473.4253"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="880.7292" x2="880.7292" y1="473.4253" y2="536.7106"/><polygon fill="#E2E2E2" points="876.5625,526.2939,880.7292,536.7106,884.8958,526.2939,880.7292,530.4606" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="68.75" x="894.2708" y="514.3148">Normal ou Eté</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1018.2292" x2="1033.8542" y1="473.4253" y2="473.4253"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1033.8542" x2="1033.8542" y1="473.4253" y2="726.241"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1033.8542" x2="969.7917" y1="726.241" y2="726.241"/><polygon fill="#E2E2E2" points="980.2083,722.0744,969.7917,726.241,980.2083,730.4077,976.0417,726.241" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="52.0833" x="1051.5625" y="478.1138">Vacances</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="880.7292" x2="880.7292" y1="703.3244" y2="726.241"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="880.7292" x2="944.7917" y1="726.241" y2="726.241"/><polygon fill="#E2E2E2" points="934.375,722.0744,944.7917,726.241,934.375,730.4077,938.5417,726.241" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="419.4295" y2="455.8024"/><polygon fill="#E2E2E2" points="953.125,445.3857,957.2917,455.8024,961.4583,445.3857,957.2917,449.5524" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1025.5208" x2="1123.4375" y1="401.8066" y2="401.8066"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1123.4375" x2="1123.4375" y1="401.8066" y2="761.6577"/><polygon fill="#E2E2E2" points="1119.2708,751.241,1123.4375,761.6577,1127.6042,751.241,1123.4375,755.4077" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1123.4375" x2="957.2917" y1="761.6577" y2="761.6577"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="761.6577" y2="766.866"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="738.741" y2="761.6577"/><polygon fill="#E2E2E2" points="953.125,751.241,957.2917,761.6577,961.4583,751.241,957.2917,755.4077" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="301.2573" y2="384.1838"/><polygon fill="#E2E2E2" points="953.125,373.7671,957.2917,384.1838,961.4583,373.7671,957.2917,377.9338" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="188.0208" x2="136.4583" y1="997.9167" y2="997.9167"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="136.4583" x2="136.4583" y1="997.9167" y2="1025.9562"/><polygon fill="#E2E2E2" points="132.2917,1015.5396,136.4583,1025.9562,140.625,1015.5396,136.4583,1019.7062" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="324.4792" x2="376.0417" y1="997.9167" y2="997.9167"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="376.0417" x2="376.0417" y1="997.9167" y2="1025.9562"/><polygon fill="#E2E2E2" points="371.875,1015.5396,376.0417,1025.9562,380.2083,1015.5396,376.0417,1019.7062" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="136.4583" x2="136.4583" y1="1075.6104" y2="1094.3604"/><polygon fill="#E2E2E2" points="132.2917,1083.9437,136.4583,1094.3604,140.625,1083.9437,136.4583,1088.1104" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="376.0417" x2="376.0417" y1="1075.6104" y2="1094.3604"/><polygon fill="#E2E2E2" points="371.875,1083.9437,376.0417,1094.3604,380.2083,1083.9437,376.0417,1088.1104" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="136.4583" x2="376.0417" y1="1094.3604" y2="1094.3604"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="256.25" x2="256.25" y1="1094.3604" y2="1130.8187"/><polygon fill="#E2E2E2" points="252.0833,1120.402,256.25,1130.8187,260.4167,1120.402,256.25,1124.5687" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="1101.5666" y2="1138.0249"/><polygon fill="#E2E2E2" points="847.9167,1127.6082,852.0833,1138.0249,856.25,1127.6082,852.0833,1131.7749" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="1015.5396" y2="1051.9124"/><polygon fill="#E2E2E2" points="847.9167,1041.4958,852.0833,1051.9124,856.25,1041.4958,852.0833,1045.6624" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="920.3125" x2="979.1667" y1="997.9167" y2="997.9167"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="979.1667" x2="979.1667" y1="997.9167" y2="1222.4976"/><polygon fill="#E2E2E2" points="975,1212.0809,979.1667,1222.4976,983.3333,1212.0809,979.1667,1216.2476" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="979.1667" x2="852.0833" y1="1222.4976" y2="1222.4976"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="1222.4976" y2="1227.7059"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="1187.0809" y2="1222.4976"/><polygon fill="#E2E2E2" points="847.9167,1212.0809,852.0833,1222.4976,856.25,1212.0809,852.0833,1216.2476" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1384.6354" x2="1331.25" y1="997.9167" y2="997.9167"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1331.25" x2="1331.25" y1="997.9167" y2="1025.9562"/><polygon fill="#E2E2E2" points="1327.0833,1015.5396,1331.25,1025.9562,1335.4167,1015.5396,1331.25,1019.7062" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1521.0938" x2="1574.4792" y1="997.9167" y2="997.9167"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1574.4792" x2="1574.4792" y1="997.9167" y2="1025.9562"/><polygon fill="#E2E2E2" points="1570.3125,1015.5396,1574.4792,1025.9562,1578.6458,1015.5396,1574.4792,1019.7062" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1331.25" x2="1331.25" y1="1075.6104" y2="1094.3604"/><polygon fill="#E2E2E2" points="1327.0833,1083.9437,1331.25,1094.3604,1335.4167,1083.9437,1331.25,1088.1104" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1574.4792" x2="1574.4792" y1="1075.6104" y2="1094.3604"/><polygon fill="#E2E2E2" points="1570.3125,1083.9437,1574.4792,1094.3604,1578.6458,1083.9437,1574.4792,1088.1104" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1331.25" x2="1574.4792" y1="1094.3604" y2="1094.3604"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1452.8646" x2="1452.8646" y1="1094.3604" y2="1130.8187"/><polygon fill="#E2E2E2" points="1448.6979,1120.402,1452.8646,1130.8187,1457.0313,1120.402,1452.8646,1124.5687" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="896.3542" x2="256.25" y1="862.207" y2="862.207"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="256.25" x2="256.25" y1="862.207" y2="980.2938"/><polygon fill="#E2E2E2" points="252.0833,969.8771,256.25,980.2938,260.4167,969.8771,256.25,974.0438" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="269.7917" y="908.3049">Normal</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1018.2292" x2="1452.8646" y1="862.207" y2="862.207"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1452.8646" x2="1452.8646" y1="862.207" y2="980.2938"/><polygon fill="#E2E2E2" points="1448.6979,969.8771,1452.8646,980.2938,1457.0313,969.8771,1452.8646,974.0438" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="52.0833" x="1466.4063" y="908.3049">Vacances</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="862.207" y2="980.2938"/><polygon fill="#E2E2E2" points="847.9167,969.8771,852.0833,980.2938,856.25,969.8771,852.0833,974.0438" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="15.625" x="865.625" y="903.0965">Eté</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="256.25" x2="256.25" y1="1179.8747" y2="1257.9142"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="256.25" x2="944.7917" y1="1257.9142" y2="1257.9142"/><polygon fill="#E2E2E2" points="934.375,1253.7476,944.7917,1257.9142,934.375,1262.0809,938.5417,1257.9142" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1452.8646" x2="1452.8646" y1="1179.8747" y2="1257.9142"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1452.8646" x2="969.7917" y1="1257.9142" y2="1257.9142"/><polygon fill="#E2E2E2" points="980.2083,1253.7476,969.7917,1257.9142,980.2083,1262.0809,976.0417,1257.9142" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="852.0833" x2="852.0833" y1="1227.7059" y2="1257.9142"/><polygon fill="#E2E2E2" points="847.9167,1247.4976,852.0833,1257.9142,856.25,1247.4976,852.0833,1251.6642" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="766.866" y2="844.5841"/><polygon fill="#E2E2E2" points="953.125,834.1675,957.2917,844.5841,961.4583,834.1675,957.2917,838.3341" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1527.3315" y2="1548.1649"/><polygon fill="#E2E2E2" points="953.125,1537.7482,957.2917,1548.1649,961.4583,1537.7482,957.2917,1541.9149" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1441.3045" y2="1477.6774"/><polygon fill="#E2E2E2" points="953.125,1467.2607,957.2917,1477.6774,961.4583,1467.2607,957.2917,1471.4274" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1025.5208" x2="1101.0417" y1="1423.6816" y2="1423.6816"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1101.0417" x2="1101.0417" y1="1423.6816" y2="1620.1375"/><polygon fill="#E2E2E2" points="1096.875,1609.7209,1101.0417,1620.1375,1105.2083,1609.7209,1101.0417,1613.8875" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1101.0417" x2="957.2917" y1="1620.1375" y2="1620.1375"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1620.1375" y2="1625.3459"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1597.2209" y2="1620.1375"/><polygon fill="#E2E2E2" points="953.125,1609.7209,957.2917,1620.1375,961.4583,1609.7209,957.2917,1613.8875" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="515.625" x2="467.7083" y1="1818.2627" y2="1818.2627"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="467.7083" x2="467.7083" y1="1818.2627" y2="1846.3023"/><polygon fill="#E2E2E2" points="463.5417,1835.8856,467.7083,1846.3023,471.875,1835.8856,467.7083,1840.0523" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="652.0833" x2="700" y1="1818.2627" y2="1818.2627"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="700" x2="700" y1="1818.2627" y2="1846.3023"/><polygon fill="#E2E2E2" points="695.8333,1835.8856,700,1846.3023,704.1667,1835.8856,700,1840.0523" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="467.7083" x2="467.7083" y1="1895.9564" y2="1914.7064"/><polygon fill="#E2E2E2" points="463.5417,1904.2898,467.7083,1914.7064,471.875,1904.2898,467.7083,1908.4564" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="700" x2="700" y1="1895.9564" y2="1914.7064"/><polygon fill="#E2E2E2" points="695.8333,1904.2898,700,1914.7064,704.1667,1904.2898,700,1908.4564" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="467.7083" x2="700" y1="1914.7064" y2="1914.7064"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1247.9167" x2="1200" y1="1818.2627" y2="1818.2627"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1200" x2="1200" y1="1818.2627" y2="1846.3023"/><polygon fill="#E2E2E2" points="1195.8333,1835.8856,1200,1846.3023,1204.1667,1835.8856,1200,1840.0523" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1384.375" x2="1432.2917" y1="1818.2627" y2="1818.2627"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1432.2917" x2="1432.2917" y1="1818.2627" y2="1846.3023"/><polygon fill="#E2E2E2" points="1428.125,1835.8856,1432.2917,1846.3023,1436.4583,1835.8856,1432.2917,1840.0523" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1200" x2="1200" y1="1895.9564" y2="1914.7064"/><polygon fill="#E2E2E2" points="1195.8333,1904.2898,1200,1914.7064,1204.1667,1904.2898,1200,1908.4564" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1432.2917" x2="1432.2917" y1="1895.9564" y2="1914.7064"/><polygon fill="#E2E2E2" points="1428.125,1904.2898,1432.2917,1914.7064,1436.4583,1904.2898,1432.2917,1908.4564" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1200" x2="1432.2917" y1="1914.7064" y2="1914.7064"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="894.7917" x2="583.8542" y1="1720.6868" y2="1720.6868"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="583.8542" x2="583.8542" y1="1720.6868" y2="1800.6399"/><polygon fill="#E2E2E2" points="579.6875,1790.2232,583.8542,1800.6399,588.0208,1790.2232,583.8542,1794.3899" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="34.375" x="594.2708" y="1774.6409">Normal</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1019.7917" x2="1316.1458" y1="1720.6868" y2="1720.6868"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1316.1458" x2="1316.1458" y1="1720.6868" y2="1800.6399"/><polygon fill="#E2E2E2" points="1311.9792,1790.2232,1316.1458,1800.6399,1320.3125,1790.2232,1316.1458,1794.3899" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="27.0833" x="1326.5625" y="1774.6409">Vacs</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1738.3097" y2="1765.2791"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1765.2791" y2="1800.6399"/><polygon fill="#E2E2E2" points="953.125,1790.2232,957.2917,1800.6399,961.4583,1790.2232,957.2917,1794.3899" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><text fill="#303030" font-family="&quot;Verdana&quot;" font-size="11.4583" lengthAdjust="spacing" textLength="15.625" x="967.7083" y="1778.244">Eté</text><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="583.8542" x2="583.8542" y1="1914.7064" y2="1948.0398"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="583.8542" x2="944.7917" y1="1948.0398" y2="1948.0398"/><polygon fill="#E2E2E2" points="934.375,1943.8731,944.7917,1948.0398,934.375,1952.2064,938.5417,1948.0398" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1316.1458" x2="1316.1458" y1="1914.7064" y2="1948.0398"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1316.1458" x2="969.7917" y1="1948.0398" y2="1948.0398"/><polygon fill="#E2E2E2" points="980.2083,1943.8731,969.7917,1948.0398,980.2083,1952.2064,976.0417,1948.0398" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1850.294" y2="1919.9148"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1919.9148" y2="1935.5398"/><polygon fill="#E2E2E2" points="953.125,1925.1231,957.2917,1935.5398,961.4583,1925.1231,957.2917,1929.2898" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1960.5398" y2="1981.3731"/><polygon fill="#E2E2E2" points="953.125,1970.9564,957.2917,1981.3731,961.4583,1970.9564,957.2917,1975.1231" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1625.3459" y2="1703.064"/><polygon fill="#E2E2E2" points="953.125,1692.6473,957.2917,1703.064,961.4583,1692.6473,957.2917,1696.814" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="1270.4142" y2="1406.0588"/><polygon fill="#E2E2E2" points="953.125,1395.6421,957.2917,1406.0588,961.4583,1395.6421,957.2917,1399.8088" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="889.0625" x2="858.3333" y1="2328.1789" y2="2328.1789"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="858.3333" x2="858.3333" y1="2328.1789" y2="2356.2185"/><polygon fill="#E2E2E2" points="854.1667,2345.8018,858.3333,2356.2185,862.5,2345.8018,858.3333,2349.9685" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1025.5208" x2="1056.25" y1="2328.1789" y2="2328.1789"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1056.25" x2="1056.25" y1="2328.1789" y2="2356.2185"/><polygon fill="#E2E2E2" points="1052.0833,2345.8018,1056.25,2356.2185,1060.4167,2345.8018,1056.25,2349.9685" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="858.3333" x2="858.3333" y1="2405.8726" y2="2424.6226"/><polygon fill="#E2E2E2" points="854.1667,2414.2059,858.3333,2424.6226,862.5,2414.2059,858.3333,2418.3726" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="1056.25" x2="1056.25" y1="2405.8726" y2="2424.6226"/><polygon fill="#E2E2E2" points="1052.0833,2414.2059,1056.25,2424.6226,1060.4167,2414.2059,1056.25,2418.3726" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="858.3333" x2="1056.25" y1="2424.6226" y2="2424.6226"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="2424.6226" y2="2445.4559"/><polygon fill="#E2E2E2" points="953.125,2435.0393,957.2917,2445.4559,961.4583,2435.0393,957.2917,2439.2059" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="2227.6296" y2="2310.556"/><polygon fill="#E2E2E2" points="953.125,2300.1394,957.2917,2310.556,961.4583,2300.1394,957.2917,2304.306" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="2030.4291" y2="2178.5736"/><polygon fill="#E2E2E2" points="953.125,2168.1569,957.2917,2178.5736,961.4583,2168.1569,957.2917,2172.3236" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="2494.5119" y2="2642.6565"/><polygon fill="#E2E2E2" points="953.125,2632.2398,957.2917,2642.6565,961.4583,2632.2398,957.2917,2636.4065" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><line style="stroke:#E2E2E2;stroke-width:1.5625;" x1="957.2917" x2="957.2917" y1="2691.7124" y2="2745.0205"/><polygon fill="#E2E2E2" points="953.125,2734.6039,957.2917,2745.0205,961.4583,2734.6039,957.2917,2738.7705" style="stroke:#E2E2E2;stroke-width:1.0416666666666667;"/><!--MD5=[326742420733cf0b8e8c27c9e5ec6d78]
+@startuml "Scénarios Domoticz"
+start
+!theme lightgray
+skinparam ConditionEndStyle hline
+
+' ******* Scénario Init ********
+partition "**Scénario 0** - Préparation Chauffage" {
+
+  note right 
+    7h en semaine.
+    8h le week-end
+  end note
+
+  if (Présence domicile) then (présent)
+    :<b>T°</b>=<i><font:monospaced>param_temp_matin</font></i>;
+  else (absent)
+    :<b>T°</b>=<i><font:monospaced>param_temp_matin_abs</font></i>;
+  endif
+ :Réglage du thermostat à <b>T°</b>;
+}
+
+' ******* Scénario Réveil ********
+partition "**Scénario 1** - Réveil" {
+
+  note right 
+    8h15 en semaine.
+    9h50 le week-end
+  end note
+
+  if (Présence domicile) then (présent)
+    switch (Mode domicile?)
+    case ( Normal ou Eté )
+
+      :<b>%Volet</b>=<i><font:monospaced>param_volet_reveil</font></i>;
+
+      :Ouverture du volet 
+      <i>Chambre Nous</i>
+      <u> au minimum</u> à <b><i>%Volet</i></b> %;
+    case ( Vacances )
+    endswitch
+  else (absent)
+  endif
+}
+
+' ******* Scénarios Matin ********
+partition "**Scénario 2** - Matin" {
+switch (Mode domicile?)
+    case ( Normal )
+      ' ******* Scénario Normal ********
+      partition "**Scénario 2a** - Normal" {
+
+        note right 
+          8h30 en semaine
+          10h00 en week-end
+        end note
+
+      if (Présence domicile) then (présent)
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin</font></i>;
+        else (absent)
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_abs</font></i>;
+        endif
+        :Ouverture des volets à <b><i>%Volet</i></b>;
+      }
+      
+    case ( Eté ) 
+
+      ' ******* Scénario Eté ou Vacances ********
+      partition "**Scénario 2b** - Eté" {
+
+        note right 
+          10h00 tous les jours
+        end note
+
+      if (Présence domicile) then (présent)
+
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_ete</font></i>;
+          :Ouverture des volets à <b><i>%Volet</i></b>;
+        else (absent)
+        endif
+      }
+
+    case ( Vacances ) 
+      ' ******* Scénario Eté ou Vacances ********
+      partition "**Scénario 2c** - Vacances" {
+
+        note right 
+          10h00 tous les jours
+          +/- 30 mins
+        end note
+
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_matin</font></i>;
+      else (absent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_vacs</font></i>;
+      endif
+
+      :Ouverture des volets à <b><i>%Volet</i></b>;
+    }      
+endswitch
+}
+
+
+partition "**Scénario 3** - Soirée" {
+
+  note right 
+    45 min après
+    le crépuscule
+  end note
+  
+  group (Gestion des Lumières)
+    if (Présence domicile) then (présent)
+      :<b>%Lampe</b>=<i><font:monospaced>param_lampe_salon_soir</font></i>;
+
+      :Allumage de <i>Lampe du salon</i> à <b><i>%Lampe</i></b>;
+
+    endif
+  endgroup
+
+  group (Gestion des Volets)
+
+    switch (Mode domicile ?)
+    case (Normal)
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
+      else (absent) 
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
+      endif
+    case (Eté)
+      :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_ete</font></i>;
+    case (Vacs)
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
+      else (absent) 
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
+      endif
+    endswitch
+    :Fermeture des volets <u>au maximum à</u> <b><i>%Volet</i></b> (individuellement);
+  endgroup
+
+}
+
+partition "**Scénario 4** - Nuit" {
+
+  note right 
+    23h en semaine
+    23h59 les week-ends
+  end note
+
+  group (Gestion des Volets)
+    :Fermeture de tous les volets;
+  endgroup
+
+  group (Gestion du thermostat)
+    if (Présence domicile) then (présent)
+      :<b>T°</b>=<i><font:monospaced>param_temp_soir</font></i>;
+    else (absent) 
+      :<b>T°</b>=<i><font:monospaced>param_temp_soir_abs</font></i>;
+    endif
+    :Réglage du thermostatà <b>T°</b>;
+  endgroup
+ 
+}
+
+partition "**Scénario 4** - Nuit 2" {
+
+  note right 
+    1h en semaine
+    **ET**
+    3h du matin
+  end note
+
+  group (Gestion des Lumières)
+    :Extinction de toutes les lumières;
+  endgroup
+ 
+}
+stop
+@enduml
+
+@startuml "Scénarios Domoticz"
+start
+
+
+
+skinparam backgroundColor transparent
+skinparam useBetaStyle false
+
+
+
+
+
+
+<style>
+  root {
+    BackgroundColor transparent
+    FontColor #336699
+    HyperLinkColor $ORANGE
+    LineColor #888888
+    LineThickness 1
+    Margin 10
+    Padding 6
+    Shadowing 0.0
+  }
+  node {
+   Padding 15
+   roundcorner 20
+   BackgroundColor #e2e2e2-#888888
+  }
+  caption {
+    LineThickness 0
+  }
+  footer {
+    LineThickness 0
+  }
+  groupHeader {
+    BackgroundColor #d2d2d2
+    FontColor #336699
+    FontStyle bold
+  }
+  header {
+    LineThickness 0
+  }
+  referenceHeader {
+    BackgroundColor transparent
+    FontColor #303030
+    FontStyle bold
+  }
+  separator {
+    BackgroundColor #303030
+    FontColor transparent
+    FontStyle bold
+  }
+  title {
+	FontSize 20
+	BorderRoundCorner            8
+	BorderThickness 	         1
+	BackgroundColor  #dbdbdb-#d2d2d2
+	FontColor #e2e2e2
+	BorderColor #d2d2d2
+  }
+  nwdiagDiagram {
+	network {
+			FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2    
+		LineColor #e2e2e2
+		LineThickness 1.0
+		FontColor #888888
+	}
+	server {
+			FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	}
+	arrow {
+		FontColor #888888
+		LineColor #888888
+	}
+	group {
+		BackGroundColor #fcfcfc
+		LineColor $LIGHT_DARK
+		LineThickness 2.0
+		Margin 5
+		Padding 5
+	}
+  }
+  ganttDiagram {
+	task {
+			FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+		LineColor #e2e2e2
+		Margin 10
+		Padding 6
+	}
+	note {
+		FontColor #FFF
+		LineColor #29527a
+		BackGroundColor #336699
+	}
+	separator {
+		LineColor #d2d2d2
+		BackGroundColor #d2d2d2-#a8a8a8
+		FontColor white
+	}
+	milestone {
+		FontColor #336699
+		FontSize 16
+		FontStyle italic
+		BackGroundColor #d2d2d2
+		LineColor #a8a8a8
+	}
+	timeline {
+		BackgroundColor #d2d2d2
+		FontColor white
+	}
+	closed {
+		BackgroundColor #cc8b35
+		FontColor #FFF
+	}
+  }
+</style>
+skinparam defaultFontName        "Verdana"
+skinparam defaultFontSize        12
+skinparam dpi                    100
+skinparam shadowing              false
+skinparam roundcorner            15
+skinparam ParticipantPadding     30
+skinparam BoxPadding             30
+skinparam Padding                10
+skinparam ArrowColor             #737373
+skinparam stereotype {
+    CBackgroundColor #dbdbdb
+    CBorderColor #a8a8a8
+    ABackgroundColor #5cad5c
+    ABorderColor #297a29
+    IBackgroundColor #ff5c5c
+    IBorderColor #cc2929
+    EBackgroundColor #ffbe68
+    EBorderColor #cc8b35
+    NBackgroundColor #5c85ad
+    NBorderColor #29527a
+}
+skinparam title {
+	FontColor	                 white
+	BorderColor	                 #d2d2d2
+	FontSize	    	         20
+	BorderRoundCorner            8
+	BorderThickness 	         1
+	BackgroundColor              #dbdbdb-#d2d2d2
+}
+
+
+skinparam legend {
+	BackgroundColor #e2e2e2
+	BorderColor #888888
+	FontColor #336699
+}
+
+skinparam swimlane {
+	BorderColor #336699
+	BorderThickness 2
+	TitleBackgroundColor  #dbdbdb-#d2d2d2
+	TitleFontColor #e2e2e2
+}
+
+
+skinparam activity {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BarColor #339933
+	StartColor #336699
+	EndColor #336699
+	DiamondBackgroundColor #d2d2d2-#a8a8a8
+  	DiamondBorderColor #a8a8a8
+	DiamondFontColor white
+}
+
+
+skinparam participant {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	ParticipantBorderThickness 2
+}
+
+
+skinparam actor {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam arrow {
+	Thickness 3
+	Color #e2e2e2
+	FontColor #303030
+}
+
+
+skinparam sequence {
+	BorderColor #e2e2e2
+	TitleFontColor white
+	BackgroundColor transparent
+	StartColor #e2e2e2
+	EndColor #e2e2e2
+	BoxBackgroundColor #fcfcfc
+	BoxBorderColor #737373
+	BoxFontColor #303030
+	DelayFontColor #303030
+	LifeLineBorderColor #a8a8a8
+	LifeLineBorderThickness 2
+	LifeLineBackgroundColor #dbdbdb
+	GroupBorderColor #737373
+	GroupFontColor #303030
+	GroupHeaderFontColor #336699
+	DividerBackgroundColor #FFF-#fcfcfc
+    DividerBorderColor #737373
+    DividerBorderThickness 2
+    DividerFontColor #303030
+	ReferenceBackgroundColor transparent
+	ReferenceBorderColor #737373
+	ReferenceFontColor #303030
+	ReferenceHeaderFontColor #336699
+	StereotypeFontColor #336699
+}
+
+
+skinparam partition {
+	BorderColor #e2e2e2
+	FontColor #888888
+	BackgroundColor transparent
+}
+
+
+skinparam collections {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam control {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam entity {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam boundary {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam agent {
+	BackgroundColor #orange
+	BorderColor #999999
+	FontColor #333333
+}
+
+
+skinparam note {
+	BorderThickness 1
+	BackgroundColor #5c85ad-#336699
+	BorderColor #336699
+	FontColor #FFF
+}
+
+
+skinparam artifact {
+	BackgroundColor white-#fcfcfc
+	BorderColor #a8a8a8
+	FontColor #a8a8a8
+}
+
+
+skinparam component {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam interface {
+	BackgroundColor  #ff5c5c
+	BorderColor  #ff3333
+	FontColor #303030
+}
+
+
+skinparam storage {
+	BackgroundColor #ffbe68-#ffae42
+  	BorderColor #ffae42
+	FontColor #FFF
+}
+
+
+skinparam node {
+	BackgroundColor transparent
+	BorderColor #f3f3f3
+	FontColor #336699
+}
+
+
+skinparam cloud {
+	BackgroundColor #F2FCFE-#eeeeee
+	BorderColor $F2FCFE
+	FontColor #336699
+}
+
+
+skinparam database {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BackgroundColor  transparent
+}
+
+
+skinparam class {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	HeaderBackgroundColor #f3f3f3-#888888
+	StereotypeFontColor #303030
+	StereotypeFontSize 9
+	BorderThickness 1
+	AttributeFontColor #303030
+	AttributeFontSize 11
+}
+
+
+skinparam object {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	StereotypeFontColor #fcfcfc
+	BorderThickness 1
+	AttributeFontColor #303030
+	AttributeFontSize 11
+}
+
+
+skinparam usecase {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BorderThickness 2
+	StereotypeFontColor #e2e2e2
+}
+
+
+skinparam rectangle {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #e2e2e2
+}
+
+
+skinparam package {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BackgroundColor transparent
+	BorderThickness 2
+}
+
+
+skinparam folder {
+	BackgroundColor #f3f3f3
+  	BorderColor #ffae42
+	FontColor #ffae42
+	BorderThickness 2
+}
+
+
+skinparam frame {
+	BackgroundColor #f3f3f3
+  	BorderColor #336699
+	FontColor #336699
+	BorderThickness 2
+}
+
+
+skinparam state {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+	BorderColor #888888
+	StartColor #336699
+	EndColor #336699
+	AttributeFontColor white
+	AttributeFontSize 11
+}
+
+
+skinparam queue {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+
+
+skinparam card {
+	BackgroundColor #5c85ad-#336699
+	BorderColor #336699
+	FontColor #FFF
+}
+
+
+skinparam file {
+	BackgroundColor #dbdbdb-#d2d2d2
+	BorderColor #a8a8a8
+	FontColor white
+
+}
+
+
+skinparam stack {
+		FontColor #336699
+	BorderColor #f3f3f3
+	BackgroundColor #f3f3f3-#e2e2e2
+}
+skinparam ConditionEndStyle hline
+
+partition "**Scénario 0** - Préparation Chauffage" {
+
+  note right 
+    7h en semaine.
+    8h le week-end
+  end note
+
+  if (Présence domicile) then (présent)
+    :<b>T°</b>=<i><font:monospaced>param_temp_matin</font></i>;
+  else (absent)
+    :<b>T°</b>=<i><font:monospaced>param_temp_matin_abs</font></i>;
+  endif
+ :Réglage du thermostat à <b>T°</b>;
+}
+
+partition "**Scénario 1** - Réveil" {
+
+  note right 
+    8h15 en semaine.
+    9h50 le week-end
+  end note
+
+  if (Présence domicile) then (présent)
+    switch (Mode domicile?)
+    case ( Normal ou Eté )
+
+      :<b>%Volet</b>=<i><font:monospaced>param_volet_reveil</font></i>;
+
+      :Ouverture du volet 
+      <i>Chambre Nous</i>
+      <u> au minimum</u> à <b><i>%Volet</i></b> %;
+    case ( Vacances )
+    endswitch
+  else (absent)
+  endif
+}
+
+partition "**Scénario 2** - Matin" {
+switch (Mode domicile?)
+    case ( Normal )
+      partition "**Scénario 2a** - Normal" {
+
+        note right 
+          8h30 en semaine
+          10h00 en week-end
+        end note
+
+      if (Présence domicile) then (présent)
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin</font></i>;
+        else (absent)
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_abs</font></i>;
+        endif
+        :Ouverture des volets à <b><i>%Volet</i></b>;
+      }
+      
+    case ( Eté ) 
+
+      partition "**Scénario 2b** - Eté" {
+
+        note right 
+          10h00 tous les jours
+        end note
+
+      if (Présence domicile) then (présent)
+
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_ete</font></i>;
+          :Ouverture des volets à <b><i>%Volet</i></b>;
+        else (absent)
+        endif
+      }
+
+    case ( Vacances ) 
+      partition "**Scénario 2c** - Vacances" {
+
+        note right 
+          10h00 tous les jours
+          +/- 30 mins
+        end note
+
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_matin</font></i>;
+      else (absent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_vacs</font></i>;
+      endif
+
+      :Ouverture des volets à <b><i>%Volet</i></b>;
+    }      
+endswitch
+}
+
+
+partition "**Scénario 3** - Soirée" {
+
+  note right 
+    45 min après
+    le crépuscule
+  end note
+  
+  group (Gestion des Lumières)
+    if (Présence domicile) then (présent)
+      :<b>%Lampe</b>=<i><font:monospaced>param_lampe_salon_soir</font></i>;
+
+      :Allumage de <i>Lampe du salon</i> à <b><i>%Lampe</i></b>;
+
+    endif
+  endgroup
+
+  group (Gestion des Volets)
+
+    switch (Mode domicile ?)
+    case (Normal)
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
+      else (absent) 
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
+      endif
+    case (Eté)
+      :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_ete</font></i>;
+    case (Vacs)
+      if (Présence domicile) then (présent)
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir</font></i>;
+      else (absent) 
+        :<b>%Volet</b>=<i><font:monospaced>param_volet_soir_abs</font></i>;
+      endif
+    endswitch
+    :Fermeture des volets <u>au maximum à</u> <b><i>%Volet</i></b> (individuellement);
+  endgroup
+
+}
+
+partition "**Scénario 4** - Nuit" {
+
+  note right 
+    23h en semaine
+    23h59 les week-ends
+  end note
+
+  group (Gestion des Volets)
+    :Fermeture de tous les volets;
+  endgroup
+
+  group (Gestion du thermostat)
+    if (Présence domicile) then (présent)
+      :<b>T°</b>=<i><font:monospaced>param_temp_soir</font></i>;
+    else (absent) 
+      :<b>T°</b>=<i><font:monospaced>param_temp_soir_abs</font></i>;
+    endif
+    :Réglage du thermostatà <b>T°</b>;
+  endgroup
+ 
+}
+
+partition "**Scénario 4** - Nuit 2" {
+
+  note right 
+    1h en semaine
+    **ET**
+    3h du matin
+  end note
+
+  group (Gestion des Lumières)
+    :Extinction de toutes les lumières;
+  endgroup
+ 
+}
+stop
+@enduml
+
+PlantUML version 1.2022.0(Tue Jan 11 17:16:42 CET 2022)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: Cp1252
+Language: fr
+Country: FR
+--></g></svg>
