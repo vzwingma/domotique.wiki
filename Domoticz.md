@@ -9,7 +9,7 @@ Des scénarios sont paramétrés pour piloter le domicile tout au long de la jou
 
 Le schéma suivant présente le diagramme de séquence de ces scénarios : 
 
-![diagramme de séquence des scénarios](https://github.com/vzwingma/domotique/wiki/schema/scenarios/ScenariosDomoticz.png)
+![diagramme de séquence des scénarios](https://github.com/vzwingma/domotique/wiki/schema/scenarios/ScenariosDomoticz.svg)
 
 # Scripts LUA
 
