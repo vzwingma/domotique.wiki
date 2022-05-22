@@ -2,14 +2,14 @@ L'IHM de gestion domotique est basée sur l'application [Domoticz](http://www.do
 
 La documentation en [PDF](http://www.domoticz.com/DomoticzManual.pdf)
 
-# Installation docker
 
-L'image docker de DomoticZ dépoyable sur arm est disponible sur [DockerHub](https://hub.docker.com/r/vzwingmadomatic/domoticz).
+# Scénarios
 
-Le fichier docker-compose pour créer le conteneur est [docker-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
+Des scénarios sont paramétrés pour piloter le domicile tout au long de la journée.
 
-Le script de démarrage est [re_start-domotique.sh](https://github.com/vzwingma/domotique/blob/master/_docker/re_start-domotique.sh)
+Le schéma suivant présente le diagramme de séquence de ces scénarios : 
 
+![diagramme de séquence des scénarios](https://github.com/vzwingma/domotique/wiki/schema/scenarios/ScenariosDomoticz.png)
 
 # Scripts LUA
 
@@ -141,4 +141,13 @@ Dans ce cas, la procédure est la suivante :
      KEY : 4564A7D88B Name : Phoscon#B1431x1030 Last used : 2022-03-13T14:15:00
      KEY : 6C66FE0D7D Name : Domoticz Last used : 2022-03-13T14:15:00
 ```
+
+
+# Installation docker
+
+L'image docker de DomoticZ dépoyable sur arm est disponible sur [DockerHub](https://hub.docker.com/r/vzwingmadomatic/domoticz).
+
+Le fichier docker-compose pour créer le conteneur est [docker-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
+
+Le script de démarrage est [re_start-domotique.sh](https://github.com/vzwingma/domotique/blob/master/_docker/re_start-domotique.sh)
 
