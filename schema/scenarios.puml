@@ -107,16 +107,16 @@ partition "**Scénario 3** - Soirée" {
     le crépuscule
   end note
   
-  group (Gestion des Lumières)
+  partition "Gestion des Lumières" {
     if (Présence domicile) then (présent)
       :<b>%Lampe</b>=<i><font:monospaced>param_lampe_salon_soir</font></i>;
 
       :Allumage de <i>Lampe du salon</i> à <b><i>%Lampe</i></b>;
 
     endif
-  endgroup
+  }
 
-  group (Gestion des Volets)
+  partition "Gestion des Volets" {
 
     switch (Mode domicile ?)
     case (Normal)
@@ -135,7 +135,7 @@ partition "**Scénario 3** - Soirée" {
       endif
     endswitch
     :Fermeture des volets <u>au maximum à</u> <b><i>%Volet</i></b> (individuellement);
-  endgroup
+  }
 
 }
 
@@ -146,18 +146,18 @@ partition "**Scénario 4** - Nuit" {
     23h59 les week-ends
   end note
 
-  group (Gestion des Volets)
+  partition "Gestion des Volets" {
     :Fermeture de tous les volets;
-  endgroup
+  }
 
-  group (Gestion du thermostat)
+  partition "Gestion du thermostat" {
     if (Présence domicile) then (présent)
       :<b>T°</b>=<i><font:monospaced>param_temp_soir</font></i>;
     else (absent) 
       :<b>T°</b>=<i><font:monospaced>param_temp_soir_abs</font></i>;
     endif
     :Réglage du thermostatà <b>T°</b>;
-  endgroup
+  }
  
 }
 
@@ -169,10 +169,7 @@ partition "**Scénario 4** - Nuit 2" {
     3h du matin
   end note
 
-  group (Gestion des Lumières)
-    :Extinction de toutes les lumières;
-  endgroup
- 
+  :Extinction de toutes les lumières;
 }
 stop
 @enduml
