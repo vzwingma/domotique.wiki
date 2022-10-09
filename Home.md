@@ -18,6 +18,9 @@ L'installation domotique est composée de plusieurs modules :
 4. [WatchTower](wiki/Docker#watch-tower) qui surveille et exécute la mise à jour des versions des images Docker
 5. [Proxy HTTPD](wiki/Docker#proxy-httpd) qui sert de proxy à l'accès externe (via Internet) pour intercepter les requêtes et valider que les requêtes proviennent bien des équipements autorisés
 
-## Scénario
+## Scénariis
+
+Les scénarios automatiques sont décrits dans le diagramme suivant : 
+
 
 ![Scénarios](https://raw.githubusercontent.com/wiki/vzwingma/domotique/schema/scenarios/ScenariosDomoticz.svg)
