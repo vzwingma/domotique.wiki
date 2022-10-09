@@ -5,9 +5,7 @@ Cette page présente les scripts DzVents définis pour Domoticz :
 * [Commande Tydom Volets](Domoticz-Scripts-DzVents#tydom-volets)
 * [Activation Scènes](Domoticz-Scripts-DzVents#sc%C3%A8nes)
 * [Activation Groupes](Domoticz-Scripts-DzVents#groupes)
-* [Supervision Pluie](Domoticz-Scripts-DzVents#pluie)
 * [Supervision IoT](Domoticz-Scripts-DzVents#IoT)
-* [Porte d'entrée](Domoticz-Scripts-DzVents#Porte)
 
 La plupart des scripts sont en LUA / DzVents
 
@@ -137,19 +135,7 @@ Le script applique des modifications aux groupes Domoticz :
 
 ***
 
-## Pluie
-
-TODO
-
-***
-
 ## IoT
-
-TODO
-
-***
-
-## Porte
 
 TODO
 
