@@ -1,6 +1,6 @@
 Cette page présente les scripts DzVents définis pour Domoticz : 
 
-* [Présence des smartphones](Domoticz-Scripts-DzVents#pr%C3%A9sence-de-smartphones-via-orange)
+* [Etat des interfaces à la Freebox](Domoticz-Scripts-DzVents#etat-des-interfaces-connectées-à-la-freebox)
 * [Commande Tydom Thermostat](Domoticz-Scripts-DzVents#tydom-thermostat)
 * [Commande Tydom Volets](Domoticz-Scripts-DzVents#tydom-volets)
 * [Activation Scènes](Domoticz-Scripts-DzVents#sc%C3%A8nes)
@@ -15,37 +15,60 @@ La documentation se trouve [ici](https://www.domoticz.com/wiki/DzVents:_next_gen
 
 # Scripts 
 
-## Présence de smartphones (Via Orange)
-Ce script vérifie l'état des smartphones et mets à jour le device `Equipement personnel` dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs, ou rallumer la lumière en revenant le soir.
+## Etat des interfaces connectées à la Freebox
+Ce script vérifie l'état des composants connectés au Wifi et au LAN de la freebox. Il mets à jour les statuts dans Domoticz. Cela est utilisé pour déclencher des actions lorsqu'il n'y a personne à la maison comme couper les interrupteurs, ou rallumer la lumière en revenant le soir.
 
-Le script est plus précis que le ping de smartphone, il utilise l'API exposé par la Livebox Orange qui maintiens la liste des périphériques connectés.
-L'ancien script réalisait un ping des smartphones connectés, mais il y avait 2 problèmes : 
-- Les smartphones étaient en DHCP, ils pouvaient donc changer d'adresses IP à tout moment. Cela aurait pu être corrigé en affectant des IP statiques.
-- L'iPhone désactive le Wifi et ne répond plus au ping lorsque l'écran est éteint.
+Il  appelle périodiquement l'API exposée par la Freebox delta qui maintiens la liste des périphériques connectés puis il change l'état dans Domoticz, si celui ci a changé.
 
-Ce script appelle périodiquement l'API pour recevoir l'état des smartphones; ensuite il change l'état dans Domoticz, si celui ci a changé.
+Cela est gérée par les scripts suivants : 
 
-La commande est gérée par le script : 
-- [script LUA](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Livebox_LAN_statuts.lua) 
+### Script LUA de connexion à la freebox
 
-### Script LUA
-Le script LUA est déclenché périodiquement. 
+- [Freebox_login.lua](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Freebox_login.lua) 
+
+Le script LUA est déclenché périodiquement et il se connecte à la Freebox et ouvre une session. Le détail de cette procédure est décrite [https://dev.freebox.fr](https://dev.freebox.fr/sdk/os/login/) 
+
+- Il récupère les UserVariables suivantes :
+```
+        freebox_host : host de la freebox : mafreebox.freebox.fr/api/v9
+        freebox_apptoken : Token applicatif créé au préalable
+```
+- puis, il se loggue et ouvre une session sur la Freebox
+- ensuite, il envoie la notification `freebox_session` pour déclencher les deux autres scripts suivants 
+- enfin, lorsqu'il reçoit la notification `freebox_endsession`, il se déloggue
+
+### Script LUA de supervision de la connexion à la freebox
+
+- [Freebox_statut](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Freebox_statut.lua) 
+
+Le script LUA est déclenché sur notification `freebox_session` 
+
+Le script relève l'état de connexion à la Freebox par le service [Connection](https://dev.freebox.fr/sdk/os/connection/).
+L'API recueille l'état de la Freebox (`active`) et met à jour l'état dans Domoticz
+
+### Script LUA de supervision de connexion des périphériques
+
+- [Freebox_LAN_statuts](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Freebox_LAN_statuts.lua) 
+
+Le script LUA est déclenché sur notification `freebox_session` 
 
 Il récupère la UserVariables suivante : 
 
-     livebox_devices : la liste des équipements à superviser. Le séparateur est ","
+     freebox_devices : la liste des équipements à superviser. Le séparateur est ","
 
 Le script est découpé en plusieurs étapes : 
-- lance les commandes http de l'API de la Livebox via la commande `curl` et 
-    - S'[authentifie](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/Livebox_getStatuts.lua) sur la Livebox 
-    - Liste les périphériques réseau connectés à la Livebox
+
+    - Liste les périphériques réseau connectés à la Freebox
     - Met à jour le statut des équipements domotiques : le Raspberry et la box tydom
-    - Met à jour le statut des équipements Livebox: la livebox et la box TV
+    - Met à jour le statut des équipements Freebox: la livebox et la box TV
+    - Met à jour le statut des équipements NAS
     - Met à jour le nombre des mobiles connectés
 
-#### Liste des périphériques connectés à la Livebox
-- La liste des périphériques est reçue du service [Devices.Device.HGW](Devices.Device.HGW).
+#### Liste des périphériques connectés à la Freebox
+
+- La liste des périphériques est reçue du service [LAN](https://dev.freebox.fr/sdk/os/lan/).
 L'API recueille l'état du périphérique (`active` ) pour chacun des périphériques listés
+
 
 ***
 
