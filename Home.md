@@ -22,5 +22,6 @@ L'installation domotique est composée de plusieurs modules :
 
 Les scénarios automatiques sont décrits dans le diagramme suivant : 
 
+<a href="https://raw.githubusercontent.com/wiki/vzwingma/domotique/schema/scenarios/ScenariosDomoticz.svg" target="_blank">Cliquer ici pour ouvrir dans un nouvel onglet</a>
 
 ![Scénarios](https://raw.githubusercontent.com/wiki/vzwingma/domotique/schema/scenarios/ScenariosDomoticz.svg)
