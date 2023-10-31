@@ -23,4 +23,10 @@ Les paramètres sont :
      - `WATCHTOWER_POLL_INTERVAL = 60`
 
 # Proxy HTTPD 
-Le proxy est déployé en amont des modules Domoticz pour protéger l'accès depuis Internet. Les appels sont filtrés pour n'autoriser que les accès de nos téléphones.
+Le proxy est déployé en amont des modules Domoticz pour protéger l'accès depuis Internet. Les appels sont filtrés pour n'autoriser que les accès depuis les téléphones.
+Les règles sont définies dans le fichier de configuration associé, [httpd.conf](https://github.com/vzwingma/domotique/blob/master/_docker/build_httpd/httpd.conf#L274), et les valeurs sont configurées en tant que Secret dans GitHub
+![image](https://github.com/vzwingma/domotique/assets/10505762/aeb99da5-9b07-4dc0-a41d-bc1906eb9432)
+
+**Attention :** comme il s'agit d'un remplacement de RegEx par `sed`, les patterns doivent être complétés avec les caractères d'échappement `\`
+
+Exemple : `'Dalvik\/2\.1\.0 \(Linux; U; Android 9; SM-G950F Build\/PPR1\.180610\.011\)'`
