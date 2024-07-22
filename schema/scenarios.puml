@@ -77,7 +77,12 @@ switch (Mode domicile?)
 
           :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_ete</font></i>;
           :Ouverture des volets à <b><i>%Volet</i></b>;
+          :Ouverture du volet bébé à <b>min(<i>%Volet</i> : <i>ouverture en cours</i>)</b>;
         else (absent)
+
+          :<b>%Volet</b>=<i><font:monospaced>param_volet_matin_ete_abs</font></i>;
+          :Ouverture des volets à <b><i>%Volet</i></b>;
+          :Ouverture du volet bébé à <b>min(<i>%Volet</i> : <i>%Volet actuel</i>)</b>;
         endif
       }
 
