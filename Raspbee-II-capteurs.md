@@ -1,46 +1,70 @@
-# Ajouter des Capteurs ZigBee
+# Ajouter un capteur ZigBee
 
-## Phoscon
+Cette procédure décrit l'ajout d'un capteur ZigBee dans Phoscon, puis sa déclaration dans Domoticz.
 
-- Se connecter à la plateforme Phoscon
-- Dans le menu "Capteur", cliquer sur Ajouter un Capteur
+## Prérequis
+
+- Phoscon / deCONZ est accessible.
+- Le plugin Raspbee II est déjà configuré dans Domoticz.
+- Le capteur est prêt à être appairé.
+
+## 1. Appairer le capteur dans Phoscon
+
+1. Se connecter à l'interface Phoscon.
+2. Ouvrir le menu `Capteur`.
+3. Cliquer sur `Ajouter un Capteur`.
 
 <img width="287" height="82" alt="image" src="https://github.com/user-attachments/assets/ca92e818-686f-4b94-a42a-e514b8807b35" />
 
-- Faire la procédure d'appairage Zigbee avec le capteur
+4. Lancer la procédure d'appairage ZigBee sur le capteur.
+5. Attendre la détection du périphérique dans Phoscon.
 
 <img width="860" height="511" alt="image" src="https://github.com/user-attachments/assets/77413476-2ea5-440b-b7c3-60dc1f10ab96" />
 
-- Le nouveau capteur apparait dans la liste : 
+6. Vérifier que le nouveau capteur apparaît bien dans la liste.
 
 <img width="1098" height="245" alt="image" src="https://github.com/user-attachments/assets/ed56a80b-2c09-49d3-bf19-bc72185cf0f9" />
 
-## Dans Domoticz 
+## 2. Faire remonter le capteur dans Domoticz
 
-- Se connecter à Domoticz 
-- Dans `Paramètres / Système / Matériels / Dispositifs` : 
-
-- [ ] cocher la case : "Accepter de nouveaux dispositifs"
+1. Se connecter à Domoticz.
+2. Aller dans `Paramètres / Système / Matériels / Dispositifs`.
+3. Cocher `Accepter de nouveaux dispositifs`.
 
 <img width="595" height="208" alt="image" src="https://github.com/user-attachments/assets/6faf7a2f-2740-4e31-b69f-e8c0da4e2c38" />
 
-
-- Dans `Configuration \ Matériel` , sélectionner le matériel 'Phoscon GW' 
-- Changer une valeur (par exemple, le délai d'inactivité) et cliquer sur `Modifier`, pour forcer le redémarrage du composant
+4. Aller dans `Configuration / Matériel`.
+5. Sélectionner le matériel `Phoscon GW`.
+6. Modifier un paramètre quelconque, par exemple le délai d'inactivité, puis cliquer sur `Modifier` pour forcer le redémarrage du composant.
 
 <img width="345" height="73" alt="image" src="https://github.com/user-attachments/assets/9a3d5fa6-d299-4f13-8be6-1df087fae20a" />
 
-
-- Dans `Configuration \ Dispositif`, les capteurs apparaissent dans le matériel `Phoscon GW`
+7. Aller dans `Configuration / Dispositifs`.
+8. Repérer le capteur dans la liste des équipements rattachés à `Phoscon GW`.
 
 <img width="1474" height="172" alt="image" src="https://github.com/user-attachments/assets/1f846d23-bf20-4361-b2da-1d3dd65b1bb6" />
 
-- Cliquer sur la flèche 'verte' pour l'ajouter en mode utilisé dans l'application
+9. Cliquer sur la flèche verte pour ajouter le capteur aux dispositifs utilisés par Domoticz.
 
-- Dans `Utilisateurs`, cliquer sur `Paramétrer les dispositifs`
+## 3. Afficher le capteur dans les tableaux de bord
+
+1. Aller dans `Utilisateurs`.
+2. Cliquer sur `Paramétrer les dispositifs`.
 
 <img width="323" height="35" alt="image" src="https://github.com/user-attachments/assets/bc0db5a7-80ff-4ff3-b3c8-33fe126d32d2" />
 
-- et déplacer le nouveau capteur de la gauche vers la colonne de droite pour qu'il s'affiche dans les tableaux de bord
+3. Déplacer le nouveau capteur de la colonne de gauche vers la colonne de droite pour l'afficher dans les tableaux de bord.
 
 <img width="631" height="135" alt="image" src="https://github.com/user-attachments/assets/f7620b72-d490-4237-b81a-a2dc0ab52e7f" />
+
+## Vérification
+
+- Le capteur apparaît dans `Configuration / Dispositifs`.
+- Le capteur remonte dans les vues de Domoticz.
+- Les mesures associées commencent à se mettre à jour.
+
+## Dépannage
+
+- Si le capteur n'apparaît pas dans Phoscon, recommencer la procédure d'appairage sur le capteur.
+- Si le capteur apparaît dans Phoscon mais pas dans Domoticz, vérifier que `Accepter de nouveaux dispositifs` est bien activé.
+- Si Domoticz ne voit toujours rien, forcer à nouveau le redémarrage du matériel `Phoscon GW`.
