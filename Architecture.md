@@ -1,27 +1,42 @@
-# Architecture physique
+# Architecture physique et logique
 
-Le système de domotique est basée sur
-- un [Raspberry Pi 3 b](https://github.com/vzwingma/domotique/wiki/Raspberry-Pi) 
-    - Une passerelle [Raspbee2](https://phoscon.de/en/raspbee2/), branché sur les connecteurs GPIO du Pi, et qui permet de communiquer avec les équipements en Zigbee
-    - Les [composants applicatifs](https://github.com/vzwingma/domotique/wiki/Architecture#modules-applicatifs) sont déployées sous forme d'[images docker](https://hub.docker.com/u/vzwingmadomatic/), par [docker-compose](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml). La mise à jour automatique des images docker est supervisée et exécutée par [WatchTower](wiki/watchtower)
-- une box [Tydom](https://www.deltadore.fr/domotique/pilotage-maison-connectee/box-domotique/tydom-1-0-ref-6700103), qui permet de communiquer avec les équipements DeltaDore de l'appartement
+## Matériel
 
+- [Raspberry Pi](Raspberry-Pi) qui héberge la stack Docker.
+- [Raspbee II / deCONZ](Raspbee-II) pour le Zigbee.
+- Box Tydom pour les volets et le chauffage Delta Dore.
 
-# Architecture technique et logicielle
+## Déploiement Docker
 
-![Architecture ](https://github.com/vzwingma/domotique/wiki/images/Architecture.png)
+Les composants applicatifs sont déployés via `docker-compose` depuis `_docker/domotique-compose.yml`.
 
-## Système central 
+| Service | Rôle | Ports |
+|---|---|---|
+| `httpd-proxy` | frontal Apache TLS et proxy vers Domoticz | `8243`, `8280` |
+| `domoticz` | moteur central d'automatisation | `8080`, `8443` |
+| `tydom-bridge` | API locale pour la box Tydom | `9101` |
+| `deconz` | passerelle Zigbee / Phoscon | `9102`, `9143` |
+| `watchtower` | mise à jour des images Docker | - |
 
-Le système central est exécuté autour de l'application Domoticz.
+## Flux réseau
 
-## Modules applicatifs
-- [Domoticz](https://github.com/vzwingma/domotique/wiki/Domoticz) pour la gestion des équipements, des scénarios et des événements
+```text
+Internet -> Freebox NAT -> httpd-proxy :8243 -> Domoticz :8443
+Local LAN -> httpd-proxy :8280 -> Domoticz :8080
+Domoticz -> tydom-bridge -> box Tydom
+Domoticz -> deCONZ -> Raspbee II
+```
 
-Les événements et les scénarios de Domoticz sont exécutés par des [scripts DzVents](https://github.com/vzwingma/domotique/wiki/Domoticz-Scripts-DzVents)
+## Point d'entrée externe
 
-- [Bridge Tydom](https://github.com/vzwingma/domotique/tree/master/tydom-bridge), une application NodeJS qui fait l'interface avec les API de la box Tydom
-- [Gateway deCONZ](https://phoscon.de/en/raspbee2/install#docker), une application Phoscon qui fait l'interface avec le composant [Raspbee II](https://phoscon.de/en/raspbee2), qui communique avec les équipements Zigbee, notamment les ampoules Philips Hue
+- L'URL publique est `https://domatique.freeboxos.fr:38243/`.
+- La Freebox redirige `38243` vers `8243` sur le Raspberry Pi.
+- Le proxy Apache termine le TLS et relaie vers Domoticz.
+- Le certificat est auto-signé mais persistant entre rebuilds via un volume Docker.
 
-## Module technique
-- [Watchtower](wiki/watchtower), le composant surveille les mises à jour des images docker sur [dockerHub](https://hub.docker.com/) et mets à jour les conteneurs en conséquence
+## Couche applicative
+
+- `Domoticz` contient le moteur d'automatisation et les scripts dzVents.
+- `tydom-bridge` traduit les appels HTTP en commandes Tydom.
+- `deCONZ` expose le réseau Zigbee via le plugin Domoticz-deCONZ.
+- `Watchtower` surveille les images Docker et les met à jour.

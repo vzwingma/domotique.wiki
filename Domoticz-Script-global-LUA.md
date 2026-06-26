@@ -1,31 +1,46 @@
-Cette page présente les fonctions globales et variables globales LUA définies pour les autres scripts. Ces fonctions sont décrites dans le fichier [global_data.lua](https://github.com/vzwingma/domotique/blob/master/domoticz/scripts/dzVents/global_data.lua)
+# Fonctions globales LUA
 
-* [Fonctions](Domoticz-Global-LUA#Fonctions)
-* [Variables](Domoticz-Global-LUA#Variables)
+Les helpers partagés sont définis dans `domoticz/scripts/dzVents/global_data.lua`.
 
-### Fonctions
+## Helpers Tydom
 
-Ce groupe décrit les fonctions globales utilisées par les autres scripts : 
-- `getTydomDeviceNumberFromDzItem` : Fait la correspondance entre les id Domoticz et les id Tydom (notamment les Volets)
-- `getDzItemFromTydomDeviceId` : Fait la correspondance entre les id Tydom et les id Domoticz (notamment les Volets)
-- `isWeekEnd` : Indique si le jour courant est dans le week end ou pas
-- `getModeDomicile` : Indique le mode du domicile
-- `getNodeFromJSonTreeByName` : Parcours un arbre JSON pour y retrouver un noeud
-- `tabContainsItem` : Vérifie si un item est contenu dans un table
-- `notify` : Envoie une notification SMS 
-- `callTydomBridgeGET` : Appel HTTP/GET vers le bridge Tydom
-- `callTydomBridgePOST` : Appel HTTP/POST vers le bridge Tydom
-- `callTydomBridgePUT` : Appel HTTP/PUT vers le bridge Tydom 
-- `authenticateToLivebox` : Authentification à la Livebox
-- `callLiveboxPOST` : Appels HTTP/POST vers la Livebox
+- `getTydomHeatURI(domoticz)` : URI du thermostat Tydom
+- `getTydomDeviceNumberFromDzItem(itemName, domoticz)` : mapping Domoticz -> Tydom
+- `getDzItemFromTydomDeviceId(deviceId, endpointId, domoticz)` : mapping Tydom -> Domoticz
+- `callTydomBridgeGET(uri, corrId, callbackName, domoticz)` : appel GET vers le bridge
+- `callTydomBridgePOST(uri, corrId, domoticz)` : appel POST vers le bridge
+- `callTydomBridgePUT(uri, putData, corrId, callbackName, domoticz)` : appel PUT vers le bridge
 
-### Variables
+## Helpers Freebox / métier
 
-La fonction permet de définir des noms de variables globales.
+- `callFreeboxGET(uri, sessionToken, corrId, callbackName, domoticz)` : appel GET vers Freebox
+- `isJourFerie(domoticz)` : indique si le jour courant est férié
+- `isWeekEnd(domoticz)` : indique si le jour courant est week-end
+- `getPresenceDomicile(domoticz)` : calcule le suffixe selon la présence
+- `getModeDomicile(domoticz)` : calcule le suffixe selon le mode
+- `getMomentJournee(domoticz)` : renvoie `matin` / `soir` / `nil`
+- `getLevelFromState(device)` : niveau abstrait d'un device
+- `verifyGroupeFromItem(groupe, items, uuid, domoticz)` : réalignement groupe
+- `uuid()` : génération d'identifiant de corrélation
+- `httpErrorClass(statusCode)` : classification simple des erreurs HTTP
+- `getNodeFromJSonTreeByName(jsonData, nodeName)` : recherche dans un arbre JSON
+- `tabContainsItem(table, item, domoticz)` : test d'appartenance
+- `notify(message, uuid, domoticz)` : notification Signal
+- `notifySignal(message, uuid, domoticz)` : notification HTTP
+- `notifySMS(message, uuid, domoticz)` : notification SMS
 
-     -- Variables d'environnements
-     VAR_`key` = `valeur`,
-     -- Devices
-     DEVICE_`key` = `valeur`,
-     -- Groupe
-     GROUPE_`key` = `valeur`
+## Variables et constantes
+
+- `VAR_TYDOM_BRIDGE`
+- `VAR_TYDOM_BRIDGE_AUTH`
+- `VAR_FREEBOX_HOST`
+- `VAR_FREEBOX_APP_TOKEN`
+- `VAR_FREEBOX_DEVICES`
+- `VAR_TEMPERATURE_MATIN`
+- `VAR_TEMPERATURE_SOIR`
+- `VAR_PRCENT_VOLET_REVEIL`
+- `VAR_PRCENT_VOLET_MATIN`
+- `VAR_PRCENT_VOLET_SOIR`
+- `VAR_PRCENT_LUMIERE_SALON_SOIR`
+- `DEVICE_*`, `GROUPE_*`, `TYDOM_DEVICES`
+- `JOURS_FERIES_API_URL`

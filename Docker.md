@@ -1,27 +1,33 @@
-# Docker 
-Les modules applicatifs et techniques sont déployés sous la forme de conteneurs docker
+# Docker
 
+Les composants de la stack sont déployés sous forme de conteneurs Docker orchestrés par `docker compose`.
 
-# Docker Compose
-Le déploiement des composants applicatifs et techniques est réalisé par [Docker-Compose](https://docs.docker.com/compose/).
+## Docker Compose
 
-Le fichier de description est [domotique-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
+Le manifeste principal est [_docker/domotique-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
 
-# Watch Tower
-La supervision des versions déployées, vis à vis des images disponibles sur DockerHub, est réalisée par [WatchTower](https://containrrr.dev/watchtower/)
+Services déployés :
 
-La configuration de WatchTower est dans le fichier [Docker Compose](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml#L52-L59).
+- `httpd-proxy` : proxy frontal TLS et accès local `:8280`
+- `domoticz` : moteur central `:8080` / `:8443`
+- `tydom-bridge` : pont HTTP vers la box Tydom `:9101`
+- `deconz` : passerelle Zigbee `:9102` / `:9143`
+- `watchtower` : mise à jour automatique des images
 
-Les paramètres sont : 
+## Watchtower
 
-* Suppression des images inutilisées suite à la mise à jour
+Watchtower supervise les images DockerHub et met à jour les conteneurs en place.
 
-     - `WATCHTOWER_CLEANUP = true`
+- `WATCHTOWER_CLEANUP=true`
+- `WATCHTOWER_POLL_INTERVAL=60`
 
-* Intervalle de supervision (en seconde)
+## Proxy HTTPD
 
-     - `WATCHTOWER_POLL_INTERVAL = 60`
+Le proxy Apache est le seul point d'entrée HTTP(S) depuis Internet.
 
-# Proxy HTTPD 
-Le proxy est déployé en amont des modules Domoticz pour protéger l'accès depuis Internet. 
-Les règles sont définies dans le fichier de configuration associé, [httpd.conf](https://github.com/vzwingma/domotique/blob/master/_docker/build_httpd/httpd.conf#L274)
+- accès externe `https://domatique.freeboxos.fr:38243/`
+- terminaison TLS sur `:8243`
+- accès local sans TLS sur `:8280`
+- certificat auto-signé persistant entre rebuilds
+
+La configuration Apache est dans [_docker/build_httpd/httpd.conf](https://github.com/vzwingma/domotique/blob/master/_docker/build_httpd/httpd.conf).

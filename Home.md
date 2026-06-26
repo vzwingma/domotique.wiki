@@ -1,27 +1,36 @@
 # Gestion domotique
 
-L'installation domotique est composée de plusieurs modules : 
+Cette wiki décrit la stack réellement déployée autour de Domoticz, des scripts dzVents, de la passerelle Tydom, de deCONZ et du proxy HTTPD.
+
+## Vue d'ensemble
+
+```text
+Internet -> Freebox NAT -> httpd-proxy -> Domoticz -> dzVents
+                                  │
+                                  ├-> tydom-bridge -> Box Tydom
+                                  └-> deCONZ -> Raspbee II / Zigbee
+```
 
 ![Architecture ](https://github.com/vzwingma/domotique/wiki/images/Architecture.png)
 
-## Composants physiques 
-1. La box Tydom qui pilote le thermostat de la chaudière centrale et les volets
-2. La gateway [Raspbee II](wiki/Raspbee-II) qui pilote les ampoules et les robinets de radiateur
-3. Le Raspberry 3 qui porte le système central 
+## Composants physiques
+
+1. La box Tydom pilote le chauffage et les volets Delta Dore.
+2. La gateway Raspbee II pilote les équipements Zigbee via deCONZ.
+3. Le Raspberry Pi héberge les conteneurs Docker de la stack.
 
 ## Système central
-1. [Application de domotique](wiki/Domoticz) basée sur Domoticz
-   1. [Scripts DzVents LUA](wiki/Domoticz-Scripts-DzVents)
-   2. [Fonctions globales LUA](wiki/Domoticz-Script-global-LUA)
-2. [Passerelle Tydom](wiki/Tydom-Passerelle) qui fait la passerelle entre l'application de domotique et la box Tydom
-3. [Passerelle deCONZ](wiki/Raspbee-II-deCONZ) qui fait la passerelle entre l'application de domotique et la gateway Raspbee II
-4. [WatchTower](wiki/Docker#watch-tower) qui surveille et exécute la mise à jour des versions des images Docker
-5. [Proxy HTTPD](wiki/Docker#proxy-httpd) qui sert de proxy à l'accès externe (via Internet) pour intercepter les requêtes et valider que les requêtes proviennent bien des équipements autorisés
 
-## Scénariis
+1. [Domoticz](Domoticz) pour le moteur d'automatisation.
+2. [Scripts DzVents LUA](Domoticz-Scripts-DzVents) pour les scénarios, le métier et les intégrations.
+3. [Fonctions globales LUA](Domoticz-Script-global-LUA) pour les helpers partagés et les variables.
+4. [Passerelle Tydom](Tydom-Passerelle) pour les commandes chauffage / volets.
+5. [deCONZ](Raspbee-II-deCONZ) pour le Zigbee.
+6. [Docker](Docker) pour le déploiement des conteneurs et Watchtower.
+7. [Proxy HTTPD](Docker#proxy-httpd) pour l'accès externe TLS.
 
-Les scénarios automatiques sont décrits dans le diagramme suivant : 
+## Scénarios
 
-<a href="https://raw.githubusercontent.com/wiki/vzwingma/domotique/schema/scenarios/ScenariosDomoticz.svg" target="_blank">Cliquer ici pour ouvrir dans un nouvel onglet</a>
+Les scénarios journaliers sont décrits dans la documentation d'architecture et le schéma associé.
 
 ![Scénarios](https://raw.githubusercontent.com/wiki/vzwingma/domotique/schema/scenarios/ScenariosDomoticz.svg)

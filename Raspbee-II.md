@@ -1,13 +1,15 @@
-## Installation physique 
+# Raspbee II
 
-La passerelle doit est installée sur le Raspberry conformément à la procédure décrite [ici](https://phoscon.de/en/raspbee2/install#connection) : 
+## Installation physique
+
+La passerelle Raspbee II est branchée sur le Raspberry Pi conformément à la documentation constructeur.
 
 ![Raspbee2 on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee2-on-pinheader.png)
 
-## Configuration sur le Raspberry 3
+## Configuration Raspberry Pi
 
-Pour que la passerelle fonctionne correctement, il est nécessaire d'inverser l'affectation du bluetooth sur le port série , suivant la procédure décrite [ici](Raspberry-Pi#configurer-le-port-série)
+Le port série doit être libéré pour le Raspbee II. Voir la page [Raspberry-Pi](Raspberry-Pi#configurer-le-port-série).
 
-## Mise à jour du firmware
+## deCONZ
 
-Le firmware peut et doit ? être mis à jour pour bien fonctionner. Cela est réalisé par l'intermédiaire du module [deCONZ](Raspbee-II-deCONZ), déployé dans une image docker. La procédure est [ici](Raspbee-II-deCONZ#mise-%C3%A0-jour-du-firmware)
+La passerelle est pilotée par le conteneur [Raspbee-II-deCONZ](Raspbee-II-deCONZ), qui expose Phoscon sur `9102` et le WebSocket sur `9143`.

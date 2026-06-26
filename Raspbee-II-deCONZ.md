@@ -1,21 +1,25 @@
+# deCONZ / Raspbee II
 
-## Introduction
+## Rôle
 
-La connexion entre DomoticZ et le Raspbee II est faite par la passerelle deCONZ
+deCONZ fournit la passerelle Zigbee pour le Raspbee II et sert d'interface entre Domoticz et les équipements Zigbee.
 
-## Installation
+## Déploiement
 
-deCONZ est une image docker directement paramétrée dans le fichier `docker compose` [domotique-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml)
+Le service est défini dans [`_docker/domotique-compose.yml`](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
 
-## Démarrage de l'application
+- `9102` : interface web Phoscon
+- `9143` : WebSocket pour le plugin Domoticz
+- `/dev/ttyAMA0` : accès matériel au Raspbee II
 
-Lorsque l'image est instanciée par Docker Compose, l'application Phoscon deCONZ est disponible sur l'adresse `http://<adresse IP Pi>:9102`
+## Configuration Domoticz
 
-La page firmware devrait présenter les informations sur le firmware de la passerelle
+Voir la documentation de référence : [deCONZ — Intégration des capteurs Zigbee](https://github.com/vzwingma/domotique/blob/master/deCONZ/README.md).
 
-![deCONZ on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee-II-deCONZ-firmware.png)
+## Firmware
 
-## Mise à jour du firmware
+La mise à jour du firmware se fait ponctuellement si nécessaire. La procédure de bas niveau est conservée dans la documentation constructeur et dans les logs du conteneur deCONZ.
+
 
 ### Logs
 
