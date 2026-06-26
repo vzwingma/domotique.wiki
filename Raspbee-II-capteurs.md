@@ -57,6 +57,33 @@ Cette procédure décrit l'ajout d'un capteur ZigBee dans Phoscon, puis sa décl
 
 <img width="631" height="135" alt="image" src="https://github.com/user-attachments/assets/f7620b72-d490-4237-b81a-a2dc0ab52e7f" />
 
+## 4. Ajouter le capteur dans le script Température & Humidité
+
+1. Aller dans `Configuration / Matériel`.
+2. Ajouter un capteur virtuel 
+
+<img width="1192" height="46" alt="image" src="https://github.com/user-attachments/assets/713c16ad-4fdc-4900-b2d4-e5e91fe0cf69" />
+
+3. Saisir le type : 
+
+- `Nom` : `Temp+H - <nom>`
+- `Type de capteur` : `Température+Humidité`
+
+<img width="432" height="254" alt="image" src="https://github.com/user-attachments/assets/97855197-5335-41a0-9956-f3c87722e1d0" />
+
+4. Aller dans `Configuration / Evénements`.
+
+- Editer le script `Devices_TempHumidity`, en ajoutant le nom du nouveau capteur de temperature
+
+```lua
+-- ## Scripts de mise à jour des devices virtuels Temp+Humidité à partir des valeurs des devices jumeaux numériques des capteurs Xioamo
+-- Appelé pour chaque mise à jour des jumeaux numériques Température
+return {
+    on = {
+        devices = { 'Température - <nom>' }
+    },
+```
+
 ## Vérification
 
 - Le capteur apparaît dans `Configuration / Dispositifs`.
