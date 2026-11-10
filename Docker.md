@@ -1,10 +1,19 @@
 # Docker
 
-Les composants de la stack sont déployés sous forme de conteneurs Docker orchestrés par `docker compose`.
+Les composants sont déployés sous forme de conteneurs sur deux instances Docker, pilotées par Portainer.
+
+## Répartition du déploiement
+
+| Instance Docker | Services |
+|---|---|
+| NAS Asustor | `httpd-proxy`, `domoticz`, `tydom-bridge` |
+| Raspberry Pi | `deconz` |
+
+Domoticz communique avec deCONZ sur le Raspberry Pi via le réseau local.
 
 ## Docker Compose
 
-Le manifeste principal est [_docker/domotique-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
+Les services sont décrits avec Docker Compose. Le manifeste de référence est [_docker/domotique-compose.yml](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml) ; la répartition effective entre les deux instances est indiquée ci-dessus.
 
 Services déployés :
 
@@ -12,18 +21,16 @@ Services déployés :
 - `domoticz` : moteur central `:8080` / `:8443`
 - `tydom-bridge` : pont HTTP vers la box Tydom `:9101`
 - `deconz` : passerelle Zigbee `:9102` / `:9143`
-- `watchtower` : mise à jour automatique des images
 
-## Watchtower
+## Portainer
 
-Watchtower supervise les images DockerHub et met à jour les conteneurs en place.
+Portainer permet de piloter les deux instances Docker : celle du NAS Asustor et celle du Raspberry Pi.
 
-- `WATCHTOWER_CLEANUP=true`
-- `WATCHTOWER_POLL_INTERVAL=60`
+Watchtower n'est plus utilisé pour la mise à jour automatique des conteneurs.
 
 ## Proxy HTTPD
 
-Le proxy Apache est le seul point d'entrée HTTP(S) depuis Internet.
+Le proxy Apache est déployé sur le NAS Asustor et constitue le seul point d'entrée HTTP(S) depuis Internet.
 
 - accès externe `https://domatique.freeboxos.fr:38243/`
 - terminaison TLS sur `:8243`

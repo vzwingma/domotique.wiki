@@ -17,7 +17,9 @@ Internet -> Freebox NAT -> httpd-proxy -> Domoticz -> dzVents
 
 1. La box Tydom pilote le chauffage et les volets Delta Dore.
 2. La gateway Raspbee II pilote les équipements Zigbee via deCONZ.
-3. Le Raspberry Pi héberge les conteneurs Docker de la stack.
+3. Le NAS Asustor héberge le proxy HTTPD, Domoticz et le bridge Tydom sur une instance Docker.
+4. Le Raspberry Pi conserve deCONZ sur une seconde instance Docker.
+5. Portainer assure le pilotage des deux instances Docker.
 
 ## Système central
 
@@ -26,7 +28,7 @@ Internet -> Freebox NAT -> httpd-proxy -> Domoticz -> dzVents
 3. [Fonctions globales LUA](Domoticz-Script-global-LUA) pour les helpers partagés et les variables.
 4. [Passerelle Tydom](Tydom-Passerelle) pour les commandes chauffage / volets.
 5. [deCONZ](Raspbee-II-deCONZ) pour le Zigbee.
-6. [Docker](Docker) pour le déploiement des conteneurs et Watchtower.
+6. [Docker](Docker) pour le déploiement réparti des conteneurs et leur pilotage par Portainer.
 7. [Proxy HTTPD](Docker#proxy-httpd) pour l'accès externe TLS.
 
 ## Scénarios

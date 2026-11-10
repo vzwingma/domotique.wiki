@@ -1,6 +1,6 @@
 # Raspberry Pi
 
-Cette page regroupe les prérequis système du Raspberry Pi qui héberge la stack domotique.
+Cette page regroupe les prérequis système du Raspberry Pi qui héberge deCONZ et le Raspbee II. Domoticz et le bridge Tydom sont déployés sur le NAS Asustor.
 
 ## Installation initiale
 
@@ -23,7 +23,7 @@ Après reboot, vérifier que `serial0 -> ttyAMA0`.
 
 ## Docker
 
-La stack applicative repose sur Docker et Docker Compose.
+deCONZ reste déployé sur l'instance Docker du Raspberry Pi, pilotée par Portainer comme celle du NAS Asustor. Le service est décrit avec Docker Compose.
 
 - installer Docker
 - ajouter l'utilisateur `pi` au groupe `docker`
@@ -32,4 +32,4 @@ La stack applicative repose sur Docker et Docker Compose.
 ## Réseau et accès
 
 - le Pi reçoit une IP DHCP sur le réseau local
-- le proxy HTTPD et deCONZ exposent les ports utilisés par la stack
+- deCONZ expose les ports `9102` / `9143` pour les échanges avec Domoticz sur le NAS et l'accès à Phoscon
