@@ -1,15 +1,20 @@
-Domatique 2026
+Domotique 2026
 
 * [Accueil](Home)
-* [Architecture](Architecture)
 
-* [Domoticz](Domoticz)
+* **Architecture & Design**
+    * [Architecture générale](Architecture)
+
+* **Système central — Domoticz**
+    * [Domoticz](Domoticz)
     * [Scripts dzVents](Domoticz-Scripts-DzVents)
-    * [Fonctions globales LUA](Domoticz-Script-global-LUA)
+    * [Fonctions globales](Domoticz-Script-global-LUA)
+
+* **Intégrations externes**
     * [Passerelle Tydom](Tydom-Passerelle)
+    * [deCONZ & Zigbee](Raspbee-II-deCONZ)
+    * [Capteurs Zigbee](Raspbee-II-capteurs)
 
-* [Raspbee II / deCONZ](Raspbee-II-deCONZ)
-    * [Ajouter des capteurs](Raspbee-II-capteurs)
-* [Raspberry Pi](Raspberry-Pi)
-
-* [Docker](Docker)
+* **Infrastructure**
+    * [Déploiement Docker](Docker)
+    * [Raspberry Pi](Raspberry-Pi)

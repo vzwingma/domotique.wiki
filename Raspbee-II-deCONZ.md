@@ -1,118 +1,141 @@
-# deCONZ / Raspbee II
+# deCONZ — Passerelle Zigbee
+
+> Dernière mise à jour : novembre 2026. Service déployé sur Raspberry Pi.
 
 ## Rôle
 
-deCONZ fournit la passerelle Zigbee pour le Raspbee II et sert d'interface entre Domoticz et les équipements Zigbee.
+**deCONZ** (Phoscon) fournit la **passerelle Zigbee** pour le Raspbee II. C'est le point d'entrée pour tous les capteurs et équipements Zigbee dans le système domotique.
 
-## Déploiement
+Responsabilités :
+- manager le réseau Zigbee (appairage, supervision, routing)
+- exposer l'API REST + WebSocket
+- intégration avec Domoticz via le plugin officiel deCONZ
 
-Le service est défini dans [`_docker/domotique-compose.yml`](https://github.com/vzwingma/domotique/blob/master/_docker/domotique-compose.yml).
+## Déploiement Docker
 
-- `9102` : interface web Phoscon
-- `9143` : WebSocket pour le plugin Domoticz
-- `/dev/ttyAMA0` : accès matériel au Raspbee II
+Service défini dans `_docker/domotique-compose.yml` :
+
+| Propriété | Valeur |
+|---|---|
+| **Image** | `deconzcommunity/deconz:latest` |
+| **Ports** | `9102` (HTTP Phoscon), `9143` (HTTPS WebSocket) |
+| **Device** | `/dev/ttyAMA0` (Raspbee II UART) |
+| **Volumes** | `/dev/ttyAMA0`, `/opt/deCONZ/` (config persistée) |
+| **Redémarrage** | `always` |
+
+## Accès
+
+### Interface Web (Phoscon)
+- **URL locale** : `http://localhost:9102/` (sur le Pi)
+- **URL LAN** : `http://192.168.1.10:9102/` (depuis autre machine)
+- **Authentification** : Basic Auth (configurée au premier accès)
+
+### Plugin Domoticz
+- **Connexion** : `https://deconz:9143` (réseau Docker)
+- **API Key** : Générée lors du premier appairage Domoticz
 
 ## Configuration Domoticz
 
-Voir la documentation de référence : [deCONZ — Intégration des capteurs Zigbee](https://github.com/vzwingma/domotique/blob/master/deCONZ/README.md).
+Pour intégrer deCONZ à Domoticz :
 
-## Firmware
+1. **Ouvrir** Domoticz → Settings → Hardware
+2. **Ajouter device** :
+   - Type : `Phoscon deCONZ (Community Plugin)`
+   - Host : `deconz` (nom DNS du container)
+   - Port : `9143`
+   - API Key : Généré lors du handshake
+3. **Save & Activate**
 
-La mise à jour du firmware se fait ponctuellement si nécessaire. La procédure de bas niveau est conservée dans la documentation constructeur et dans les logs du conteneur deCONZ.
+Les capteurs Zigbee appairés apparaîtront automatiquement comme devices Domoticz.
 
+## Appairage capteurs Zigbee
 
-### Logs
+### Depuis l'interface Phoscon
+1. Ouvrir `http://192.168.1.10:9102/`
+2. Naviguer vers **Devices**
+3. Cliquer sur le **symbole +** en haut à droite
+4. Mettre le capteur en mode d'appairage (bouton reset)
+5. Valider le nouvel device dans deCONZ
 
-La lecture des logs du conteneur se fait via la commande : 
-`docker logs docker_deconz_1`
+### Depuis Domoticz
+- Les devices apparaîtront automatiquement dans Domoticz une fois appairés dans deCONZ
 
-En lisant les logs, il est possible de lire les lignes suivantes : 
-```
-     COM timout query bootloader, assume application
-     Device firmware version 0x26610700 RaspBee II
-     unlocked max nodes: 200
-[...]
-     GW update firmware found: /usr/share/deCONZ/firmware/deCONZ_ConBeeII_0x26660700.bin.GCF
-     GW firmware version: 0x26610700
-```
+## Capteurs supportés
 
-Dans ce cas, il peut être utile de mettre à jour le firmware de la carte Raspbee II
+Le Raspbee II + deCONZ supportent les équipements Zigbee standard :
 
-### Mise à jour du firmware
+| Type | Exemples | Rôle |
+|---|---|---|
+| **Température/Humidité** | Sensors Xiaomi, IKEA TRADFRI | Capteurs pièce |
+| **Mouvement** | PIR Zigbee standard | Détection présence |
+| **Ouvertures** | Détecteurs portes/fenêtres | Supervision sécurité |
+| **Lumière** | Ampoules Philips Hue, IKEA, etc. | Éclairage intelligent |
+| **Interrupteurs** | Télécommandes Zigbee | Commande manuelle |
 
-La procédure est issue de la procédure décrite sur [deconz-docker](https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware)
+## Logs
 
-Et la liste des Firmwares disponible est ici : [firmware](http://deconz.dresden-elektronik.de/deconz-firmware/)
+```bash
+# Logs du container deCONZ
+docker compose -f _docker/domotique-compose.yml logs deconz
 
-Pour cela, exécuter les commandes suivantes :
-
-- `docker stop docker_deconz_1`
-- `docker run -it --rm --entrypoint "/firmware-update.sh" --privileged --cap-add=ALL -v /dev/ttyAMA0:/dev/ttyAMA0 -v /lib/modules:/lib/modules -v /sys:/sys deconzcommunity/deconz`
-```
--------------------------------------------------------------------
-
-             marthoc/deconz Firmware Flashing Script
-
-                       Version: 0.8
-
--------------------------------------------------------------------
-
-
-Listing attached devices...
-
-GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
-Path             | Vendor | Product | Serial     | Type
------------------+--------+---------+------------+-------
-/dev/ttyAMA0     | 0x0000 | 0x0000  |            | RaspBee
-
-Enter the full device path, or press Enter now to exit.
+# Exemple de bootstrap réussi :
+# COM timeout query bootloader, assume application
+# Device firmware version 0x26610700 RaspBee II
+# unlocked max nodes: 200
 ```
 
-- Entrer le chemin `/dev/ttyAMA0`
+## Mise à jour du Firmware Raspbee II
 
-```
-Firmware available for flashing:
-deCONZ_ConBeeII_0x26660700.bin.GCF
-deCONZ_ConBeeII_0x26680700.bin.GCF
-deCONZ_RaspBeeII_0x26690700.bin.GCF
-deCONZ_Rpi_0x26350500.bin.GCF
-deCONZ_Rpi_0x26390500.bin.GCF
+Rarement nécessaire. Procédure si firmware obsolète (cf. logs ou comparaison avec version disponible) :
 
-Enter the firmware file name from above, including extension.
-Alternatively, you may enter the name of a firmware file to download
-from http://deconz.dresden-elektronik.de/deconz-firmware/
-or press Enter now to exit.
-```
+```bash
+# Arrêter deCONZ
+docker compose -f _docker/domotique-compose.yml stop deconz
 
-- Recopier le nom du firmware : `deCONZ_RaspBeeII_0x00000000.bin.GCF`
+# Lancer le flasher (interactif)
+docker run -it --rm --entrypoint "/firmware-update.sh" \
+  --privileged --cap-add=ALL \
+  -v /dev/ttyAMA0:/dev/ttyAMA0 \
+  -v /lib/modules:/lib/modules \
+  -v /sys:/sys \
+  deconzcommunity/deconz
 
-```
--------------------------------------------------------------------
+# Sélectionner le device : /dev/ttyAMA0
+# Sélectionner le firmware : deCONZ_RaspBeeII_0x26690700.bin.GCF (ou plus récent)
+# Valider (Y) et attendre la fin du flashing
 
-Device path .: /dev/ttyAMA0
-Firmware file: deCONZ_RaspBeeII_0x26690700.bin.GCF
-Timeout .....: 60
-
-Are the above values correct?
+# Redémarrer deCONZ
+docker compose -f _docker/domotique-compose.yml start deconz
 ```
 
-- Valider avec `Y`
-- Vous verrez ensuite le firmware flashé sur la carte 
+**Attention :** Le flashing peut prendre plusieurs minutes. Ne pas interrompre.
 
+## Backup & Restore
+
+```bash
+# Backup configuration deCONZ
+docker compose -f _docker/domotique-compose.yml exec deconz \
+  tar -cz /opt/deCONZ/ > deconz-backup.tar.gz
+
+# Restore (optionnel)
+# Réimporter les fichiers depuis deconz-backup.tar.gz dans le volume persistant
 ```
-Flashing...
 
-GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
-Reboot device /dev/ttyAMA0 (RaspBee)
-deCONZ firmware version 26610700
-Bootloader version 0x00030003, app crc: 0x769F0F78
-flashing 164241 bytes: |=================|
-```
+## Supervision
 
-Il ne reste plus qu'à redémarrer le conteneur 
+### Health checks
+- Vérifier que le service répond : `curl -s http://localhost:9102/api/config`
+- Vérifier que le plugin Domoticz voit deCONZ : Domoticz Settings → Hardware → Phoscon statut
 
-- `docker start docker_deconz_1`
+### Indicateurs de santé
+- **Appairage bloqué** : Vérifier port série `/dev/ttyAMA0`
+- **Perte capteurs** : Vérifier la portée Zigbee (< 100 m LOS, avec répéteurs)
+- **API lente** : Vérifier charge CPU + charge réseau
 
-# Installation du plugin dans DomoticZ
+## Ressources
 
-La procédure est décrite [ici](https://github.com/vzwingma/domotique/wiki/Domoticz#deconz---configuration)
+- [Lien deCONZ officiel](https://phoscon.de/deconz)
+- [Repository GitHub deCONZ Community](https://github.com/deconz-community/deconz-docker)
+- [Capteurs Zigbee — liste de compatibilité](Raspbee-II-capteurs)
+- [Raspberry Pi — Configuration](Raspberry-Pi)
+- [Domoticz — Intégration plugins](Domoticz)

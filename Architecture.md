@@ -1,49 +1,100 @@
-# Architecture physique et logique
+# Architecture — Système domotique 2026
 
-## Matériel
+> Dernière mise à jour : novembre 2026. Documentation complète dans `docs/ARCHITECTURE.md`.
 
-- NAS Asustor qui héberge l'instance Docker du proxy HTTPD, de Domoticz et du bridge Tydom.
-- [Raspberry Pi](Raspberry-Pi) qui héberge l'instance Docker de deCONZ.
-- [Raspbee II / deCONZ](Raspbee-II) pour le Zigbee.
-- Box Tydom pour les volets et le chauffage Delta Dore.
+## Vue d'ensemble
 
-## Déploiement Docker
+Le système domotique repose sur :
+- **Domoticz** : plateforme centrale d'automatisation
+- **dzVents (Lua)** : scripts d'orchestration événementielle
+- **Deux intégrations externes** : Tydom Bridge (volets, thermostat) et Freebox API (présence)
+- **Déploiement Docker Compose** : sur Raspberry Pi
+- **Accès distant** : proxy Apache HTTPD avec TLS Let's Encrypt
 
-Le déploiement est réparti sur deux instances Docker, pilotées par Portainer :
+## Architecture complète
 
-| Instance Docker | Services |
-|---|---|
-| NAS Asustor | `httpd-proxy`, `domoticz`, `tydom-bridge` |
-| Raspberry Pi | `deconz` |
-
-Les services sont décrits avec Docker Compose. Watchtower n'est plus utilisé.
-
-| Service | Rôle | Ports |
-|---|---|---|
-| `httpd-proxy` | frontal Apache TLS et proxy vers Domoticz | `8243`, `8280` |
-| `domoticz` | moteur central d'automatisation | `8080`, `8443` |
-| `tydom-bridge` | API locale pour la box Tydom | `9101` |
-| `deconz` | passerelle Zigbee / Phoscon | `9102`, `9143` |
-
-## Flux réseau
-
-```text
-Internet -> Freebox NAT -> httpd-proxy (NAS Asustor) :8243 -> Domoticz (NAS Asustor) :8443
-Local LAN -> httpd-proxy (NAS Asustor) :8280 -> Domoticz (NAS Asustor) :8080
-Domoticz (NAS Asustor) -> tydom-bridge (NAS Asustor) -> box Tydom
-Domoticz (NAS Asustor) -> LAN -> deCONZ (Raspberry Pi) -> Raspbee II
+```
+https://domatique.freeboxos.fr:38243/
+     │  (DNS Free → IP publique)
+     └─> Freebox (NAT 38243→8243 Pi LAN)
+         │
+         └─> httpd-proxy (Apache :8243 TLS, :8280 HTTP local)
+             │
+             └─> Domoticz :8443 (moteur central)
+                 │
+                 ├─> dzVents scripts
+                 │   ├─ Scene_* (orchestration phases)
+                 │   ├─ Device_*/Devices_* (logique métier)
+                 │   ├─ Freebox_* (présence réseau)
+                 │   ├─ Tydom_* (volets, chauffage)
+                 │   └─ global_* (socle + helpers)
+                 │
+                 ├─> tydom-bridge :9101 (HTTP REST local)
+                 │   └─> Box Tydom (Delta Dore)
+                 │
+                 └─> deCONZ :9102/9143 (Zigbee plugin)
+                     └─> Raspbee II (capteurs Zigbee)
 ```
 
-## Point d'entrée externe
+## Accès réseau
 
-- L'URL publique est `https://domatique.freeboxos.fr:38243/`.
-- La Freebox redirige `38243` vers le port `8243` du proxy Apache sur le NAS Asustor.
-- Le proxy Apache termine le TLS et relaie vers Domoticz.
-- Le certificat est auto-signé mais persistant entre rebuilds via un volume Docker.
+| Chemin | URL/Port | Protocole | Auth | Cible |
+|---|---|---|---|---|
+| **Accès externe** | `https://domatique.freeboxos.fr:38243/` | HTTPS (TLS Apache) | Domoticz natif | Domoticz :8443 |
+| **Local LAN** | `:8280` | HTTP | Aucun (CORS *) | Domoticz :8080 |
+| **Docker interne** | `:8080` | HTTP | Réseau Docker | — |
+| **Docker interne TLS** | `:8443` | HTTPS | Réseau Docker | — |
 
-## Couche applicative
+**Certificat TLS :**
+- Type : Let's Encrypt (signé CA publique, 90 jours)
+- Challenge : HTTP-01 sur port 80 public (NAT Freebox 80→80)
+- Renouvellement : Automatique (container `certbot` toutes les 12h)
+- Stockage : `/home/pi/appli/letsencrypt/` (volume bind-mount)
 
-- `Domoticz` contient le moteur d'automatisation et les scripts dzVents.
-- `tydom-bridge` traduit les appels HTTP en commandes Tydom.
-- `deCONZ` expose le réseau Zigbee via le plugin Domoticz-deCONZ.
-- `Portainer` assure le pilotage des deux instances Docker.
+## Couches dzVents
+
+### Socle (`global_*`)
+- `global_data.lua` — constantes, `TYDOM_DEVICES`, état global `scenePhase`, helpers HTTP
+- `global_HTTP_response.lua` — réception et journalisation des réponses HTTP
+- `Config_check.lua` — vérification prérequis Domoticz au boot
+
+### Intégration externe
+- `Freebox_*` — authentification et sondage présence réseau
+- `Tydom_*` — lectures/écritures volets et thermostat
+- `JoursFeries_API.lua` — calendrier officiel français
+
+### Métier
+- `Scene_*` — orchestration des 4 phases (Matin, Jour, Soir, Nuit)
+- `Device_*/Devices_*` — comportement événementiel par type (lampes, volets, présence, etc.)
+- `Health_check_dzVents.lua` — supervision quotidienne (8:00)
+
+## État global
+
+- **`scenePhase`** : phase journalière (Matin|Jour|Soir|Nuit|Inconnue) — alimentée **uniquement** via événement `Scene Phase` (jamais écriture directe)
+- **`joursFeries`** : table lookup `{YYYY-MM-DD : true}` jours fériés français, rechargée annuellement
+
+## Composants Docker
+
+| Service | Image | Ports | Rôle |
+|---|---|---|---|
+| `httpd-proxy` | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + accès local + ACME |
+| `domoticz` | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur automatisation + dzVents |
+| `tydom-bridge` | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ Tydom |
+| `deconz` | `deconzcommunity/deconz` | `9102`, `9143` | Passerelle Zigbee |
+| `watchtower` | `containrrr/watchtower` | — | Auto-update images (optional) |
+
+## Intégrations externes
+
+| Intégration | Type | Rôle | Endpoint |
+|---|---|---|---|
+| **Tydom Bridge** | HTTP REST (local) | Volets + thermostat Delta Dore | `http://tydom-bridge:9101` |
+| **Freebox API** | HTTP REST (local) | Détection présence LAN, WAN, réseaux mobiles | `http://192.168.1.254:80` |
+| **API Jours Fériés** | HTTPS REST (public) | Calendrier officiel français | `https://calendrier.api.gouv.fr/` |
+
+## Ressources
+
+- [dzVents — Rétroconception technique](Domoticz-Scripts-DzVents)
+- [Passerelle Tydom](Tydom-Passerelle)
+- [Raspberry Pi — Configuration](Raspberry-Pi)
+- [Docker — Déploiement](Docker)
+- [deCONZ — Capteurs Zigbee](Raspbee-II-deCONZ)
