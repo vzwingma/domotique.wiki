@@ -13,6 +13,10 @@ Le système domotique repose sur :
 
 ## Architecture complète
 
+![Architecture du système domotique](images/Architecture.png)
+
+### Architecture Zigbee
+
 ![Architecture Zigbee en service : Domoticz sur NAS, plugin Domoticz-deCONZ, deCONZ sur Raspberry Pi 3 et ConBee III USB](images/Architecture-Zigbee.svg)
 
 Le réseau Zigbee existant (canal `15`, bridgeid `00212EFFFF064CFD`) a été repris sans réappairage lors du remplacement du RaspBee II.
