@@ -71,6 +71,50 @@ Remplacer localement les marqueurs par les valeurs de son installation. Ne pas i
 
 La prise `lumi.plug.maeu01` (IEEE `0x54EF441000212EB6`) ne dispose pas de DDF dans deCONZ `2.33.2`. Le journal peut donc indiquer `No consumption sensor found`. La commande marche pour on/off, mais la mesure de consommation n'est pas disponible dans cette configuration.
 
+### Trop de clés API mémorisées
+
+**Symptôme** : le journal Domoticz affiche, à la connexion du matériel `Phoscon GW` :
+
+```text
+Status: Phoscon  GW: You have 15 API keys memorised, some of them are probably useless, can use the API_KEY.py tool or the Front end to clean them
+```
+
+**Cause** : deCONZ conserve dans sa liste blanche (`whitelist`) une clé par client ayant demandé l'accès, notamment à chaque connexion à l'interface Phoscon. Le plugin signale l'accumulation, qui n'est pas bloquante.
+
+**Procédure** : l'outil `API_KEY.py` du plugin est déjà présent dans le conteneur Domoticz (la CI copie les `*.py` de Domoticz-deCONZ dans l'image). Il se lance depuis le NAS. `<APIKEY>` est la clé du plugin, visible dans Domoticz → Configuration → Matériel → `Phoscon GW`.
+
+1. Sauvegarder deCONZ avant toute suppression : sauvegarde Phoscon, ou copie de `zll.db` depuis le volume `/home/pi/appli/deCONZ`.
+2. Retrouver le nom du conteneur, puis lister les clés (lecture seule) :
+
+```bash
+docker ps    # relever le nom du conteneur Domoticz
+docker exec <conteneur_domoticz> python3 /opt/domoticz/userdata/plugins/Domoticz-deCONZ/API_KEY.py <HOTE_DECONZ>:9102 list <APIKEY>
+```
+
+Chaque ligne a la forme `KEY : … Name : … Last used : …`.
+
+3. Supprimer les clés inutiles :
+
+```bash
+# Toutes les clés « deCONZ WebApp », « Phoscon# », « homebridge-hue# » et « Hue Essentials# »
+docker exec <conteneur_domoticz> python3 /opt/domoticz/userdata/plugins/Domoticz-deCONZ/API_KEY.py <HOTE_DECONZ>:9102 clean <APIKEY>
+
+# Ou une clé précise
+docker exec <conteneur_domoticz> python3 /opt/domoticz/userdata/plugins/Domoticz-deCONZ/API_KEY.py <HOTE_DECONZ>:9102 delete <APIKEY> <CLE_A_SUPPRIMER>
+```
+
+Les autres commandes de l'outil sont `info <APIKEY>` (port WebSocket, IP, firmware) et `create` (nouvelle clé, passerelle déverrouillée dans Phoscon).
+
+**Vérification** : redémarrer le matériel `Phoscon GW` dans Domoticz (Configuration → Matériel). Le message ne doit plus apparaître et les capteurs doivent remonter normalement.
+
+**Points de vigilance** :
+
+- Toujours lancer `list` avant `clean` : `clean` supprime sans simulation ni confirmation, quelle que soit la date d'usage, toutes les clés dont le nom contient les motifs ci-dessus.
+- La clé du plugin (nommée `Domoticz`) n'est pas touchée par `clean`. Ne jamais la supprimer avec `delete` : sa date `Last used` peut paraître ancienne car le plugin passe surtout par le WebSocket.
+- Les clés Phoscon se recréent à chaque connexion à l'interface web ; une simple reconnexion suffit à retrouver l'accès.
+- Supprimer la clé d'un autre client (homebridge, Hue Essentials) impose de le ré-associer.
+- Ne jamais inscrire de clé API réelle ni d'adresse privée dans la documentation.
+
 ### Messages non bloquants observés
 
 - `Reboot failed: Operation not permitted` est attendu dans le contexte du conteneur et n'indique pas à lui seul un échec de la passerelle.
@@ -78,7 +122,7 @@ La prise `lumi.plug.maeu01` (IEEE `0x54EF441000212EB6`) ne dispose pas de DDF da
 
 ## Maintenance après migration
 
-- **Clés API** : 15 clés inutilisées avaient été constatées. Vérifier qu'une clé n'est utilisée par aucun client avant de la supprimer ; ne jamais publier leur valeur.
+- **Clés API** : 15 clés mémorisées avaient été constatées ; le nettoyage a été effectué le 15 novembre 2026. Voir la procédure dans [Trop de clés API mémorisées](Raspbee-II-deCONZ#trop-de-clés-api-mémorisées).
 - **Sauvegarde Phoscon** : effectuer une sauvegarde après migration et vérifier qu'elle est conservée selon les pratiques de sauvegarde existantes.
 
 ## Ancienne configuration
