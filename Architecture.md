@@ -8,33 +8,14 @@ Le système domotique repose sur :
 - **Domoticz** : plateforme centrale d'automatisation
 - **dzVents (Lua)** : scripts d'orchestration événementielle
 - **Deux intégrations externes** : Tydom Bridge (volets, thermostat) et Freebox API (présence)
-- **Déploiement Docker Compose** : sur Raspberry Pi
+- **Déploiement Docker** : Domoticz sur NAS ; passerelle deCONZ sur Raspberry Pi 3
 - **Accès distant** : proxy Apache HTTPD avec TLS Let's Encrypt
 
 ## Architecture complète
 
-```
-https://domatique.freeboxos.fr:38243/
-     │  (DNS Free → IP publique)
-     └─> Freebox (NAT 38243→8243 Pi LAN)
-         │
-         └─> httpd-proxy (Apache :8243 TLS, :8280 HTTP local)
-             │
-             └─> Domoticz :8443 (moteur central)
-                 │
-                 ├─> dzVents scripts
-                 │   ├─ Scene_* (orchestration phases)
-                 │   ├─ Device_*/Devices_* (logique métier)
-                 │   ├─ Freebox_* (présence réseau)
-                 │   ├─ Tydom_* (volets, chauffage)
-                 │   └─ global_* (socle + helpers)
-                 │
-                 ├─> tydom-bridge :9101 (HTTP REST local)
-                 │   └─> Box Tydom (Delta Dore)
-                 │
-                 └─> deCONZ :9102/9143 (Zigbee plugin)
-                     └─> Raspbee II (capteurs Zigbee)
-```
+![Architecture Zigbee en service : Domoticz sur NAS, plugin Domoticz-deCONZ, deCONZ sur Raspberry Pi 3 et ConBee III USB](images/Architecture-Zigbee.svg)
+
+Le réseau Zigbee existant (canal `15`, bridgeid `00212EFFFF064CFD`) a été repris sans réappairage lors du remplacement du RaspBee II.
 
 ## Accès réseau
 
@@ -80,7 +61,7 @@ https://domatique.freeboxos.fr:38243/
 | `httpd-proxy` | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + accès local + ACME |
 | `domoticz` | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur automatisation + dzVents |
 | `tydom-bridge` | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ Tydom |
-| `deconz` | `deconzcommunity/deconz` | `9102`, `9143` | Passerelle Zigbee |
+| `deconz` | `deconzcommunity/deconz` (2.33.2 en service) | `9102`, `9143` | ConBee III sur Raspberry Pi 3 |
 | `watchtower` | `containrrr/watchtower` | — | Auto-update images (optional) |
 
 ## Intégrations externes
@@ -97,4 +78,4 @@ https://domatique.freeboxos.fr:38243/
 - [Passerelle Tydom](Tydom-Passerelle)
 - [Raspberry Pi — Configuration](Raspberry-Pi)
 - [Docker — Déploiement](Docker)
-- [deCONZ — Capteurs Zigbee](Raspbee-II-deCONZ)
+- [ConBee III & deCONZ — Capteurs Zigbee](Raspbee-II-deCONZ)

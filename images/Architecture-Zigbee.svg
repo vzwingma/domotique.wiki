@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="420" viewBox="0 0 1050 420" role="img" aria-labelledby="title description">
+  <title id="title">Architecture Zigbee en service</title>
+  <desc id="description">Domoticz sur NAS se connecte au service deCONZ sur Raspberry Pi 3 par WebSocket. deCONZ utilise une ConBee III raccordée en USB.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#287c9e"/>
+    </marker>
+    <style>
+      .box { fill: #eef7fa; stroke: #287c9e; stroke-width: 3; rx: 12; }
+      .title { fill: #135c76; font: bold 24px sans-serif; }
+      .text { fill: #202a30; font: 18px sans-serif; }
+      .small { fill: #46565e; font: 16px sans-serif; }
+      .link { fill: none; stroke: #287c9e; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="22" y="22" width="1006" height="376" fill="#ffffff" stroke="#d4e2e8" stroke-width="2" rx="18"/>
+  <rect class="box" x="55" y="130" width="270" height="155"/>
+  <text class="title" x="190" y="172" text-anchor="middle">NAS · Docker</text>
+  <text class="text" x="190" y="211" text-anchor="middle">Domoticz</text>
+  <text class="small" x="190" y="247" text-anchor="middle">Domoticz-deCONZ (Smanar)</text>
+  <text class="small" x="190" y="271" text-anchor="middle">v1.0.35 · matériel « Phoscon GW »</text>
+
+  <rect class="box" x="410" y="105" width="300" height="205"/>
+  <text class="title" x="560" y="150" text-anchor="middle">Raspberry Pi 3</text>
+  <text class="text" x="560" y="188" text-anchor="middle">Raspberry Pi OS Lite arm64</text>
+  <text class="text" x="560" y="226" text-anchor="middle">deCONZ 2.33.2 · Docker</text>
+  <text class="small" x="560" y="266" text-anchor="middle">Phoscon :9102 · WebSocket :9143</text>
+
+  <rect class="box" x="800" y="145" width="195" height="125"/>
+  <text class="title" x="897" y="190" text-anchor="middle">ConBee III</text>
+  <text class="text" x="897" y="226" text-anchor="middle">USB · /dev/ttyUSB0</text>
+  <text class="small" x="897" y="250" text-anchor="middle">Zigbee · canal 15</text>
+
+  <path class="link" d="M325 208 H397"/>
+  <text class="small" x="361" y="190" text-anchor="middle">WebSocket :9143</text>
+  <path class="link" d="M710 208 H787"/>
+  <text class="small" x="748" y="190" text-anchor="middle">USB</text>
+  <text class="small" x="525" y="355" text-anchor="middle">Réseau Zigbee repris lors de la migration, sans réappairage</text>
+</svg>

@@ -1,6 +1,6 @@
 # Capteurs Zigbee — Appairage et intégration
 
-> Procédure pour ajouter un nouveau capteur Zigbee (Xiaomi, IKEA, etc.) via Phoscon et le remonter dans Domoticz.
+> Procédure pour ajouter un nouveau capteur Zigbee (Xiaomi, IKEA, etc.) via Phoscon et le remonter dans Domoticz. Le réseau en service utilise une ConBee III sur deCONZ.
 
 ## Prérequis
 
@@ -10,7 +10,7 @@
 
 ## 1. Appairer le capteur dans Phoscon
 
-1. Ouvrir l'interface **Phoscon** : `http://192.168.1.10:9102/` (sur le Raspberry Pi)
+1. Ouvrir l'interface **Phoscon** : `http://<HOTE_DECONZ>:9102/` (sur le réseau local)
 2. Naviguer vers **Devices** (ou **Capteurs**)
 3. Cliquer sur le **symbole +** (Add device)
 
@@ -27,7 +27,7 @@
 
 ## 2. Faire remonter le capteur dans Domoticz
 
-1. Se connecter à **Domoticz** : `http://192.168.1.10:8280/`
+1. Se connecter à **Domoticz** sur son hôte NAS, en utilisant l'URL configurée pour l'installation
 2. Aller dans **Paramètres → Système → Matériels → Dispositifs**
 3. Cocher **Accepter de nouveaux dispositifs**
 
@@ -107,6 +107,7 @@ return {
 
 ## Ressources
 
-- [deCONZ — Passerelle Zigbee](Raspbee-II-deCONZ)
+- [ConBee III — Passerelle deCONZ Zigbee](Raspbee-II-deCONZ)
+- [Dépannage de la passerelle ConBee III](Raspbee-II-deCONZ)
 - [Domoticz — Intégration plugins](Domoticz)
 - [Scripts dzVents — Température/Humidité](Domoticz-Scripts-DzVents)

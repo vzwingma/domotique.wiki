@@ -1,6 +1,6 @@
 # Gestion domotique
 
-Système domotique résidentiel basé sur **Domoticz** et scripts **dzVents**, déployé sur Raspberry Pi via Docker Compose. Cette wiki décrit la stack réellement déployée.
+Système domotique résidentiel basé sur **Domoticz** et scripts **dzVents**, avec Domoticz dans Docker sur NAS et la passerelle Zigbee deCONZ dans Docker sur un Raspberry Pi 3. Cette wiki décrit le système en service.
 
 ## Vue d'ensemble
 
@@ -14,7 +14,7 @@ Internet (https://domatique.freeboxos.fr:38243/)
             ├─> Domoticz :8443 (moteur central)
             │   ├─> dzVents scripts (Lua)
             │   ├─> tydom-bridge (volets, chauffage)
-            │   └─> deCONZ plugin (Zigbee)
+            │   └─> Plugin Domoticz-deCONZ (Smanar) → deCONZ sur Raspberry Pi 3
             │
             └─> Local :8280 (HTTP, CORS)
 ```
@@ -23,10 +23,10 @@ Internet (https://domatique.freeboxos.fr:38243/)
 
 | Composant | Rôle | Déploiement |
 |---|---|---|
-| **Domoticz** | Moteur central d'automatisation | Docker (ARM64) |
+| **Domoticz** | Moteur central d'automatisation | Docker sur NAS |
 | **dzVents** | Scripts d'automatisation en Lua | Moteur événementiel Domoticz |
 | **tydom-bridge** | Bridge HTTP vers box Tydom (volets, thermostat) | Docker Node.js (ARM64) |
-| **deCONZ** | Passerelle Zigbee (capteurs, détecteurs) | Docker (ARM64) |
+| **deCONZ** | Passerelle Zigbee ConBee III (capteurs, détecteurs) | Docker sur Raspberry Pi 3 |
 | **httpd-proxy** | Proxy Apache TLS frontal + accès local HTTP | Docker (Alpine) |
 
 ## Accès réseau
@@ -46,7 +46,7 @@ Internet (https://domatique.freeboxos.fr:38243/)
 2. [**Domoticz**](Domoticz) – moteur et configuration
 3. [**Scripts dzVents**](Domoticz-Scripts-DzVents) – automatisation événementielle
 4. [**Passerelle Tydom**](Tydom-Passerelle) – volets et thermostat
-5. [**deCONZ & Zigbee**](Raspbee-II-deCONZ) – capteurs et détecteurs
+5. [**ConBee III & deCONZ**](Raspbee-II-deCONZ) – passerelle, dépannage et capteurs
 6. [**Déploiement Docker**](Docker) – images et Compose
 7. [**Raspberry Pi**](Raspberry-Pi) – configuration matérielle
 

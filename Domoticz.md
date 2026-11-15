@@ -5,7 +5,7 @@
 Domoticz est le cœur du système domotique. Il :
 - exécute les scripts d'automatisation en **dzVents (Lua)**
 - orchestre les **4 phases quotidiennes** (Matin, Jour, Soir, Nuit) via l'état global `scenePhase`
-- pilote les équipements externes (Tydom, deCONZ, Freebox)
+- pilote les équipements externes (Tydom, deCONZ, Freebox), dont la ConBee III via le plugin Domoticz-deCONZ sur le NAS
 - expose les devices, groupes et scènes au travers d'une API HTTP
 
 ## Accès
@@ -66,6 +66,6 @@ Voir [Scripts dzVents](Domoticz-Scripts-DzVents) pour la documentation complète
 ## Intégrations
 
 - [Passerelle Tydom](Tydom-Passerelle) pour chauffage et volets
-- [deCONZ et Zigbee](Raspbee-II-deCONZ) pour les capteurs
+- [ConBee III et deCONZ](Raspbee-II-deCONZ) pour les capteurs Zigbee (WebSocket `9143`)
 - [Freebox API](Domoticz) pour la présence
 

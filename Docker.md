@@ -1,57 +1,38 @@
 # Docker — Déploiement et orchestration
 
-> Dernière mise à jour : novembre 2026. Manifest dans `_docker/domotique-compose.yml`.
+> Dernière mise à jour : novembre 2026. Domoticz fonctionne dans Docker sur le NAS ; deCONZ fonctionne dans Docker sur le Raspberry Pi 3.
 
 ## Vue d'ensemble
 
-Les services sont déployés en tant que conteneurs sur **Raspberry Pi** via Docker Compose. Chaque service est une image Docker personnalisée ou officielle, coordonnée dans le manifest `domotique-compose.yml`.
+Les services sont déployés dans Docker. La passerelle deCONZ est sur le Raspberry Pi 3 ; Domoticz est sur le NAS et se connecte à deCONZ par WebSocket. Le compose de deCONZ en production se trouve dans `_docker/envs/pi/domotique-compose.yml`.
 
 ## Services
 
 | Service | Image | Ports | Rôle | Host |
 |---|---|---|---|---|
-| **httpd-proxy** | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + proxy local + ACME | Pi |
-| **domoticz** | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur central + dzVents | Pi |
-| **tydom-bridge** | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ box Tydom | Pi |
-| **deconz** | `deconzcommunity/deconz` | `9102`, `9143` | Passerelle Zigbee (Phoscon) | Pi |
-| **watchtower** | `containrrr/watchtower` (optional) | — | Auto-update images | Pi |
+| **httpd-proxy** | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + proxy local + ACME | À vérifier |
+| **domoticz** | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur central + dzVents | NAS |
+| **tydom-bridge** | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ box Tydom | À vérifier |
+| **deconz** | `deconzcommunity/deconz:latest` (version en service : `2.33.2`) | `9102`, `9143` | ConBee III / Phoscon | Raspberry Pi 3 |
+| **watchtower** | `containrrr/watchtower` (optional) | — | Auto-update images | À vérifier |
 
 ## Ports exposés
 
-### Pi (Raspberry Pi)
+### Raspberry Pi 3 — deCONZ
 | Port | Service | Protocole | Rôle |
 |---|---|---|---|
-| `8243` | httpd-proxy | HTTPS | Accès externe (TLS, public) |
-| `8280` | httpd-proxy | HTTP | Accès local LAN (CORS *) |
-| `80` | httpd-proxy | HTTP | Challenge ACME Let's Encrypt |
-| `8080` | domoticz | HTTP | Interne Docker (proxy) |
-| `8443` | domoticz | HTTPS | Interne Docker (auth native) |
-| `9101` | tydom-bridge | HTTP | Bridge Tydom (local LAN) |
 | `9102` | deconz | HTTP | Phoscon Web UI |
-| `9143` | deconz | HTTPS | Plugin Domoticz-deCONZ |
+| `9143` | deconz | WebSocket | Plugin Domoticz-deCONZ (Smanar) |
 
 ## Flux réseau
 
 ```
-Internet
-    │
-    └─> Freebox NAT (38243→8243, 80→80)
-        │
-        └─> Raspberry Pi
-            │
-            ├─> httpd-proxy :8243 (HTTPS TLS)
-            │   ├─> SSLProxy :8443 (Domoticz HTTPS)
-            │   └─> ProxyPass :8080 (Domoticz HTTP local)
-            │
-            ├─> domoticz :8080 (HTTP local)
-            │   ├─> callbacks dzVents
-            │   └─> API interne
-            │
-            ├─> tydom-bridge :9101 (HTTP REST local)
-            │   └─> appels depuis dzVents
-            │
-            └─> deconz :9102 (Phoscon Web UI)
-                └─> plugin Domoticz (HTTPS :9143)
+Domoticz dans Docker sur NAS
+    └─> Plugin Domoticz-deCONZ (Smanar) v1.0.35
+         └─> WebSocket :9143
+              └─> deCONZ 2.33.2 dans Docker sur Raspberry Pi 3
+                   ├─> Phoscon :9102
+                   └─> ConBee III USB (/dev/ttyUSB0 dans le conteneur)
 ```
 
 ## Certificat TLS
@@ -69,21 +50,23 @@ Internet
 
 ## Docker Compose
 
-Le manifest `domotique-compose.yml` définit :
-- Variables d'environnement (auth Freebox/Tydom, ServerName)
-- Volumes bind-mount (certificats, config, données Domoticz)
-- Networks (docker network privée)
-- Ressources (CPU, mémoire)
-- Politiques de redémarrage
+Le manifest `_docker/envs/pi/domotique-compose.yml` définit le service deCONZ. Le service utilise le lien USB stable de l'hôte
+`/dev/serial/by-id/usb-dresden_elektronik_ConBee_III_DE03475794-if00-port0`, passé au conteneur sous `/dev/ttyUSB0`.
+Il configure `DECONZ_DEVICE=/dev/ttyUSB0`, `DECONZ_BAUDRATE=115200`, `DECONZ_WEB_PORT=9102`, `DECONZ_WS_PORT=9143` et `DECONZ_UPNP=0`,
+ajoute le groupe `dialout`, conserve `/opt/deCONZ` dans `/home/pi/appli/deCONZ` et redémarre avec la politique `unless-stopped`.
+La version deCONZ observée en service est `2.33.2` ; l'image est référencée dans le compose par le tag `latest`.
+
+Le service Domoticz sur NAS et ses paramètres réseau ne sont pas définis dans ce manifeste.
 
 ```bash
-# Démarrer la stack
+# Démarrer deCONZ
 docker compose -f _docker/envs/pi/domotique-compose.yml up -d
 
-# Logs
-docker compose -f _docker/envs/pi/domotique-compose.yml logs -f domoticz
+# Vérifier le service deCONZ
+docker compose -f _docker/envs/pi/domotique-compose.yml ps deconz
+docker compose -f _docker/envs/pi/domotique-compose.yml logs -f deconz
 
-# Arrêter
+# Arrêter deCONZ
 docker compose -f _docker/envs/pi/domotique-compose.yml down
 ```
 

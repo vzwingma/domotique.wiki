@@ -1,15 +1,23 @@
-# Raspbee II
+# RaspBee II — ancienne configuration
 
-## Installation physique
+> **Historique :** cette passerelle GPIO/UART a été retirée le 15/11/2026.
+> Le système en service utilise une clé USB ConBee III ; ne pas suivre ces
+> anciennes instructions pour une installation actuelle.
 
-La passerelle Raspbee II est branchée sur le Raspberry Pi conformément à la documentation constructeur.
+Le RaspBee II était monté sur les broches GPIO du Raspberry Pi et utilisait
+`/dev/ttyAMA0`. Cette configuration n'est plus active depuis la migration vers
+la ConBee III. L'ancien réglage Raspberry Pi OS était :
 
-![Raspbee2 on Pi](https://github.com/vzwingma/domotique/wiki/images/raspbee2-on-pinheader.png)
+```ini
+# /boot/firmware/config.txt (ancienne configuration uniquement)
+[all]
+dtoverlay=pi3-disable-bt
+enable_uart=1
+```
 
-## Configuration Raspberry Pi
+L'image ci-dessous est conservée uniquement comme référence historique.
 
-Le port série doit être libéré pour le Raspbee II. Voir la page [Raspberry-Pi](Raspberry-Pi#configurer-le-port-série).
+![Ancienne installation RaspBee II](https://github.com/vzwingma/domotique/wiki/images/raspbee2-on-pinheader.png)
 
-## deCONZ
-
-La passerelle est pilotée par le conteneur [Raspbee-II-deCONZ](Raspbee-II-deCONZ), qui expose Phoscon sur `9102` et le WebSocket sur `9143`.
+Pour l'installation actuelle, consulter [ConBee III & deCONZ](Raspbee-II-deCONZ)
+et [Raspberry Pi](Raspberry-Pi).

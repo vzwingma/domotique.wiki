@@ -12,7 +12,7 @@ Domotique 2026
 
 * **Intégrations externes**
     * [Passerelle Tydom](Tydom-Passerelle)
-    * [deCONZ & Zigbee](Raspbee-II-deCONZ)
+    * [ConBee III & deCONZ](Raspbee-II-deCONZ)
     * [Capteurs Zigbee](Raspbee-II-capteurs)
 
 * **Infrastructure**
