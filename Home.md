@@ -47,8 +47,9 @@ Internet (https://domatique.freeboxos.fr:38243/)
 3. [**Scripts dzVents**](Domoticz-Scripts-DzVents) – automatisation événementielle
 4. [**Passerelle Tydom**](Tydom-Passerelle) – volets et thermostat
 5. [**ConBee III & deCONZ**](Raspbee-II-deCONZ) – passerelle, dépannage et capteurs
-6. [**Déploiement Docker**](Docker) – images et Compose
-7. [**Raspberry Pi**](Raspberry-Pi) – configuration matérielle
+6. [**Maillage Zigbee**](Maillage-Zigbee) – carte et lecture du réseau Zigbee
+7. [**Déploiement Docker**](Docker) – images et Compose
+8. [**Raspberry Pi**](Raspberry-Pi) – configuration matérielle
 
 ## Scénarios journaliers
 
