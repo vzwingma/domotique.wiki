@@ -10,7 +10,7 @@ Domoticz est le cœur du système domotique. Il :
 
 ## Accès
 
-- **Interne Docker** : `http://domoticz:8080` ou `https://domoticz:8443`
+- **Interne Docker** : `http://domoticz:8080` ou `https://domoticz:443`
 - **Local LAN** : `http://localhost:8280` (via proxy Apache)
 - **Externe (Internet)** : `https://domatique.freeboxos.fr:38243/` (via proxy Apache + TLS)
 

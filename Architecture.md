@@ -9,7 +9,7 @@ Le système domotique repose sur :
 - **dzVents (Lua)** : scripts d'orchestration événementielle
 - **Deux intégrations externes** : Tydom Bridge (volets, thermostat) et Freebox API (présence)
 - **Déploiement Docker** : Domoticz sur NAS ; passerelle deCONZ sur Raspberry Pi 3
-- **Accès distant** : proxy Apache HTTPD avec TLS Let's Encrypt
+- **Accès distant** : proxy Apache HTTPD avec TLS (certificat auto-signé)
 
 ## Architecture complète
 
@@ -25,16 +25,16 @@ Le réseau Zigbee existant (canal `15`, bridgeid `00212EFFFF064CFD`) a été rep
 
 | Chemin | URL/Port | Protocole | Auth | Cible |
 |---|---|---|---|---|
-| **Accès externe** | `https://domatique.freeboxos.fr:38243/` | HTTPS (TLS Apache) | Domoticz natif | Domoticz :8443 |
+| **Accès externe** | `https://domatique.freeboxos.fr:38243/` | HTTPS (TLS Apache) | Domoticz natif | Domoticz :443 |
 | **Local LAN** | `:8280` | HTTP | Aucun (CORS *) | Domoticz :8080 |
 | **Docker interne** | `:8080` | HTTP | Réseau Docker | — |
-| **Docker interne TLS** | `:8443` | HTTPS | Réseau Docker | — |
+| **Docker interne TLS** | `:443` (publié en `:8043`) | HTTPS | Aucun | — |
 
 **Certificat TLS :**
-- Type : Let's Encrypt (signé CA publique, 90 jours)
-- Challenge : HTTP-01 sur port 80 public (NAT Freebox 80→80)
-- Renouvellement : Automatique (container `certbot` toutes les 12h)
-- Stockage : `/home/pi/appli/letsencrypt/` (volume bind-mount)
+- Type : auto-signé (CN/SAN `domatique.freeboxos.fr`, 10 ans)
+- Génération : au premier démarrage du proxy (`httpd-cert-init.sh`)
+- Stockage : volume monté sur `/usr/local/apache2/conf/ssl_conf`
+- Let's Encrypt : non actif (domaine personnel requis)
 
 ## Couches dzVents
 
@@ -62,11 +62,10 @@ Le réseau Zigbee existant (canal `15`, bridgeid `00212EFFFF064CFD`) a été rep
 
 | Service | Image | Ports | Rôle |
 |---|---|---|---|
-| `httpd-proxy` | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + accès local + ACME |
-| `domoticz` | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur automatisation + dzVents |
+| `httpd-proxy` | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280` | TLS termination + accès local |
+| `domoticz` | `vzwingmadomatic/domoticz` | `8080`, `8043` → `443` | Moteur automatisation + dzVents |
 | `tydom-bridge` | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ Tydom |
-| `deconz` | `deconzcommunity/deconz` (2.33.2 en service) | `9102`, `9143` | ConBee III sur Raspberry Pi 3 |
-| `watchtower` | `containrrr/watchtower` | — | Auto-update images (optional) |
+| `deconz` | `vzwingmadomatic/deconz` (deCONZ 2.33.2 + plugin REST `/topology`) | `9102`, `9143` | ConBee III sur Raspberry Pi 3 |
 
 ## Intégrations externes
 

@@ -11,7 +11,7 @@ Internet (https://domatique.freeboxos.fr:38243/)
         │
         └─> httpd-proxy (Apache :8243 TLS)
             │
-            ├─> Domoticz :8443 (moteur central)
+            ├─> Domoticz :443 (moteur central)
             │   ├─> dzVents scripts (Lua)
             │   ├─> tydom-bridge (volets, chauffage)
             │   └─> Plugin Domoticz-deCONZ (Smanar) → deCONZ sur Raspberry Pi 3
@@ -33,12 +33,12 @@ Internet (https://domatique.freeboxos.fr:38243/)
 
 | Chemin | URL/Port | Protocole | Filtrage | Cible |
 |---|---|---|---|---|
-| **Externe public** | `https://domatique.freeboxos.fr:38243/` | HTTPS (TLS Apache) | Auth Domoticz | Domoticz :8443 |
+| **Externe public** | `https://domatique.freeboxos.fr:38243/` | HTTPS (TLS Apache) | Auth Domoticz | Domoticz :443 |
 | **Local LAN** | `:8280` | HTTP | Aucun (CORS *) | Domoticz :8080 |
 | **Direct interne** | `:8080` | HTTP | Réseau Docker uniquement | — |
-| **Direct interne TLS** | `:8443` | HTTPS | Réseau Docker uniquement | — |
+| **Direct interne TLS** | `:443` (publié en `:8043`) | HTTPS | Aucun | — |
 
-**Certificat TLS :** Let's Encrypt (auto-renouvelé), stocké dans `/home/pi/appli/letsencrypt/`, monté en volume depuis le Pi.
+**Certificat TLS :** auto-signé, généré au premier démarrage du proxy et conservé sur un volume (Let's Encrypt non actif : domaine personnel requis).
 
 ## Documentation rapide
 

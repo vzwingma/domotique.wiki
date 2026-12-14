@@ -10,11 +10,10 @@ Les services sont déployés dans Docker. La passerelle deCONZ est sur le Raspbe
 
 | Service | Image | Ports | Rôle | Host |
 |---|---|---|---|---|
-| **httpd-proxy** | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280`, `80` | TLS termination + proxy local + ACME | À vérifier |
-| **domoticz** | `vzwingmadomatic/domoticz` | `8080`, `8443` | Moteur central + dzVents | NAS |
-| **tydom-bridge** | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ box Tydom | À vérifier |
-| **deconz** | `deconzcommunity/deconz:latest` (version en service : `2.33.2`) | `9102`, `9143` | ConBee III / Phoscon | Raspberry Pi 3 |
-| **watchtower** | `containrrr/watchtower` (optional) | — | Auto-update images | À vérifier |
+| **httpd-proxy** | `vzwingmadomatic/httpd` (Apache 2.4 Alpine) | `8243`, `8280` | TLS termination + proxy local | NAS |
+| **domoticz** | `vzwingmadomatic/domoticz` | `8080`, `8043` → `443` | Moteur central + dzVents | NAS |
+| **tydom-bridge** | `vzwingmadomatic/domoticz-tydom` (Node.js 26 ARM64) | `9101` | Bridge HTTP ↔ box Tydom | NAS |
+| **deconz** | `vzwingmadomatic/deconz:latest` (deCONZ 2.33.2 + plugin REST `/topology`) | `9102`, `9143` | ConBee III / Phoscon | Raspberry Pi 3 |
 
 ## Ports exposés
 
@@ -39,14 +38,14 @@ Domoticz dans Docker sur NAS
 
 | Propriété | Valeur |
 |---|---|
-| **Type** | Let's Encrypt (signé CA publique) |
-| **Durée** | 90 jours, renouvelé automatiquement |
-| **Challenge** | HTTP-01 (port 80 public, NAT Freebox 80→80) |
-| **Emplacement** | `/home/pi/appli/letsencrypt/` (bind-mount) |
-| **Renouvellement** | Container `certbot` toutes les 12h |
-| **ServerName** | `domatique.freeboxos.fr` (injecté du secret GitHub `SERVER_NAME`) |
+| **Type** | Auto-signé, généré au premier démarrage du proxy |
+| **Durée** | 10 ans |
+| **Emplacement** | volume monté sur `/usr/local/apache2/conf/ssl_conf` (NAS : `/volume1/home/vinz/httpd`) |
+| **Renouvellement** | Manuel |
+| **ServerName** | `domatique.freeboxos.fr` |
+| **Let's Encrypt** | Non actif : domaine personnel requis |
 
-**Setup initial :** voir `_docker/build_httpd/README.md`.
+**Détail :** voir `_docker/build_httpd/README.md`.
 
 ## Docker Compose
 
